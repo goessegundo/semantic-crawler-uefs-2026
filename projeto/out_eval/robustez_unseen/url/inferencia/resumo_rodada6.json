@@ -1,0 +1,202 @@
+{
+  "B_deepseek_divergencias": {
+    "n_tematicas_unseen": 165,
+    "n_diferentes_Scholar_x_Geral": 6,
+    "n_diferentes_Scholar_x_Ontologia": 6,
+    "n_diferentes_Geral_x_Ontologia": 6
+  },
+  "C_mcnemar": {
+    "DeepSeek_Geral_x_Gemini_Ontologia": {
+      "par": "llm_deepseek_representativo_google_geral x llm_gemini_representativo_ontologia",
+      "n_eligivel": 165,
+      "ambos_corretos": 100,
+      "b_primeiro_correto_segundo_incorreto": 26,
+      "c_primeiro_incorreto_segundo_correto": 3,
+      "ambos_incorretos": 36,
+      "n_discordante": 29,
+      "p_bilateral_exato": 1.524e-05,
+      "discordancias_por_gold": {
+        "ACCEPT": {
+          "b": 0,
+          "c": 3
+        },
+        "REJECT": {
+          "b": 26,
+          "c": 0
+        }
+      },
+      "par_label": "DeepSeek_Geral x Gemini_Ontologia"
+    },
+    "DeepSeek_Geral_x_Gemma_Ontologia": {
+      "par": "llm_deepseek_representativo_google_geral x llm_ollama_gemma2_representativo_ontologia",
+      "n_eligivel": 165,
+      "ambos_corretos": 102,
+      "b_primeiro_correto_segundo_incorreto": 24,
+      "c_primeiro_incorreto_segundo_correto": 14,
+      "ambos_incorretos": 25,
+      "n_discordante": 38,
+      "p_bilateral_exato": 0.14330665,
+      "discordancias_por_gold": {
+        "ACCEPT": {
+          "b": 10,
+          "c": 0
+        },
+        "REJECT": {
+          "b": 14,
+          "c": 14
+        }
+      },
+      "par_label": "DeepSeek_Geral x Gemma_Ontologia"
+    }
+  },
+  "D_bootstrap": {
+    "DeepSeek_Geral_x_Gemini_Ontologia": {
+      "par": "llm_deepseek_representativo_google_geral - llm_gemini_representativo_ontologia",
+      "seed_base": 20260807,
+      "seed_scheme": "np.random.SeedSequence(20260807).spawn(2) -> streams independentes por comparacao (mesmo esquema do FULL, pool_url_metrics_r3)",
+      "B": 10000,
+      "n_accept_estrato": 46,
+      "n_reject_estrato": 119,
+      "delta_observado_Precision": 0.1184,
+      "delta_observado_Recall": -0.0652,
+      "delta_observado_F1": 0.0906,
+      "bootstrap_delta_Precision": {
+        "mean_delta": 0.1194,
+        "ci95_low": 0.066,
+        "ci95_high": 0.1804,
+        "ic95_inclui_zero": false,
+        "n_replicas_validas": 10000
+      },
+      "bootstrap_delta_Recall": {
+        "mean_delta": -0.0647,
+        "ci95_low": -0.1522,
+        "ci95_high": 0.0,
+        "ic95_inclui_zero": true,
+        "n_replicas_validas": 10000
+      },
+      "bootstrap_delta_F1": {
+        "mean_delta": 0.091,
+        "ci95_low": 0.0353,
+        "ci95_high": 0.1465,
+        "ic95_inclui_zero": false,
+        "n_replicas_validas": 10000
+      },
+      "par_label": "DeepSeek_Geral - Gemini_Ontologia"
+    },
+    "DeepSeek_Geral_x_Gemma_Ontologia": {
+      "par": "llm_deepseek_representativo_google_geral - llm_ollama_gemma2_representativo_ontologia",
+      "seed_base": 20260807,
+      "seed_scheme": "np.random.SeedSequence(20260807).spawn(2) -> streams independentes por comparacao (mesmo esquema do FULL, pool_url_metrics_r3)",
+      "B": 10000,
+      "n_accept_estrato": 46,
+      "n_reject_estrato": 119,
+      "delta_observado_Precision": 0.066,
+      "delta_observado_Recall": 0.2174,
+      "delta_observado_F1": 0.1141,
+      "bootstrap_delta_Precision": {
+        "mean_delta": 0.0662,
+        "ci95_low": -0.0171,
+        "ci95_high": 0.1508,
+        "ic95_inclui_zero": true,
+        "n_replicas_validas": 10000
+      },
+      "bootstrap_delta_Recall": {
+        "mean_delta": 0.2171,
+        "ci95_low": 0.1087,
+        "ci95_high": 0.3478,
+        "ic95_inclui_zero": false,
+        "n_replicas_validas": 10000
+      },
+      "bootstrap_delta_F1": {
+        "mean_delta": 0.1146,
+        "ci95_low": 0.0297,
+        "ci95_high": 0.2049,
+        "ic95_inclui_zero": false,
+        "n_replicas_validas": 10000
+      },
+      "par_label": "DeepSeek_Geral - Gemma_Ontologia"
+    }
+  },
+  "E_comparacao_full_unseen": {
+    "DeepSeek_Geral_x_Gemini_Ontologia": {
+      "FULL": {
+        "n": 309,
+        "n_discordante": 52,
+        "b": 41,
+        "c": 11,
+        "p_bilateral_exato": 3.5887916129517805e-05,
+        "bootstrap_delta_Precision_ic95": [
+          0.063213,
+          0.140877
+        ],
+        "bootstrap_delta_Recall_ic95": [
+          -0.116279,
+          -0.031008
+        ],
+        "bootstrap_delta_F1_ic95": [
+          0.018288,
+          0.087522
+        ]
+      },
+      "UNSEEN": {
+        "n": 165,
+        "n_discordante": 29,
+        "b": 26,
+        "c": 3,
+        "p_bilateral_exato": 1.524e-05,
+        "bootstrap_delta_Precision_ic95": [
+          0.066,
+          0.1804
+        ],
+        "bootstrap_delta_Recall_ic95": [
+          -0.1522,
+          0.0
+        ],
+        "bootstrap_delta_F1_ic95": [
+          0.0353,
+          0.1465
+        ]
+      }
+    },
+    "DeepSeek_Geral_x_Gemma_Ontologia": {
+      "FULL": {
+        "n": 309,
+        "n_discordante": 64,
+        "b": 37,
+        "c": 27,
+        "p_bilateral_exato": 0.26043547657665356,
+        "bootstrap_delta_Precision_ic95": [
+          -0.03088,
+          0.071415
+        ],
+        "bootstrap_delta_Recall_ic95": [
+          0.007752,
+          0.147287
+        ],
+        "bootstrap_delta_F1_ic95": [
+          -0.006753,
+          0.08974
+        ]
+      },
+      "UNSEEN": {
+        "n": 165,
+        "n_discordante": 38,
+        "b": 24,
+        "c": 14,
+        "p_bilateral_exato": 0.14330665,
+        "bootstrap_delta_Precision_ic95": [
+          -0.0171,
+          0.1508
+        ],
+        "bootstrap_delta_Recall_ic95": [
+          0.1087,
+          0.3478
+        ],
+        "bootstrap_delta_F1_ic95": [
+          0.0297,
+          0.2049
+        ]
+      }
+    }
+  }
+}

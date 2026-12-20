@@ -1,0 +1,20 @@
+{
+  "run_id": "20260731T031746-e0638c2f",
+  "approach_id": "llm_ollama_gemma2_representativo_google_geral",
+  "mode": "llm",
+  "provider": "ollama",
+  "model": "gemma2:2b",
+  "representative_source": "<PROJECT_ROOT>\\representativo_google_geral.txt",
+  "domain": "Transtorno do Espectro Autista (TEA)",
+  "threshold": null,
+  "inputs": [
+    {
+      "name": "representativo_google_geral.txt",
+      "path": "<PROJECT_ROOT>\\representativo_google_geral.txt",
+      "sha256": "38c7e5e1152b9fd52a7f72a4d8978f4714fd45d713b6a04e9255f1dda5aac987",
+      "size_bytes": 8807
+    }
+  ],
+  "n_urls": 408,
+  "created_at": "2026-07-31T03:17:46"
+}

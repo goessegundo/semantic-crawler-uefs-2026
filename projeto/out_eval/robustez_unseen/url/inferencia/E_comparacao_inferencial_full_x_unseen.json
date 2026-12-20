@@ -1,0 +1,82 @@
+{
+  "DeepSeek_Geral_x_Gemini_Ontologia": {
+    "FULL": {
+      "n": 309,
+      "n_discordante": 52,
+      "b": 41,
+      "c": 11,
+      "p_bilateral_exato": 3.5887916129517805e-05,
+      "bootstrap_delta_Precision_ic95": [
+        0.063213,
+        0.140877
+      ],
+      "bootstrap_delta_Recall_ic95": [
+        -0.116279,
+        -0.031008
+      ],
+      "bootstrap_delta_F1_ic95": [
+        0.018288,
+        0.087522
+      ]
+    },
+    "UNSEEN": {
+      "n": 165,
+      "n_discordante": 29,
+      "b": 26,
+      "c": 3,
+      "p_bilateral_exato": 1.524e-05,
+      "bootstrap_delta_Precision_ic95": [
+        0.066,
+        0.1804
+      ],
+      "bootstrap_delta_Recall_ic95": [
+        -0.1522,
+        0.0
+      ],
+      "bootstrap_delta_F1_ic95": [
+        0.0353,
+        0.1465
+      ]
+    }
+  },
+  "DeepSeek_Geral_x_Gemma_Ontologia": {
+    "FULL": {
+      "n": 309,
+      "n_discordante": 64,
+      "b": 37,
+      "c": 27,
+      "p_bilateral_exato": 0.26043547657665356,
+      "bootstrap_delta_Precision_ic95": [
+        -0.03088,
+        0.071415
+      ],
+      "bootstrap_delta_Recall_ic95": [
+        0.007752,
+        0.147287
+      ],
+      "bootstrap_delta_F1_ic95": [
+        -0.006753,
+        0.08974
+      ]
+    },
+    "UNSEEN": {
+      "n": 165,
+      "n_discordante": 38,
+      "b": 24,
+      "c": 14,
+      "p_bilateral_exato": 0.14330665,
+      "bootstrap_delta_Precision_ic95": [
+        -0.0171,
+        0.1508
+      ],
+      "bootstrap_delta_Recall_ic95": [
+        0.1087,
+        0.3478
+      ],
+      "bootstrap_delta_F1_ic95": [
+        0.0297,
+        0.2049
+      ]
+    }
+  }
+}

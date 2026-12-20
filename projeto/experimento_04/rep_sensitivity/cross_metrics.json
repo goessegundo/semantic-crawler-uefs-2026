@@ -1,0 +1,122 @@
+[
+  {
+    "experiment": "llm_gemini_representativo_google_scholar",
+    "variant": "llm_gemini_representativo_google_scholar",
+    "mode": "llm",
+    "rep_file": "—",
+    "total_urls": 369,
+    "accepted": 289,
+    "rejected": 80,
+    "accept_rate": 0.7832
+  },
+  {
+    "experiment": "llm_gemini_representativo_google_geral",
+    "variant": "llm_gemini_representativo_google_geral",
+    "mode": "llm",
+    "rep_file": "—",
+    "total_urls": 369,
+    "accepted": 285,
+    "rejected": 84,
+    "accept_rate": 0.7724
+  },
+  {
+    "experiment": "llm_gemini_representativo_ontologia",
+    "variant": "llm_gemini_representativo_ontologia",
+    "mode": "llm",
+    "rep_file": "—",
+    "total_urls": 369,
+    "accepted": 289,
+    "rejected": 80,
+    "accept_rate": 0.7832
+  },
+  {
+    "experiment": "llm_deepseek_representativo_google_scholar",
+    "variant": "llm_deepseek_representativo_google_scholar",
+    "mode": "llm",
+    "rep_file": "—",
+    "total_urls": 321,
+    "accepted": 198,
+    "rejected": 123,
+    "accept_rate": 0.6168
+  },
+  {
+    "experiment": "llm_deepseek_representativo_google_geral",
+    "variant": "llm_deepseek_representativo_google_geral",
+    "mode": "llm",
+    "rep_file": "—",
+    "total_urls": 336,
+    "accepted": 206,
+    "rejected": 130,
+    "accept_rate": 0.6131
+  },
+  {
+    "experiment": "llm_deepseek_representativo_ontologia",
+    "variant": "llm_deepseek_representativo_ontologia",
+    "mode": "llm",
+    "rep_file": "—",
+    "total_urls": 336,
+    "accepted": 216,
+    "rejected": 120,
+    "accept_rate": 0.6429
+  },
+  {
+    "experiment": "llm_ollama_gemma2_representativo_google_scholar",
+    "variant": "llm_ollama_gemma2_representativo_google_scholar",
+    "mode": "llm",
+    "rep_file": "—",
+    "total_urls": 352,
+    "accepted": 168,
+    "rejected": 184,
+    "accept_rate": 0.4773
+  },
+  {
+    "experiment": "llm_ollama_gemma2_representativo_google_geral",
+    "variant": "llm_ollama_gemma2_representativo_google_geral",
+    "mode": "llm",
+    "rep_file": "—",
+    "total_urls": 340,
+    "accepted": 219,
+    "rejected": 121,
+    "accept_rate": 0.6441
+  },
+  {
+    "experiment": "llm_ollama_gemma2_representativo_ontologia",
+    "variant": "llm_ollama_gemma2_representativo_ontologia",
+    "mode": "llm",
+    "rep_file": "—",
+    "total_urls": 328,
+    "accepted": 185,
+    "rejected": 143,
+    "accept_rate": 0.564
+  },
+  {
+    "experiment": "emb_representativo_google_scholar",
+    "variant": "emb_representativo_google_scholar",
+    "mode": "embedding",
+    "rep_file": "—",
+    "total_urls": 375,
+    "accepted": 358,
+    "rejected": 17,
+    "accept_rate": 0.9547
+  },
+  {
+    "experiment": "emb_representativo_google_geral",
+    "variant": "emb_representativo_google_geral",
+    "mode": "embedding",
+    "rep_file": "—",
+    "total_urls": 346,
+    "accepted": 323,
+    "rejected": 23,
+    "accept_rate": 0.9335
+  },
+  {
+    "experiment": "emb_representativo_ontologia",
+    "variant": "emb_representativo_ontologia",
+    "mode": "embedding",
+    "rep_file": "—",
+    "total_urls": 375,
+    "accepted": 362,
+    "rejected": 13,
+    "accept_rate": 0.9653
+  }
+]

@@ -1,0 +1,14 @@
+﻿abordagem,N_metricas_full,N_metricas_unseen,Precision_full,Precision_unseen,Precision_delta_unseen_menos_full,Recall_full,Recall_unseen,Recall_delta_unseen_menos_full,F1_full,F1_unseen,F1_delta_unseen_menos_full
+onto,274,157,0.6774,0.5088,-0.1686,0.8,0.6744,-0.1256,0.7336,0.58,-0.1536
+llm_gemini_representativo_google_scholar,274,157,0.886,0.82,-0.066,0.9619,0.9535,-0.0084,0.9224,0.8817,-0.0407
+llm_deepseek_representativo_google_scholar,274,157,0.9417,0.8889,-0.0528,0.9238,0.9302,0.0064,0.9327,0.9091,-0.0236
+llm_ollama_gemma2_representativo_google_scholar,227,129,0.4413,0.3021,-0.1392,0.9875,0.9667,-0.0208,0.61,0.4603,-0.1497
+emb_representativo_google_scholar,274,157,0.8462,0.8158,-0.0304,0.7333,0.7209,-0.0124,0.7857,0.7654,-0.0203
+llm_gemini_representativo_google_geral,274,157,0.8783,0.7885,-0.0898,0.9619,0.9535,-0.0084,0.9182,0.8632,-0.055
+llm_deepseek_representativo_google_geral,274,157,0.9327,0.8889,-0.0438,0.9238,0.9302,0.0064,0.9282,0.9091,-0.0191
+llm_ollama_gemma2_representativo_google_geral,226,129,0.4231,0.2667,-0.1564,0.9872,0.9655,-0.0217,0.5923,0.4179,-0.1744
+emb_representativo_google_geral,274,157,0.8929,0.8636,-0.0293,0.4762,0.4419,-0.0343,0.6211,0.5846,-0.0365
+llm_gemini_representativo_ontologia,274,157,0.885,0.8039,-0.0811,0.9524,0.9535,0.0011,0.9174,0.8723,-0.0451
+llm_deepseek_representativo_ontologia,274,157,0.932,0.8889,-0.0431,0.9143,0.9302,0.0159,0.9231,0.9091,-0.014
+llm_ollama_gemma2_representativo_ontologia,231,131,0.4659,0.3196,-0.1463,1.0,1.0,0.0,0.6357,0.4844,-0.1513
+emb_representativo_ontologia,274,157,0.8667,0.8108,-0.0559,0.7429,0.6977,-0.0452,0.8,0.75,-0.05

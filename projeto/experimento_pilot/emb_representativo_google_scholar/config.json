@@ -1,0 +1,41 @@
+{
+  "run_id": "20260711T134558-15160268",
+  "experiment_run_id": "20260711T134227-5b48b810",
+  "approach_id": "emb_representativo_google_scholar",
+  "approach": "embedding",
+  "provider": null,
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "representative_source": "representativo_google_scholar.txt",
+  "domain": "Transtorno do Espectro Autista (TEA)",
+  "params": {
+    "max_urls": 180,
+    "expand_depth": 1,
+    "expansion_policy": "observe_only",
+    "max_links_per_page": 15,
+    "language": null,
+    "page_threshold_default": 0.2,
+    "onto_page_threshold": 0.2,
+    "emb_page_threshold": 0.2,
+    "save_pages": false,
+    "classify_pages": true,
+    "extract": false,
+    "extract_llm": false,
+    "emb_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "emb_threshold": 0.05
+  },
+  "inputs": [
+    {
+      "name": "seeds.txt",
+      "path": "<PROJECT_ROOT>\\seeds.txt",
+      "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+      "size_bytes": 3656
+    },
+    {
+      "name": "representativo_google_scholar.txt",
+      "path": "<PROJECT_ROOT>\\representativo_google_scholar.txt",
+      "sha256": "47a26824813117393c2fd702ce7e4305826cd21863c6f62079d6697e2cf9796d",
+      "size_bytes": 6506
+    }
+  ],
+  "created_at": "2026-07-11T13:45:58"
+}

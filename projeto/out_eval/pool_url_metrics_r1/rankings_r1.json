@@ -1,0 +1,326 @@
+{
+  "by_f1": [
+    {
+      "approach_id": "llm_deepseek_representativo_google_geral",
+      "f1": 0.76873
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_ontologia",
+      "f1": 0.767742
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_google_scholar",
+      "f1": 0.767213
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_ontologia",
+      "f1": 0.727273
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_scholar",
+      "f1": 0.725424
+    },
+    {
+      "approach_id": "llm_gemini_representativo_ontologia",
+      "f1": 0.715493
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_scholar",
+      "f1": 0.711485
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_geral",
+      "f1": 0.709497
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_geral",
+      "f1": 0.687697
+    },
+    {
+      "approach_id": "emb_representativo_ontologia",
+      "f1": 0.614634
+    },
+    {
+      "approach_id": "emb_representativo_google_geral",
+      "f1": 0.605598
+    },
+    {
+      "approach_id": "emb_representativo_google_scholar",
+      "f1": 0.602941
+    },
+    {
+      "approach_id": "onto",
+      "f1": 0.589074
+    }
+  ],
+  "by_precision": [
+    {
+      "approach_id": "llm_deepseek_representativo_google_scholar",
+      "precision": 0.664773
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_google_geral",
+      "precision": 0.662921
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_ontologia",
+      "precision": 0.657459
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_scholar",
+      "precision": 0.644578
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_ontologia",
+      "precision": 0.642857
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_geral",
+      "precision": 0.579787
+    },
+    {
+      "approach_id": "llm_gemini_representativo_ontologia",
+      "precision": 0.561947
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_scholar",
+      "precision": 0.557018
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_geral",
+      "precision": 0.554585
+    },
+    {
+      "approach_id": "emb_representativo_google_geral",
+      "precision": 0.450758
+    },
+    {
+      "approach_id": "emb_representativo_ontologia",
+      "precision": 0.448399
+    },
+    {
+      "approach_id": "emb_representativo_google_scholar",
+      "precision": 0.44086
+    },
+    {
+      "approach_id": "onto",
+      "precision": 0.424658
+    }
+  ],
+  "by_recall": [
+    {
+      "approach_id": "llm_gemini_representativo_google_scholar",
+      "recall": 0.984496
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_geral",
+      "recall": 0.984496
+    },
+    {
+      "approach_id": "llm_gemini_representativo_ontologia",
+      "recall": 0.984496
+    },
+    {
+      "approach_id": "emb_representativo_ontologia",
+      "recall": 0.976744
+    },
+    {
+      "approach_id": "onto",
+      "recall": 0.96124
+    },
+    {
+      "approach_id": "emb_representativo_google_scholar",
+      "recall": 0.953488
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_ontologia",
+      "recall": 0.922481
+    },
+    {
+      "approach_id": "emb_representativo_google_geral",
+      "recall": 0.922481
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_google_geral",
+      "recall": 0.914729
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_google_scholar",
+      "recall": 0.906977
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_geral",
+      "recall": 0.844961
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_ontologia",
+      "recall": 0.837209
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_scholar",
+      "recall": 0.829457
+    }
+  ],
+  "by_balanced_accuracy": [
+    {
+      "approach_id": "llm_deepseek_representativo_google_geral",
+      "balanced_accuracy": 0.790698
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_google_scholar",
+      "balanced_accuracy": 0.789599
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_ontologia",
+      "balanced_accuracy": 0.789018
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_ontologia",
+      "balanced_accuracy": 0.751938
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_scholar",
+      "balanced_accuracy": 0.75084
+    },
+    {
+      "approach_id": "llm_gemini_representativo_ontologia",
+      "balanced_accuracy": 0.717248
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_scholar",
+      "balanced_accuracy": 0.711693
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_geral",
+      "balanced_accuracy": 0.708915
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_geral",
+      "balanced_accuracy": 0.703036
+    },
+    {
+      "approach_id": "emb_representativo_google_geral",
+      "balanced_accuracy": 0.558463
+    },
+    {
+      "approach_id": "emb_representativo_ontologia",
+      "balanced_accuracy": 0.557817
+    },
+    {
+      "approach_id": "emb_representativo_google_scholar",
+      "balanced_accuracy": 0.543411
+    },
+    {
+      "approach_id": "onto",
+      "balanced_accuracy": 0.513953
+    }
+  ],
+  "by_mcc": [
+    {
+      "approach_id": "llm_deepseek_representativo_google_geral",
+      "mcc": 0.580172
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_ontologia",
+      "mcc": 0.578685
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_google_scholar",
+      "mcc": 0.576868
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_ontologia",
+      "mcc": 0.498874
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_scholar",
+      "mcc": 0.496176
+    },
+    {
+      "approach_id": "llm_gemini_representativo_ontologia",
+      "mcc": 0.483419
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_scholar",
+      "mcc": 0.474741
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_geral",
+      "mcc": 0.4704
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_geral",
+      "mcc": 0.410264
+    },
+    {
+      "approach_id": "emb_representativo_ontologia",
+      "mcc": 0.198647
+    },
+    {
+      "approach_id": "emb_representativo_google_geral",
+      "mcc": 0.163467
+    },
+    {
+      "approach_id": "emb_representativo_google_scholar",
+      "mcc": 0.144609
+    },
+    {
+      "approach_id": "onto",
+      "mcc": 0.060357
+    }
+  ],
+  "by_mean_time_ms_asc": [
+    {
+      "approach_id": "onto",
+      "mean_ms": 17.2
+    },
+    {
+      "approach_id": "emb_representativo_google_geral",
+      "mean_ms": 67.4
+    },
+    {
+      "approach_id": "emb_representativo_ontologia",
+      "mean_ms": 68.9
+    },
+    {
+      "approach_id": "emb_representativo_google_scholar",
+      "mean_ms": 69.8
+    },
+    {
+      "approach_id": "llm_gemini_representativo_ontologia",
+      "mean_ms": 621.6
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_scholar",
+      "mean_ms": 625.3
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_geral",
+      "mean_ms": 635.2
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_ontologia",
+      "mean_ms": 1070.3
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_google_geral",
+      "mean_ms": 1103.5
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_google_scholar",
+      "mean_ms": 1139.0
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_ontologia",
+      "mean_ms": 25000.4
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_scholar",
+      "mean_ms": 27900.1
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_geral",
+      "mean_ms": 30457.0
+    }
+  ]
+}

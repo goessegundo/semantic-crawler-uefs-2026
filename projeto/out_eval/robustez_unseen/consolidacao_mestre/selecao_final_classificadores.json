@@ -1,0 +1,135 @@
+{
+  "titulo": "Selecao Formal dos Classificadores -- URL e Pagina (Rodada 8)",
+  "fonte_canonica": "out_eval/robustez_unseen/consolidacao_mestre/consolidacao_experimental_mestre.md",
+  "regra_metodologica_selecao": {
+    "full": "avaliacao principal -- evidencia quantitativa primaria (Precision, Recall, F1, eficiencia, falhas/timeouts, inferencia)",
+    "unseen_194": "analise confirmatoria de robustez/sensibilidade -- verifica se a conclusao do FULL permanece defensavel excluindo URLs vistas no piloto; NAO e segunda amostra de otimizacao",
+    "proibicoes": [
+      "media FULL+UNSEEN", "soma de F1", "score combinado", "pesos retrospectivos",
+      "ranking combinado FULL+UNSEEN", "tratar FULL/UNSEEN como replicacoes independentes",
+      "escolha por soma de desempenhos", "recalibracao usando UNSEEN",
+      "busca retrospectiva de novo threshold no UNSEEN"
+    ],
+    "ordem_de_decisao": [
+      "1. qualidade no FULL", "2. robustez no UNSEEN_194", "3. evidencia inferencial",
+      "4. estabilidade relativa", "5. eficiencia/custo", "6. confiabilidade operacional"
+    ],
+    "condicao_para_selecao": "desempenho superior ou altamente competitivo no FULL + ausencia de inversao estrutural no UNSEEN + preservacao do comportamento que justificou a selecao + ausencia de limitacao operacional impeditiva",
+    "inversao_estrutural_ocorreu_para_deepseek": false
+  },
+  "selecao_url": {
+    "classificador_final": {
+      "familia": "DeepSeek",
+      "variante": "Google Geral",
+      "id": "llm_deepseek_representativo_google_geral",
+      "modelo": "deepseek-v4-flash",
+      "provider": "deepseek_api",
+      "texto_representativo": "representativo_google_geral.txt"
+    },
+    "candidatos_deepseek": {
+      "full_N309": {
+        "llm_deepseek_representativo_google_geral": {"Precision": 0.6629, "Recall": 0.9147, "F1": 0.7687},
+        "llm_deepseek_representativo_ontologia": {"Precision": 0.6575, "Recall": 0.9225, "F1": 0.7677},
+        "llm_deepseek_representativo_google_scholar": {"Precision": 0.6648, "Recall": 0.9070, "F1": 0.7672}
+      },
+      "unseen194_N165": {
+        "llm_deepseek_representativo_google_geral": {"Precision": 0.5443, "Recall": 0.9348, "F1": 0.6880},
+        "llm_deepseek_representativo_ontologia": {"Precision": 0.5443, "Recall": 0.9348, "F1": 0.6880},
+        "llm_deepseek_representativo_google_scholar": {"Precision": 0.5455, "Recall": 0.9130, "F1": 0.6829}
+      }
+    },
+    "robustez_interpretacao": "DeepSeek Geral continua no topo (empatado com Ontologia); sem inversao estrutural; familia DeepSeek permanece lider em ambos os cenarios; UNSEEN confirma que a escolha do FULL nao se mostrou fragil (nao 're-elegeu' o modelo)",
+    "inferencia": {
+      "deepseek_geral_x_gemini_ontologia": {
+        "full": {"mcnemar_p": 3.5887916129517805e-05, "precision_sustentada_deepseek": true, "f1_sustentada_deepseek": true, "recall_sustentada_gemini": true},
+        "unseen": {"mcnemar_p": 1.524e-05, "precision_sustentada_deepseek": true, "f1_sustentada_deepseek": true, "recall_favoravel_gemini_ic_toca_zero": true, "evidencia_recall_mais_fraca_que_full": true}
+      },
+      "deepseek_geral_x_gemma_ontologia": {
+        "full": {"mcnemar_p": 0.2604, "mcnemar_significativo": false, "recall_sustentada_deepseek": true, "f1_sustentada_deepseek": false},
+        "unseen": {"mcnemar_p": 0.1433, "mcnemar_significativo": false, "recall_sustentada_deepseek": true, "f1_sustentada_deepseek": true},
+        "nota": "evidencia parcial e assimetrica entre testes/cenarios; NAO se declara superioridade estatistica ampla sobre Gemma"
+      }
+    },
+    "eficiencia_full_ms_por_url": {
+      "llm_deepseek_representativo_google_scholar": 1139.0,
+      "llm_deepseek_representativo_google_geral": 1103.5,
+      "llm_deepseek_representativo_ontologia": 1070.3
+    },
+    "eficiencia_nota": "Ontologia ~33ms/URL mais rapida que Geral; vantagem considerada insuficiente para deslocar a escolha do Geral",
+    "justificativa": "DeepSeek + Google Geral foi selecionado por apresentar o maior F1 na avaliacao principal de URL, mantendo posicao de lideranca na analise de robustez sobre URLs nao vistas. A evidencia inferencial frente ao principal concorrente Gemini sustenta vantagem de Precision/F1, enquanto a pequena vantagem temporal da variante DeepSeek Ontologia nao foi considerada suficiente para deslocar a configuracao Geral. Nenhuma media FULL+UNSEEN foi utilizada."
+  },
+  "selecao_pagina": {
+    "classificador_final": {
+      "familia": "DeepSeek",
+      "variante": "Scholar",
+      "id": "llm_deepseek_representativo_google_scholar",
+      "modelo": "deepseek-v4-flash",
+      "provider": "deepseek_api",
+      "texto_representativo": "representativo_google_scholar.txt"
+    },
+    "candidatos_deepseek": {
+      "full_N274": {
+        "llm_deepseek_representativo_google_scholar": {"Precision": 0.9417, "Recall": 0.9238, "F1": 0.9327},
+        "llm_deepseek_representativo_google_geral": {"Precision": 0.9327, "Recall": 0.9238, "F1": 0.9282},
+        "llm_deepseek_representativo_ontologia": {"Precision": 0.9320, "Recall": 0.9143, "F1": 0.9231}
+      },
+      "unseen194_N157": {
+        "llm_deepseek_representativo_google_scholar": {"Precision": 0.8889, "Recall": 0.9302, "F1": 0.9091},
+        "llm_deepseek_representativo_google_geral": {"Precision": 0.8889, "Recall": 0.9302, "F1": 0.9091},
+        "llm_deepseek_representativo_ontologia": {"Precision": 0.8889, "Recall": 0.9302, "F1": 0.9091}
+      }
+    },
+    "robustez_interpretacao": "vantagem numerica intrafamilia do Scholar observada no FULL desaparece no UNSEEN (as tres variantes convergem ao mesmo F1); nao ha inversao (Scholar/DeepSeek permanece no topo, empatado); escolha do FULL permanece robusta sem demonstrar superioridade de Scholar sobre as demais variantes no UNSEEN",
+    "estabilidade_intrafamilia_unseen": {
+      "scholar_x_geral": 2, "scholar_x_ontologia": 1, "geral_x_ontologia": 3, "n_urls_unseen": 219
+    },
+    "inferencia_deepseek_scholar_x_gemini_scholar": {
+      "full": {"mcnemar_p": 0.5811, "mcnemar_significativo": false, "f1_sustentada": false, "precision_sustentada_deepseek": true, "recall_sustentada_gemini": true},
+      "unseen": {"mcnemar_p": 0.4531, "mcnemar_significativo": false, "f1_sustentada": false, "precision_sustentada": false, "recall_favoravel_gemini_ic_toca_zero": true},
+      "conclusao": "NAO se afirma superioridade estatistica de DeepSeek Scholar sobre Gemini Scholar em F1; ha trade-off sustentado em Precision/Recall no FULL, mais incerto no UNSEEN"
+    },
+    "eficiencia_full": {
+      "llm_deepseek_representativo_google_scholar": {"tempo_medio_ms": 1442.0, "custo_total": 0.473189},
+      "llm_deepseek_representativo_google_geral": {"tempo_medio_ms": 1546.7, "custo_total": 0.51612},
+      "llm_deepseek_representativo_ontologia": {"tempo_medio_ms": 1311.1, "custo_total": 0.45054}
+    },
+    "eficiencia_nota": "Ontologia ~9% mais rapida que Scholar e ligeiramente mais barata; trade-off registrado, nao considerado suficiente para deslocar a escolha do Scholar",
+    "justificativa": "DeepSeek + Scholar foi selecionado por apresentar o maior F1 e a maior Precision entre as variantes DeepSeek na avaliacao principal de Pagina. Na analise de robustez, sua vantagem numerica intrafamilia desapareceu, mas nao houve inversao: as tres variantes DeepSeek convergiram ao mesmo F1. Assim, a analise de robustez sustenta a estabilidade da decisao originada no FULL, sem demonstrar superioridade estatistica de Scholar sobre as demais variantes DeepSeek ou sobre Gemini em F1."
+  },
+  "limitacoes": [
+    "nao existe prova de superioridade universal dos classificadores selecionados",
+    "diferencas pequenas entre as tres variantes DeepSeek em ambos os dominios",
+    "pagina: DeepSeek x Gemini nao apresenta diferenca sustentada em F1 em nenhum cenario",
+    "desempenho especifico ao dominio TEA e ao conjunto avaliado",
+    "UNSEEN_194 possui menor tamanho (165-219 vs 274-309) e prevalencia diferente (27.9% vs 41.7% ACCEPT)",
+    "tempo/custo nao foram medidos separadamente no UNSEEN em nenhuma rodada anterior",
+    "proxima execucao end-to-end constitui nova etapa experimental",
+    "comportamento em crawling aberto (Harvest Rate, Irrelevance Ratio) ainda nao foi medido"
+  ],
+  "congelamento": {
+    "classificador_url_congelado": "llm_deepseek_representativo_google_geral",
+    "classificador_pagina_congelado": "llm_deepseek_representativo_google_scholar",
+    "regra_pos_congelamento": "nenhum ajuste retrospectivo com base em resultados da execucao end-to-end, salvo definicao formal de novo experimento; a execucao futura avalia os classificadores selecionados, nao os recalibra"
+  },
+  "proxima_etapa": {
+    "executar_nesta_sessao": false,
+    "onde": "nova sessao de trabalho, por organizacao metodologica e gerenciamento de contexto",
+    "objetivo": "execucao definitiva end-to-end do focused crawler",
+    "itens_a_auditar_e_congelar_antes_da_execucao": [
+      "configuracao do pipeline", "classifier URL", "classifier Pagina", "seeds", "profundidade",
+      "orcamento de URLs/paginas", "max-links-per-page", "estrategia de filas", "criterios de expansao",
+      "deduplicacao/canonicalizacao", "tratamento de redirects", "idiomas", "PDF", "YouTube",
+      "PENDENTE", "timeouts", "retries", "erros HTTP", "logging", "criterio de parada",
+      "reproducibilidade", "artefatos de saida"
+    ],
+    "metricas_previstas_nao_calculadas_agora": [
+      "Harvest Rate", "Irrelevance Ratio", "quantidade acumulada de paginas relevantes",
+      "paginas irrelevantes baixadas", "total visitado", "total baixado", "eficiencia temporal",
+      "comportamento por profundidade", "comportamento ao longo da coleta", "falhas/timeouts",
+      "custo computacional/API"
+    ]
+  },
+  "nenhuma_execucao_end_to_end_realizada_nesta_rodada": true,
+  "nenhum_teste_estatistico_novo_executado": true,
+  "nenhum_threshold_modelo_prompt_gold_alterado": true
+}

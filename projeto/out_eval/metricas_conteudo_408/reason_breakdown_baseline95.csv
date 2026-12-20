@@ -1,0 +1,12 @@
+﻿reason,n,download_status,clean_text_chars_min,clean_text_chars_max
+empty_text,39,"{""COMPLETED"": 39}",0,0
+HTTP403,16,"{""FAILED"": 16}",0,0
+ConnectionError,13,"{""FAILED"": 13}",0,0
+blocked_or_gated,7,"{""COMPLETED"": 7}",33,759
+HTTP404,5,"{""FAILED"": 5}",0,0
+pdf_disabled,4,"{""COMPLETED"": 4}",0,0
+download_timeout,3,"{""FAILED"": 3}",0,0
+SSLError,3,"{""FAILED"": 3}",0,0
+HTTP500,2,"{""FAILED"": 2}",0,0
+HTTP429,2,"{""FAILED"": 2}",0,0
+HTTP400,1,"{""FAILED"": 1}",0,0

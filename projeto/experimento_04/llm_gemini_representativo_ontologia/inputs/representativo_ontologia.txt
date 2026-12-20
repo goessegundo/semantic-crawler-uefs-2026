@@ -1,0 +1,54 @@
+Fenótipos e Critérios Diagnósticos do Transtorno do Espectro Autista (TEA): Uma Análise Baseada em Regras Ontológicas
+O Transtorno do Espectro Autista (TEA) é caracterizado conceitualmente por distorções graves no desenvolvimento de muitas funções psicológicas básicas, as quais não são normais para nenhuma fase do desenvolvimento. Essas distorções se manifestam clinicamente por meio de comprometimento social persistente, anormalidades na fala e movimentos motores peculiares
+. Com base nas definições ontológicas apresentadas, o diagnóstico e a fenotipagem do autismo são estruturados com base em critérios de manuais diagnósticos (DSM) e instrumentos padronizados (como o ADI-R).
+Critérios Diagnósticos (DSM-IV e DSM-5)
+As diretrizes diagnósticas foram mapeadas evidenciando a evolução dos critérios clínicos ao longo das edições do Diagnostic and Statistical Manual of Mental Disorders (DSM):
+Critérios DSM-IV: A base diagnóstica exige comprometimento qualitativo na interação social (sendo necessários pelo menos dois critérios para o preenchimento desse domínio), anormalidades qualitativas na comunicação e padrões restritos, repetitivos e estereotipados de comportamento, interesses e atividades
+. Entre os exemplos mapeados, está a falta de brincadeiras de faz-de-conta espontâneas e variadas, bem como a ausência de brincadeiras de imitação social adequadas ao nível de desenvolvimento
+. Além disso, inclui-se a regra de exclusão C, a qual estipula que o distúrbio não pode ser melhor explicado por comorbidades como a Síndrome de Rett ou o Transtorno Desintegrativo da Infância
+.
+Critérios DSM-5: Os critérios atualizados agrupam as características focando em déficits em comportamentos comunicativos não verbais usados para interação social — variando de comunicação verbal e não verbal pouco integrada a anormalidades no contato visual, déficits na compreensão/uso de gestos e ausência total de expressões faciais
+. Exige-se também a presença de interesses altamente restritos e fixos, que são anormais em intensidade ou foco (ex: forte apego a objetos incomuns)
+, e movimentos motores estereotipados ou repetitivos, ou o uso atípico de objetos e da linguagem
+. Fundamentalmente, o DSM-5 postula que esses sintomas devem causar prejuízo clinicamente significativo nas áreas social, ocupacional ou em outras áreas importantes do funcionamento atual
+.
+Entrevista Clínica ADI-R (ADI-2003)
+A Autism Diagnostic Interview-Revised (referida como ADI-2003) desempenha um papel central na coleta de dados comportamentais para derivar algoritmos diagnósticos, dividindo-se sistematicamente em quatro domínios principais:
+Seção A (Interação Social Recíproca): Mede o total de anormalidades qualitativas na interação social recíproca
+. Os comportamentos avaliados incluem a adequação das respostas sociais
+, falha no desenvolvimento de relações com os pares
+, uso de expressões faciais para comunicar
+ e a falta de prazer compartilhado
+.
+Seção B (Comunicação): Esta seção é bifurcada para aferir anormalidades qualitativas na comunicação nas esferas verbais
+ e não verbais
+. As métricas incluem a dificuldade relativa em iniciar ou manter uma conversa
+, presença de neologismos ou linguagem idiossincrática
+, falha na imitação espontânea de ações
+ e a ausência do uso de apontar para expressar interesse
+.
+Seção C (Comportamento Restrito/Repetitivo): Foca no cálculo das pontuações voltadas a padrões de comportamento restritos, repetitivos e estereotipados
+. Envolve variáveis como a adesão compulsiva a rituais não funcionais
+, interesses circunscritos
+, maneirismos complexos (como movimentos de mãos e dedos)
+, e respostas idiossincráticas ou interesses sensoriais incomuns
+.
+Seção D (Desenvolvimento Inicial): Calcula a ocorrência de anomalias de desenvolvimento (da linguagem, relações ou comportamento) que se tornam evidentes aos 36 meses de idade ou antes
+.
+Fenótipos Estruturados
+A partir das restrições e dos algoritmos comportamentais extraídos dos critérios supracitados, o sistema classifica subgrupos de pacientes em diversas ontologias fenotípicas, tais como:
+Fenótipo Amplo de Autismo (Broad Autism Phenotype)
+.
+Fenótipos de Desenvolvimento e Habilidades: Abrangem o fenótipo de desenvolvimento inicial e aquisição de habilidades
+, o fenótipo de habilidades linguísticas
+, o fenótipo da idade das palavras
+ e da aquisição da linguagem
+, além do reconhecimento de um fenótipo de habilidades isoladas especiais (habilidade de gênio)
+.
+Fenótipos Motores e Sensoriais: Incluem as categorizações de intensidade para os traços, como o fenótipo de movimento sensorial repetitivo
+, que pode ser classificado em baixa, média ou alta repetição/intensidade
+.
+Fenótipos de Restrição e Compulsão: Refletem o nível de severidade no fenótipo de comportamentos repetitivos e restritivos
+, o fenótipo de comportamento obsessivo-compulsivo
+, bem como graduações na rigidez comportamental (ex: alta ou baixa insistência na homogeneidade)
+.

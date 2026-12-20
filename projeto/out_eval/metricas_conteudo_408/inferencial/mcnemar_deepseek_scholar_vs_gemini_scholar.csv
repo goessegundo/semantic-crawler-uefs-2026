@@ -1,0 +1,2 @@
+﻿abordagem_A,abordagem_B,n_comum,ambos_corretos,A_correto_B_incorreto_b,A_incorreto_B_correto_c,ambos_incorretos,n_discordantes,teste,p_value_exato_bilateral,razao_b_sobre_c,IC95_razao_b_c_lo,IC95_razao_b_c_hi
+llm_deepseek_representativo_google_scholar,llm_gemini_representativo_google_scholar,274,252,8,5,9,13,"McNemar exato (binomial das discordancias, k=min(b,c), n=b+c, p=0.5)",0.5810546875,1.6,0.46151310488949404,6.216082916895788

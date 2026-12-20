@@ -1,0 +1,414 @@
+{
+  "experiment_dir": "<PROJECT_ROOT>\\experimento_04",
+  "experiment_run_id": "20260712T165642-1f868ab2",
+  "started_at": "2026-07-12T16:56:42",
+  "approaches": {
+    "onto": {
+      "mode": "ontology",
+      "output_dir": "experimento_04\\onto",
+      "decisions_csv": "experimento_04\\onto\\decisions_1783886215692.csv",
+      "threshold": 0.24,
+      "page_threshold": 0.24,
+      "run_id": "20260712T165642-44107b62",
+      "config_json": "experimento_04\\onto\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "dominio.owl",
+          "path": "<PROJECT_ROOT>\\dominio.owl",
+          "sha256": "0c226ce7f2fcfaa21982a13fce4b0335c4a6ecdca0c91e5b0619ec68eadaf48b",
+          "size_bytes": 7690322
+        }
+      ],
+      "repository_db": "experimento_04\\onto\\repository.db"
+    },
+    "llm_gemini_representativo_google_scholar": {
+      "mode": "llm",
+      "provider": "gemini",
+      "provider_slug": "gemini",
+      "output_dir": "experimento_04\\llm_gemini_representativo_google_scholar",
+      "decisions_csv": "experimento_04\\llm_gemini_representativo_google_scholar\\decisions_1783886560138.csv",
+      "model": "models/gemini-3.1-flash-lite",
+      "rep_file": "representativo_google_scholar.txt",
+      "rep_stem": "representativo_google_scholar",
+      "run_id": "20260712T170227-2721bf60",
+      "config_json": "experimento_04\\llm_gemini_representativo_google_scholar\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_google_scholar.txt",
+          "path": "<PROJECT_ROOT>\\representativo_google_scholar.txt",
+          "sha256": "47a26824813117393c2fd702ce7e4305826cd21863c6f62079d6697e2cf9796d",
+          "size_bytes": 6506
+        }
+      ],
+      "repository_db": "experimento_04\\llm_gemini_representativo_google_scholar\\repository.db"
+    },
+    "llm_gemini_representativo_google_geral": {
+      "mode": "llm",
+      "provider": "gemini",
+      "provider_slug": "gemini",
+      "output_dir": "experimento_04\\llm_gemini_representativo_google_geral",
+      "decisions_csv": "experimento_04\\llm_gemini_representativo_google_geral\\decisions_1783887203804.csv",
+      "model": "models/gemini-3.1-flash-lite",
+      "rep_file": "representativo_google_geral.txt",
+      "rep_stem": "representativo_google_geral",
+      "run_id": "20260712T171312-7bf77e41",
+      "config_json": "experimento_04\\llm_gemini_representativo_google_geral\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_google_geral.txt",
+          "path": "<PROJECT_ROOT>\\representativo_google_geral.txt",
+          "sha256": "38c7e5e1152b9fd52a7f72a4d8978f4714fd45d713b6a04e9255f1dda5aac987",
+          "size_bytes": 8807
+        }
+      ],
+      "repository_db": "experimento_04\\llm_gemini_representativo_google_geral\\repository.db"
+    },
+    "llm_gemini_representativo_ontologia": {
+      "mode": "llm",
+      "provider": "gemini",
+      "provider_slug": "gemini",
+      "output_dir": "experimento_04\\llm_gemini_representativo_ontologia",
+      "decisions_csv": "experimento_04\\llm_gemini_representativo_ontologia\\decisions_1783887926236.csv",
+      "model": "models/gemini-3.1-flash-lite",
+      "rep_file": "representativo_ontologia.txt",
+      "rep_stem": "representativo_ontologia",
+      "run_id": "20260712T172425-0d25a44a",
+      "config_json": "experimento_04\\llm_gemini_representativo_ontologia\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_ontologia.txt",
+          "path": "<PROJECT_ROOT>\\representativo_ontologia.txt",
+          "sha256": "8c55572b7eca17d8fa026687744a26a7eab55c0f0d171f3fa05d6e6e6954e70a",
+          "size_bytes": 5158
+        }
+      ],
+      "repository_db": "experimento_04\\llm_gemini_representativo_ontologia\\repository.db"
+    },
+    "llm_deepseek_representativo_google_scholar": {
+      "mode": "llm",
+      "provider": "deepseek_api",
+      "provider_slug": "deepseek",
+      "output_dir": "experimento_04\\llm_deepseek_representativo_google_scholar",
+      "decisions_csv": "experimento_04\\llm_deepseek_representativo_google_scholar\\decisions_1783888584624.csv",
+      "model": "deepseek-v4-flash",
+      "rep_file": "representativo_google_scholar.txt",
+      "rep_stem": "representativo_google_scholar",
+      "run_id": "20260712T173611-ea5e7d3f",
+      "config_json": "experimento_04\\llm_deepseek_representativo_google_scholar\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_google_scholar.txt",
+          "path": "<PROJECT_ROOT>\\representativo_google_scholar.txt",
+          "sha256": "47a26824813117393c2fd702ce7e4305826cd21863c6f62079d6697e2cf9796d",
+          "size_bytes": 6506
+        }
+      ],
+      "repository_db": "experimento_04\\llm_deepseek_representativo_google_scholar\\repository.db"
+    },
+    "llm_deepseek_representativo_google_geral": {
+      "mode": "llm",
+      "provider": "deepseek_api",
+      "provider_slug": "deepseek",
+      "output_dir": "experimento_04\\llm_deepseek_representativo_google_geral",
+      "decisions_csv": "experimento_04\\llm_deepseek_representativo_google_geral\\decisions_1783889396951.csv",
+      "model": "deepseek-v4-flash",
+      "rep_file": "representativo_google_geral.txt",
+      "rep_stem": "representativo_google_geral",
+      "run_id": "20260712T174944-05a72908",
+      "config_json": "experimento_04\\llm_deepseek_representativo_google_geral\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_google_geral.txt",
+          "path": "<PROJECT_ROOT>\\representativo_google_geral.txt",
+          "sha256": "38c7e5e1152b9fd52a7f72a4d8978f4714fd45d713b6a04e9255f1dda5aac987",
+          "size_bytes": 8807
+        }
+      ],
+      "repository_db": "experimento_04\\llm_deepseek_representativo_google_geral\\repository.db"
+    },
+    "llm_deepseek_representativo_ontologia": {
+      "mode": "llm",
+      "provider": "deepseek_api",
+      "provider_slug": "deepseek",
+      "output_dir": "experimento_04\\llm_deepseek_representativo_ontologia",
+      "decisions_csv": "experimento_04\\llm_deepseek_representativo_ontologia\\decisions_1783890369737.csv",
+      "model": "deepseek-v4-flash",
+      "rep_file": "representativo_ontologia.txt",
+      "rep_stem": "representativo_ontologia",
+      "run_id": "20260712T180556-0c7ef822",
+      "config_json": "experimento_04\\llm_deepseek_representativo_ontologia\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_ontologia.txt",
+          "path": "<PROJECT_ROOT>\\representativo_ontologia.txt",
+          "sha256": "8c55572b7eca17d8fa026687744a26a7eab55c0f0d171f3fa05d6e6e6954e70a",
+          "size_bytes": 5158
+        }
+      ],
+      "repository_db": "experimento_04\\llm_deepseek_representativo_ontologia\\repository.db"
+    },
+    "llm_ollama_gemma2_representativo_google_scholar": {
+      "mode": "llm",
+      "provider": "ollama",
+      "provider_slug": "ollama_gemma2",
+      "output_dir": "experimento_04\\llm_ollama_gemma2_representativo_google_scholar",
+      "decisions_csv": "experimento_04\\llm_ollama_gemma2_representativo_google_scholar\\decisions_1783891286623.csv",
+      "model": "gemma2:2b",
+      "rep_file": "representativo_google_scholar.txt",
+      "rep_stem": "representativo_google_scholar",
+      "run_id": "20260712T182114-542f567b",
+      "config_json": "experimento_04\\llm_ollama_gemma2_representativo_google_scholar\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_google_scholar.txt",
+          "path": "<PROJECT_ROOT>\\representativo_google_scholar.txt",
+          "sha256": "47a26824813117393c2fd702ce7e4305826cd21863c6f62079d6697e2cf9796d",
+          "size_bytes": 6506
+        }
+      ],
+      "repository_db": "experimento_04\\llm_ollama_gemma2_representativo_google_scholar\\repository.db"
+    },
+    "llm_ollama_gemma2_representativo_google_geral": {
+      "mode": "llm",
+      "provider": "ollama",
+      "provider_slug": "ollama_gemma2",
+      "output_dir": "experimento_04\\llm_ollama_gemma2_representativo_google_geral",
+      "decisions_csv": "experimento_04\\llm_ollama_gemma2_representativo_google_geral\\decisions_1783957471597.csv",
+      "model": "gemma2:2b",
+      "rep_file": "representativo_google_geral.txt",
+      "rep_stem": "representativo_google_geral",
+      "run_id": "20260713T124322-0fd1debf",
+      "config_json": "experimento_04\\llm_ollama_gemma2_representativo_google_geral\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_google_geral.txt",
+          "path": "<PROJECT_ROOT>\\representativo_google_geral.txt",
+          "sha256": "38c7e5e1152b9fd52a7f72a4d8978f4714fd45d713b6a04e9255f1dda5aac987",
+          "size_bytes": 8807
+        }
+      ],
+      "repository_db": "experimento_04\\llm_ollama_gemma2_representativo_google_geral\\repository.db"
+    },
+    "llm_ollama_gemma2_representativo_ontologia": {
+      "mode": "llm",
+      "provider": "ollama",
+      "provider_slug": "ollama_gemma2",
+      "output_dir": "experimento_04\\llm_ollama_gemma2_representativo_ontologia",
+      "decisions_csv": "experimento_04\\llm_ollama_gemma2_representativo_ontologia\\decisions_1784050809837.csv",
+      "model": "gemma2:2b",
+      "rep_file": "representativo_ontologia.txt",
+      "rep_stem": "representativo_ontologia",
+      "run_id": "20260714T143711-14029b35",
+      "config_json": "experimento_04\\llm_ollama_gemma2_representativo_ontologia\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_ontologia.txt",
+          "path": "<PROJECT_ROOT>\\representativo_ontologia.txt",
+          "sha256": "8c55572b7eca17d8fa026687744a26a7eab55c0f0d171f3fa05d6e6e6954e70a",
+          "size_bytes": 5158
+        }
+      ],
+      "repository_db": "experimento_04\\llm_ollama_gemma2_representativo_ontologia\\repository.db"
+    },
+    "emb_representativo_google_scholar": {
+      "mode": "embedding",
+      "output_dir": "experimento_04\\emb_representativo_google_scholar",
+      "decisions_csv": "experimento_04\\emb_representativo_google_scholar\\decisions_1784121725777.csv",
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "threshold": 0.18,
+      "page_threshold": 0.54,
+      "rep_file": "representativo_google_scholar.txt",
+      "rep_stem": "representativo_google_scholar",
+      "run_id": "20260715T101958-059073a8",
+      "config_json": "experimento_04\\emb_representativo_google_scholar\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_google_scholar.txt",
+          "path": "<PROJECT_ROOT>\\representativo_google_scholar.txt",
+          "sha256": "47a26824813117393c2fd702ce7e4305826cd21863c6f62079d6697e2cf9796d",
+          "size_bytes": 6506
+        }
+      ],
+      "repository_db": "experimento_04\\emb_representativo_google_scholar\\repository.db"
+    },
+    "emb_representativo_google_geral": {
+      "mode": "embedding",
+      "output_dir": "experimento_04\\emb_representativo_google_geral",
+      "decisions_csv": "experimento_04\\emb_representativo_google_geral\\decisions_1784122288421.csv",
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "threshold": 0.18,
+      "page_threshold": 0.54,
+      "rep_file": "representativo_google_geral.txt",
+      "rep_stem": "representativo_google_geral",
+      "run_id": "20260715T103100-a040ad23",
+      "config_json": "experimento_04\\emb_representativo_google_geral\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_google_geral.txt",
+          "path": "<PROJECT_ROOT>\\representativo_google_geral.txt",
+          "sha256": "38c7e5e1152b9fd52a7f72a4d8978f4714fd45d713b6a04e9255f1dda5aac987",
+          "size_bytes": 8807
+        }
+      ],
+      "repository_db": "experimento_04\\emb_representativo_google_geral\\repository.db"
+    },
+    "emb_representativo_ontologia": {
+      "mode": "embedding",
+      "output_dir": "experimento_04\\emb_representativo_ontologia",
+      "decisions_csv": "experimento_04\\emb_representativo_ontologia\\decisions_1784122695442.csv",
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "threshold": 0.18,
+      "page_threshold": 0.54,
+      "rep_file": "representativo_ontologia.txt",
+      "rep_stem": "representativo_ontologia",
+      "run_id": "20260715T103752-09e23818",
+      "config_json": "experimento_04\\emb_representativo_ontologia\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_ontologia.txt",
+          "path": "<PROJECT_ROOT>\\representativo_ontologia.txt",
+          "sha256": "8c55572b7eca17d8fa026687744a26a7eab55c0f0d171f3fa05d6e6e6954e70a",
+          "size_bytes": 5158
+        }
+      ],
+      "repository_db": "experimento_04\\emb_representativo_ontologia\\repository.db"
+    }
+  },
+  "args": {
+    "seeds": "seeds.txt",
+    "domain": "Transtorno do Espectro Autista (TEA)",
+    "max_urls": 500,
+    "expand_depth": 1,
+    "expansion_policy": "observe_only",
+    "max_links_per_page": 15,
+    "language": null,
+    "experiment_dir": "experimento_04",
+    "save_pages": true,
+    "classify_pages": true,
+    "enable_pdf_text": false,
+    "page_threshold": 0.2,
+    "onto_page_threshold": 0.24,
+    "emb_page_threshold": 0.54,
+    "extract": true,
+    "extract_llm": false,
+    "owl": "dominio.owl",
+    "threshold": 0.24,
+    "pt_only": false,
+    "rep_file": null,
+    "rep_files_llm": [
+      "representativo_google_scholar.txt",
+      "representativo_google_geral.txt",
+      "representativo_ontologia.txt"
+    ],
+    "rep_files_emb": [
+      "representativo_google_scholar.txt",
+      "representativo_google_geral.txt",
+      "representativo_ontologia.txt"
+    ],
+    "gen_profile": false,
+    "profile_out": "representativo_gerado.txt",
+    "llm_providers": [
+      "gemini",
+      "deepseek_api",
+      "ollama"
+    ],
+    "llm_model": "models/gemini-3.1-flash-lite",
+    "llm_base_url": null,
+    "deepseek_model": "deepseek-v4-flash",
+    "deepseek_base_url": null,
+    "ollama_model": "gemma2:2b",
+    "ollama_models": [
+      "gemma2:2b"
+    ],
+    "ollama_base_url": null,
+    "emb_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "emb_threshold": 0.18,
+    "approaches": [
+      "ontology",
+      "llm",
+      "embedding"
+    ],
+    "relevance_judgments": null,
+    "skip_eval": false
+  },
+  "rep_sensitivity_dir": "experimento_04\\rep_sensitivity",
+  "finished_at": "2026-07-15T10:45:17"
+}

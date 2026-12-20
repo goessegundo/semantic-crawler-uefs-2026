@@ -1,0 +1,227 @@
+{
+  "definicao_unseen": "UNSEEN_194 (Rodada 0, congelado/aprovado)",
+  "arquivo_canonico_url_gold": "<PROJECT_ROOT>\\out_eval\\gold_humano\\gold_final_pool_408.csv",
+  "script_oficial_referencia": "<PROJECT_ROOT>\\out_eval\\pool_url_metrics_r1\\compute_metrics_r1.py",
+  "manifest_13_abordagens": "<PROJECT_ROOT>\\experimento_04_pool_url\\manifest.json",
+  "regras_universo_avaliacao_principal_url": {
+    "gold_counts_full_408": {
+      "ACCEPT": 129,
+      "REJECT": 180,
+      "PENDENTE": 99
+    },
+    "n_tematico_full_esperado": 309,
+    "regra_n_tematico": "gold in {ACCEPT,REJECT} AND pred in {ACCEPT,REJECT} (pred = decisions_pool_url.csv coluna 'decision', valores possiveis: ACCEPT/REJECT/PENDENTE explicito, sem valores vazios)",
+    "resultado_avaliacao_principal": "as 13 abordagens de URL avaliaram TODAS as 309 URLs tematicas (N_tematico=309/309 em todas), confirmado em out_eval/pool_url_metrics_r1/confirmacao_n_tematico.txt — houve apenas 1 PENDENTE isolado (llm_gemini_representativo_google_scholar) e essa URL nao pertencia ao subconjunto tematico, logo nao reduziu o denominador",
+    "tratamento_pendente_classificador": "quando ocorre, PENDENTE de predicao em URL tematica seria excluido do N_tematico (mesma regra de pagina) — mas na pratica isso quase nao ocorreu na avaliacao principal de URL, ao contrario da pagina onde ha exclusao substancial por processable=false e timeouts"
+  },
+  "url_matching": {
+    "n_urls_unseen194_csv": 219,
+    "n_match_exato_no_gold": 219,
+    "n_sem_match": 0
+  },
+  "unseen_194_universo_url": {
+    "n_urls": 219,
+    "gold_ACCEPT": 46,
+    "gold_REJECT": 119,
+    "gold_PENDENTE": 54,
+    "gold_tematico_total": 165
+  },
+  "consistencia_entre_abordagens": {
+    "N_tematico_unseen_efetivo_valores_distintos": [
+      165
+    ],
+    "todas_abordagens_sem_ausencias_missing_0": true
+  },
+  "reproducibilidade_sem_reexecucao": {
+    "afirmacao": "Todas as 13 abordagens de URL podem ser reavaliadas no UNSEEN_194 apenas filtrando as linhas ja persistidas em decisions_pool_url.csv pelo conjunto de 219 URLs do unseen_194.csv — nenhuma chamada a modelo/API foi feita nesta auditoria.",
+    "decisions_csv_todas_com_408_linhas": true
+  },
+  "thresholds_documentados_nao_alterados": {
+    "url_ontologia": 0.24,
+    "url_embedding": 0.18
+  },
+  "abordagens": [
+    {
+      "approach_id": "onto",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 216,
+      "decisao_REJECT": 3,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_scholar",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 147,
+      "decisao_REJECT": 72,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    },
+    {
+      "approach_id": "llm_gemini_representativo_google_geral",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 151,
+      "decisao_REJECT": 68,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    },
+    {
+      "approach_id": "llm_gemini_representativo_ontologia",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 148,
+      "decisao_REJECT": 71,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_google_scholar",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 102,
+      "decisao_REJECT": 117,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_google_geral",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 103,
+      "decisao_REJECT": 116,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    },
+    {
+      "approach_id": "llm_deepseek_representativo_ontologia",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 105,
+      "decisao_REJECT": 114,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_scholar",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 104,
+      "decisao_REJECT": 115,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_geral",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 121,
+      "decisao_REJECT": 98,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_ontologia",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 101,
+      "decisao_REJECT": 118,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    },
+    {
+      "approach_id": "emb_representativo_google_scholar",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 203,
+      "decisao_REJECT": 16,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    },
+    {
+      "approach_id": "emb_representativo_google_geral",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 193,
+      "decisao_REJECT": 26,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    },
+    {
+      "approach_id": "emb_representativo_ontologia",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "decisao_ACCEPT": 201,
+      "decisao_REJECT": 18,
+      "decisao_PENDENTE": 0,
+      "pendente_reasons": {},
+      "N_tematico_unseen_esperado": 165,
+      "N_tematico_unseen_efetivo": 165,
+      "excluidos_do_tematico_por_pred_pendente": 0,
+      "urls_excluidas_por_pred_pendente": []
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+bloco,indicador,valor,unidade,arquivo_fonte,campo_fonte,observacao
+Repositorio,quantidade_documentos_pages,2356,registros,interface_consulta/RELATORIO_INDEXACAO.md,secao D (teste 1 e 2),identico a repository.db.pages e a fts_docs
+Repositorio,registros_entities,16441,registros,out_eval/e2e_definitivo/RELATORIO_ENCERRAMENTO_1787558816390.md,Status do Repository,
+Repositorio,registros_key_sentences,10997,registros,out_eval/e2e_definitivo/RELATORIO_ENCERRAMENTO_1787558816390.md,Status do Repository,
+Repositorio,tamanho_bytes,66826240,bytes,interface_consulta/RELATORIO_INDEXACAO.md,secao E,aprox 66.8 MB
+Repositorio,hash_sha256,92ed134c4c6350076d889733514bf2b249c0f87401c60cbcbb39f87dea10ac24,sha256,interface_consulta/RELATORIO_INDEXACAO.md,secao C,identico antes e depois da indexacao
+Repositorio,relacao_com_page_accept,2356 = 2356,,manifest_1787558816390.json + RELATORIO_ENCERRAMENTO,pages_stored=pages_post_accepted=pages_expanded,correspondencia exata 1:1
+Repositorio,processo_de_consolidacao,importacao automatica de structured_1787558816390.jsonl ao final da execucao sem chamada LLM adicional,,RELATORIO_ENCERRAMENTO_1787558816390.md,Status do Repository,1:1 sem perda nem duplicacao
+Indexacao,tecnologia,SQLite FTS5,,interface_consulta/build_retrieval_index.py,CREATE VIRTUAL TABLE fts_docs USING fts5,
+Indexacao,campos_indexados,"title, excerpt, main_text",,interface_consulta/build_retrieval_index.py,INDEXED_FIELDS,url e UNINDEXED (armazenado nao pesquisavel)
+Indexacao,tokenizador,unicode61 remove_diacritics 2,,interface_consulta/build_retrieval_index.py,FTS5_TOKENIZER,sem stemming sem stopwords
+Indexacao,normalizacao,NFC (Unicode),,interface_consulta/build_retrieval_index.py,APPLY_NFC_NORMALIZATION,aplicada na indexacao e na consulta
+Indexacao,ranqueamento,BM25 nativo FTS5,,interface_consulta/retrieval_service.py,bm25(fts_docs,5.0,2.0,1.0),menor=melhor ASC
+Indexacao,pesos_bm25,"title=5.0, excerpt=2.0, main_text=1.0",,interface_consulta/build_retrieval_index.py,BM25_WEIGHTS,heuristicos nao tunados experimentalmente
+Indexacao,estrategia_consulta,AND obrigatorio entre tokens citados individualmente,,interface_consulta/retrieval_service.py,compile_fts_query,gramatica FTS5 bruta neutralizada
+Indexacao,documentos_indexados,2356,registros,interface_consulta/RELATORIO_INDEXACAO.md,index_meta.document_count,
+Indexacao,tempo_construcao,2.584,segundos,interface_consulta/RELATORIO_INDEXACAO.md,secao E,
+Indexacao,tamanho_indice_bytes,76230656,bytes,interface_consulta/RELATORIO_INDEXACAO.md,secao E,114.07% do repositorio
+Indexacao,hash_retrieval_index_db,NAO_PERSISTIDO,,interface_consulta/RELATORIO_INDEXACAO.md,,nao inventar; so o hash do repository.db (origem) foi calculado
+Indexacao,integridade,7 testes + integrity-check nativo FTS5 + determinismo funcional (8 consultas) - todos PASS,,interface_consulta/RELATORIO_INDEXACAO.md,secoes D/H/Determinismo,
+Interface,tecnologia,Streamlit,,interface_consulta/app_streamlit.py,,
+Interface,independencia_score_crawler_bm25,confirmada,,interface_consulta/app_streamlit.py,secao Metadados do Semantic Crawler,score_url/score_page apenas exibidos como metadado rotulado
+Testes,quantidade_funcoes_test,58,funcoes test_*,interface_consulta/test_retrieval_service.py,contagem direta grep ^def test_,
+Testes,benchmark_relevancia_por_consulta,AUSENTE,,interface_consulta/CONSOLIDACAO_ARQUITETURA_INTERFACE.md,linha 390/480,decisao consciente e documentada
+Testes,metricas_Pk_Rk_MAP_nDCG,NAO_CALCULADAS,,interface_consulta/CONSOLIDACAO_ARQUITETURA_INTERFACE.md,linha 390/480,exigiria relevance judgments proprios por consulta

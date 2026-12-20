@@ -1,0 +1,26 @@
+# Versões observadas no ambiente de desenvolvimento (D:\...\.venv) em 2026-12-19, lidas dos metadados dos pacotes.
+# ATENÇÃO: é o ambiente ATUAL, não necessariamente idêntico ao de cada execução histórica.
+# Evidência por execução: manifest_*.json da coleta definitiva registra python 3.12.3, openai 2.41.1,
+# requests 2.34.2, beautifulsoup4 4.15.0, pypdf 6.13.2.
+# Python: 3.12.x
+aiohttp==3.14.1
+beautifulsoup4==4.15.0
+google-genai==2.8.0
+google-generativeai==0.8.6
+httpx==0.28.1
+networkx==3.6.1
+numpy==2.4.6
+openai==2.41.1
+openpyxl==3.1.5
+owlready2==0.50
+pandas==3.0.3
+pypdf==6.13.2
+python-dotenv==1.2.2
+rapidfuzz==3.14.5
+requests==2.34.2
+scikit-learn==1.9.0
+scipy==1.17.1
+sentence-transformers==5.5.1
+torch==2.12.0
+transformers==5.11.0
+pytest==9.1.1

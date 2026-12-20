@@ -1,0 +1,125 @@
+{
+  "n_tematico": 309,
+  "comparisons": [
+    {
+      "A": "llm_deepseek_representativo_google_geral",
+      "B": "llm_deepseek_representativo_google_scholar",
+      "ambos_corretos": 232,
+      "b_A_correto_B_incorreto": 6,
+      "c_A_incorreto_B_correto": 6,
+      "ambos_incorretos": 65,
+      "n_discordante": 12,
+      "acertos_A": 238,
+      "acertos_B": 238,
+      "diff_absoluta_acertos": 0,
+      "p_valor_exato_bilateral": 1.0,
+      "assimetria_favorece": "empate (sem assimetria)",
+      "label": "deepseek_geral_x_deepseek_scholar",
+      "holm_alpha_ajustado": 0.016666666666666666,
+      "holm_significativo_0_05": false,
+      "bruto_significativo_0_05": false
+    },
+    {
+      "A": "llm_deepseek_representativo_google_geral",
+      "B": "llm_deepseek_representativo_ontologia",
+      "ambos_corretos": 230,
+      "b_A_correto_B_incorreto": 8,
+      "c_A_incorreto_B_correto": 7,
+      "ambos_incorretos": 64,
+      "n_discordante": 15,
+      "acertos_A": 238,
+      "acertos_B": 237,
+      "diff_absoluta_acertos": 1,
+      "p_valor_exato_bilateral": 1.0,
+      "assimetria_favorece": "llm_deepseek_representativo_google_geral",
+      "label": "deepseek_geral_x_deepseek_ontologia",
+      "holm_alpha_ajustado": 0.025,
+      "holm_significativo_0_05": false,
+      "bruto_significativo_0_05": false
+    },
+    {
+      "A": "llm_deepseek_representativo_google_scholar",
+      "B": "llm_deepseek_representativo_ontologia",
+      "ambos_corretos": 231,
+      "b_A_correto_B_incorreto": 7,
+      "c_A_incorreto_B_correto": 6,
+      "ambos_incorretos": 65,
+      "n_discordante": 13,
+      "acertos_A": 238,
+      "acertos_B": 237,
+      "diff_absoluta_acertos": 1,
+      "p_valor_exato_bilateral": 1.0,
+      "assimetria_favorece": "llm_deepseek_representativo_google_scholar",
+      "label": "deepseek_scholar_x_deepseek_ontologia",
+      "holm_alpha_ajustado": 0.05,
+      "holm_significativo_0_05": false,
+      "bruto_significativo_0_05": false
+    },
+    {
+      "A": "llm_deepseek_representativo_google_geral",
+      "B": "llm_gemini_representativo_ontologia",
+      "ambos_corretos": 197,
+      "b_A_correto_B_incorreto": 41,
+      "c_A_incorreto_B_correto": 11,
+      "ambos_incorretos": 60,
+      "n_discordante": 52,
+      "acertos_A": 238,
+      "acertos_B": 208,
+      "diff_absoluta_acertos": 30,
+      "p_valor_exato_bilateral": 3.5887916129517805e-05,
+      "assimetria_favorece": "llm_deepseek_representativo_google_geral",
+      "label": "deepseek_geral_x_gemini_ontologia",
+      "holm_alpha_ajustado": 0.01,
+      "holm_significativo_0_05": true,
+      "bruto_significativo_0_05": true
+    },
+    {
+      "A": "llm_deepseek_representativo_google_geral",
+      "B": "llm_ollama_gemma2_representativo_ontologia",
+      "ambos_corretos": 201,
+      "b_A_correto_B_incorreto": 37,
+      "c_A_incorreto_B_correto": 27,
+      "ambos_incorretos": 44,
+      "n_discordante": 64,
+      "acertos_A": 238,
+      "acertos_B": 228,
+      "diff_absoluta_acertos": 10,
+      "p_valor_exato_bilateral": 0.26043547657665356,
+      "assimetria_favorece": "llm_deepseek_representativo_google_geral",
+      "label": "deepseek_geral_x_ollama_ontologia",
+      "holm_alpha_ajustado": 0.0125,
+      "holm_significativo_0_05": false,
+      "bruto_significativo_0_05": false
+    }
+  ],
+  "decomposicao_por_classe": {
+    "deepseek_geral_x_gemini_ontologia": {
+      "ACCEPT": {
+        "A_certo_B_errado": 0,
+        "B_certo_A_errado": 9,
+        "ambos_certos": 118,
+        "ambos_errados": 2
+      },
+      "REJECT": {
+        "A_certo_B_errado": 41,
+        "B_certo_A_errado": 2,
+        "ambos_certos": 79,
+        "ambos_errados": 58
+      }
+    },
+    "deepseek_geral_x_ollama_ontologia": {
+      "ACCEPT": {
+        "A_certo_B_errado": 16,
+        "B_certo_A_errado": 6,
+        "ambos_certos": 102,
+        "ambos_errados": 5
+      },
+      "REJECT": {
+        "A_certo_B_errado": 21,
+        "B_certo_A_errado": 21,
+        "ambos_certos": 99,
+        "ambos_errados": 39
+      }
+    }
+  }
+}

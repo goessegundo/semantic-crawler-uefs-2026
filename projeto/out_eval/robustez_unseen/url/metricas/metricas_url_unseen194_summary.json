@@ -1,0 +1,64 @@
+{
+  "regras_metodologicas": "Replica exata da logica de out_eval/pool_url_metrics_r1/compute_metrics_r1.py, restrita ao universo UNSEEN_194 (219 URLs, 165 tematicas). Nenhum threshold/regra alterado. Nenhum modelo/API reexecutado.",
+  "N_metricas_confirmado_165_em_todas": true,
+  "composicao_prevalencia": {
+    "full_tematico_total": 309,
+    "full_ACCEPT": 129,
+    "full_prevalencia_ACCEPT_pct": 41.7,
+    "unseen_tematico_total": 165,
+    "unseen_ACCEPT": 46,
+    "unseen_REJECT": 119,
+    "unseen_prevalencia_ACCEPT_pct": 27.9,
+    "nota": "registrada apenas como diferenca de composicao entre full e unseen; nao atribuida automaticamente a nenhuma metrica especifica nesta rodada"
+  },
+  "ranking_full_por_F1": [
+    "llm_deepseek_representativo_google_geral",
+    "llm_deepseek_representativo_ontologia",
+    "llm_deepseek_representativo_google_scholar",
+    "llm_ollama_gemma2_representativo_ontologia",
+    "llm_ollama_gemma2_representativo_google_scholar",
+    "llm_gemini_representativo_ontologia",
+    "llm_gemini_representativo_google_scholar",
+    "llm_gemini_representativo_google_geral",
+    "llm_ollama_gemma2_representativo_google_geral",
+    "emb_representativo_ontologia",
+    "emb_representativo_google_geral",
+    "emb_representativo_google_scholar",
+    "onto"
+  ],
+  "ranking_unseen_por_F1": [
+    "llm_deepseek_representativo_google_geral",
+    "llm_deepseek_representativo_ontologia",
+    "llm_deepseek_representativo_google_scholar",
+    "llm_gemini_representativo_google_scholar",
+    "llm_gemini_representativo_ontologia",
+    "llm_ollama_gemma2_representativo_google_scholar",
+    "llm_gemini_representativo_google_geral",
+    "llm_ollama_gemma2_representativo_ontologia",
+    "llm_ollama_gemma2_representativo_google_geral",
+    "emb_representativo_google_geral",
+    "emb_representativo_ontologia",
+    "emb_representativo_google_scholar",
+    "onto"
+  ],
+  "familias_ordenadas_por_F1_medio_full": [
+    "DeepSeek",
+    "Gemma",
+    "Gemini",
+    "Embedding",
+    "Ontologia"
+  ],
+  "familias_ordenadas_por_F1_medio_unseen": [
+    "DeepSeek",
+    "Gemini",
+    "Gemma",
+    "Embedding",
+    "Ontologia"
+  ],
+  "arquivos_gerados": {
+    "metricas_unseen": "<PROJECT_ROOT>\\out_eval\\robustez_unseen\\url\\metricas\\metricas_url_unseen194.csv",
+    "full_vs_unseen": "<PROJECT_ROOT>\\out_eval\\robustez_unseen\\url\\metricas\\full_vs_unseen194_url.csv",
+    "ranking": "<PROJECT_ROOT>\\out_eval\\robustez_unseen\\url\\metricas\\ranking_full_vs_unseen194_url.csv",
+    "ranking_familias": "<PROJECT_ROOT>\\out_eval\\robustez_unseen\\url\\metricas\\ranking_familias_url.csv"
+  }
+}

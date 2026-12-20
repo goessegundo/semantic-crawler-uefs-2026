@@ -1,0 +1,19 @@
+Confirmacao do N tematico por abordagem (Rodada 1)
+======================================================================
+Gold: ACCEPT=129 REJECT=180 PENDENTE=99 total=408 | tematico(ACCEPT+REJECT)=309
+
+onto                                               operacional(A/R/P)=388/ 20/  0  N_tematico=309  OK (309/309)
+llm_gemini_representativo_google_scholar           operacional(A/R/P)=307/100/  1  N_tematico=309  OK (309/309)
+llm_gemini_representativo_google_geral             operacional(A/R/P)=307/101/  0  N_tematico=309  OK (309/309)
+llm_gemini_representativo_ontologia                operacional(A/R/P)=307/101/  0  N_tematico=309  OK (309/309)
+llm_deepseek_representativo_google_scholar         operacional(A/R/P)=232/176/  0  N_tematico=309  OK (309/309)
+llm_deepseek_representativo_google_geral           operacional(A/R/P)=234/174/  0  N_tematico=309  OK (309/309)
+llm_deepseek_representativo_ontologia              operacional(A/R/P)=239/169/  0  N_tematico=309  OK (309/309)
+llm_ollama_gemma2_representativo_google_scholar    operacional(A/R/P)=244/164/  0  N_tematico=309  OK (309/309)
+llm_ollama_gemma2_representativo_google_geral      operacional(A/R/P)=271/137/  0  N_tematico=309  OK (309/309)
+llm_ollama_gemma2_representativo_ontologia         operacional(A/R/P)=237/171/  0  N_tematico=309  OK (309/309)
+emb_representativo_google_scholar                  operacional(A/R/P)=378/ 30/  0  N_tematico=309  OK (309/309)
+emb_representativo_google_geral                    operacional(A/R/P)=362/ 46/  0  N_tematico=309  OK (309/309)
+emb_representativo_ontologia                       operacional(A/R/P)=380/ 28/  0  N_tematico=309  OK (309/309)
+
+Todas as 13 abordagens avaliadas sobre exatamente as mesmas 309 URLs tematicas: SIM

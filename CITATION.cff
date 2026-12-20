@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Para citar este material, utilize os dados abaixo."
+title: "Aplicação de Large Language Models em Semantic Crawler para Aprimorar a Relevância na Coleta de Dados Não Estruturados"
+type: software
+version: 1.0.0
+authors:
+  - family-names: "Góes Batista Segundo"
+    given-names: "José Aloísio"
+    affiliation: "Universidade Estadual de Feira de Santana (UEFS)"
+repository-code: "https://github.com/goessegundo/semantic-crawler-uefs-2026"

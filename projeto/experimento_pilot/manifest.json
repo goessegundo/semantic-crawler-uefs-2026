@@ -1,0 +1,100 @@
+{
+  "experiment_dir": "<PROJECT_ROOT>\\experimento_pilot",
+  "experiment_run_id": "20260711T134227-5b48b810",
+  "started_at": "2026-07-11T13:42:27",
+  "approaches": {
+    "onto": {
+      "mode": "ontology",
+      "output_dir": "experimento_pilot\\onto",
+      "decisions_csv": "experimento_pilot\\onto\\decisions_1783788160248.csv",
+      "threshold": 0.05,
+      "page_threshold": 0.2,
+      "run_id": "20260711T134227-9dfe9bde",
+      "config_json": "experimento_pilot\\onto\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "dominio.owl",
+          "path": "<PROJECT_ROOT>\\dominio.owl",
+          "sha256": "0c226ce7f2fcfaa21982a13fce4b0335c4a6ecdca0c91e5b0619ec68eadaf48b",
+          "size_bytes": 7690322
+        }
+      ]
+    },
+    "emb_representativo_google_scholar": {
+      "mode": "embedding",
+      "output_dir": "experimento_pilot\\emb_representativo_google_scholar",
+      "decisions_csv": "experimento_pilot\\emb_representativo_google_scholar\\decisions_1783788383541.csv",
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "threshold": 0.05,
+      "page_threshold": 0.2,
+      "rep_file": "representativo_google_scholar.txt",
+      "rep_stem": "representativo_google_scholar",
+      "run_id": "20260711T134558-15160268",
+      "config_json": "experimento_pilot\\emb_representativo_google_scholar\\config.json",
+      "inputs": [
+        {
+          "name": "seeds.txt",
+          "path": "<PROJECT_ROOT>\\seeds.txt",
+          "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+          "size_bytes": 3656
+        },
+        {
+          "name": "representativo_google_scholar.txt",
+          "path": "<PROJECT_ROOT>\\representativo_google_scholar.txt",
+          "sha256": "47a26824813117393c2fd702ce7e4305826cd21863c6f62079d6697e2cf9796d",
+          "size_bytes": 6506
+        }
+      ]
+    }
+  },
+  "args": {
+    "seeds": "seeds.txt",
+    "domain": "Transtorno do Espectro Autista (TEA)",
+    "max_urls": 180,
+    "expand_depth": 1,
+    "expansion_policy": "observe_only",
+    "max_links_per_page": 15,
+    "language": null,
+    "experiment_dir": "experimento_pilot",
+    "save_pages": false,
+    "classify_pages": true,
+    "page_threshold": 0.2,
+    "onto_page_threshold": null,
+    "emb_page_threshold": null,
+    "extract": false,
+    "extract_llm": false,
+    "owl": "dominio.owl",
+    "threshold": 0.05,
+    "pt_only": false,
+    "rep_file": "representativo_google_scholar.txt",
+    "rep_files_llm": null,
+    "rep_files_emb": null,
+    "gen_profile": false,
+    "profile_out": "representativo_gerado.txt",
+    "llm_providers": [
+      "gemini"
+    ],
+    "llm_model": "models/gemini-3.1-flash-lite",
+    "llm_base_url": null,
+    "deepseek_model": "deepseek-v4-flash",
+    "deepseek_base_url": null,
+    "ollama_model": "gemma2:2b",
+    "ollama_models": null,
+    "ollama_base_url": null,
+    "emb_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "emb_threshold": 0.05,
+    "approaches": [
+      "ontology",
+      "embedding"
+    ],
+    "relevance_judgments": null,
+    "skip_eval": false
+  },
+  "finished_at": "2026-07-11T13:49:27"
+}

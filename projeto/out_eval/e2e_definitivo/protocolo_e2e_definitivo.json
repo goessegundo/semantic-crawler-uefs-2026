@@ -1,0 +1,549 @@
+{
+  "protocolo": "E2E-4/E2E-5/E2E-6 — Protocolo candidato da execução definitiva end-to-end",
+  "gerado_em": "2026-08-24",
+  "supersede": "out_eval/e2e_piloto/protocolo_piloto_e2e.json (protocolo do PILOTO, 150 URLs — não sobrescrito, permanece como registro do piloto)",
+  "principio_central": "Não maximizar HR/IR nem buscar profundidade ótima ou max_urls ótimo. O orçamento experimental primário passou a ser o custo computacional/financeiro das chamadas LLM (max_api_cost_usd=10.00, E2E-6), não mais o número de URLs (max_urls=-1, ilimitado). Profundidade e max_links_per_page também sem limite explícito, registrados apenas como características emergentes da exploração. max_runtime=48h é salvaguarda operacional, não orçamento principal. Formar o corpus persistido (structured_<rid>.jsonl) e o Repository SQLite derivado.",
+  "status_desta_rodada": "NÃO EXECUTADO. Comando candidato apresentado para auditoria externa e autorização explícita do usuário. Nenhuma coleta de rede/chamada DeepSeek foi realizada nesta rodada.",
+
+  "classificadores": {
+    "url_pre_download": {
+      "provider": "deepseek_api",
+      "model": "deepseek-v4-flash",
+      "representative_text_path": "representativo_google_geral.txt",
+      "representative_text_sha256": "38c7e5e1152b9fd52a7f72a4d8978f4714fd45d713b6a04e9255f1dda5aac987"
+    },
+    "pagina_pos_download": {
+      "provider": "deepseek_api",
+      "model": "deepseek-v4-flash",
+      "representative_text_path": "representativo_google_scholar.txt",
+      "representative_text_sha256": "47a26824813117393c2fd702ce7e4305826cd21863c6f62079d6697e2cf9796d"
+    },
+    "mecanismo": "dois LLMScorer independentes, --page-rep-file explicitamente informado",
+    "score_numerico": false,
+    "nota_terminologica": "LLMScorer é apenas o nome da classe; decisão ACCEPT/REJECT/None (falha->PENDENTE), sem threshold numérico neste caminho",
+    "status": "CONGELADO — não reaberto nesta rodada"
+  },
+
+  "seeds": {
+    "path": "seeds.txt",
+    "sha256": "46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee",
+    "n_urls": 44,
+    "correspondencia_gold_seeds_44": "exata",
+    "status": "CONGELADO — não reaberto nesta rodada"
+  },
+
+  "entrypoint": "crawl_massive.py",
+  "output_directory": "coleta_definitiva/",
+
+  "parametros_congelados": {
+    "expansion_policy": "hard",
+    "max_links_per_page": 0,
+    "max_urls": -1,
+    "max_urls_nota": "E2E-6: orçamento primário deixou de ser max_urls. -1 = sem teto explícito de URLs processadas (ver secao 'max_urls_ilimitado').",
+    "max_runtime_min": 2880,
+    "max_api_cost_usd": 10.00,
+    "max_api_cost_usd_nota": "E2E-6: orçamento financeiro como critério PRIMÁRIO de parada (ver seção 'orcamento_financeiro_e2e6').",
+    "enable_pdf_text": false,
+    "language": null,
+    "extract": true,
+    "extract_llm": false,
+    "robots_politeness": {
+      "respect_robots": true,
+      "robots_block_on_error": false,
+      "per_domain_delay_s": 1.0,
+      "global_delay_s": 0.0,
+      "aplicavel_a": "piloto E execução definitiva (mesma política, já congelada no piloto, não reaberta)"
+    },
+    "timeouts_retries": {
+      "http_timeout_s": 10.0,
+      "http_retries": 0,
+      "llm_timeout_s": 600,
+      "llm_network_retries": 0,
+      "llm_json_fallback_retry": "1 tentativa adicional com response_format=json_object apenas se a 1a resposta não produzir JSON parseável (não é retry de rede)",
+      "confirmado_como_comportamento_historico": true
+    }
+  },
+
+  "expand_depth": {
+    "decisao_final": "SEM TETO EXPLÍCITO (ilimitado) — depth < 0 remove o teto",
+    "valor_cli": -1,
+    "justificativa_metodologica": "A distância topológica de uma página em relação às seeds não constitui, por si só, critério de relevância temática. A exploração é controlada pelo orçamento máximo de URLs processadas (max_urls) e pelo limite de links expandidos por página (max_links_per_page), enquanto a profundidade é registrada como característica emergente do processo de crawling. A fronteira é FIFO (busca em largura), o que reduz o risco de mergulho imediato em um único ramo profundo.",
+    "implementacao": {
+      "arquivo": "runner.py",
+      "metodo_novo": "CrawlerPipeline._depth_allowed(depth) -> bool: expand_depth < 0 or depth < expand_depth",
+      "pontos_de_uso_alterados": [
+        "runner.py: allow_expand (antes: 'depth < self.expand_depth')",
+        "runner.py: CrawlerPipeline._expansion_decision (antes: 'depth >= self.expand_depth')"
+      ],
+      "compatibilidade_historica": "preservada integralmente para expand_depth in {0, 1, 2, 3, ...} — nenhuma mudança de comportamento para valores não-negativos",
+      "cli": "--expand-depth aceita valores negativos (argparse type=int, sem validação de range antes e depois da mudança); default inalterado (runner.py=0, crawl_massive.py=3)",
+      "manifest_checkpoint": "expand_depth não é persistido no checkpoint (comportamento pré-existente, inalterado); é gravado em manifest['limits']['expand_depth'] como -1, informativo"
+    },
+    "testes_novos": {
+      "arquivo": "tests/test_depth_unlimited.py",
+      "n_testes": 8,
+      "cobertura": [
+        "depth=0 preserva comportamento histórico",
+        "depth=1 preserva comportamento histórico",
+        "depth=3 preserva comportamento histórico",
+        "depth=-1 permite expansão além de depth 3 (testado até depth 6)",
+        "max_urls continua encerrando corretamente com depth ilimitado (stop_reason=max_urls)",
+        "queue_empty continua encerrando corretamente com depth ilimitado",
+        "resume preserva o comportamento de depth ilimitado sem reclassificar URLs já persistidas",
+        "_depth_allowed isolado (helper unitário)"
+      ]
+    },
+    "metricas_a_registrar_pos_execucao": [
+      "profundidade máxima efetivamente atingida",
+      "URLs visitadas por depth",
+      "páginas expandidas por depth",
+      "novas URLs descobertas por depth",
+      "frontier por depth",
+      "tempo/custo por depth quando aplicável"
+    ],
+    "proibicao": "depth não deve ser usado para tuning temático posterior — é uma variável descritiva do comportamento observado"
+  },
+
+  "max_links_per_page": {
+    "decisao_final": "SEM LIMITE EXPLÍCITO por página (max_links_per_page=0)",
+    "valor_cli": 0,
+    "distincao_metodologica": {
+      "experimentos_comparativos": "max_links_per_page=15 utilizado para controlar a composição do Banco de URLs e preservar diversidade estrutural durante a avaliação comparativa entre abordagens (ontologia/embeddings/LLM) — permanece válido e INALTERADO para esses experimentos.",
+      "execucao_definitiva": "ausência de limite explícito por página, permitindo que todos os links elegíveis (após filtro de região de conteúdo, esquema, canonicalização e dedup intra-página) de uma página relevante sejam submetidos ao fluxo normal de descoberta e posterior classificação semântica pelo classificador de URL. A escala global permanece limitada por max_urls=7500, max_runtime, expansion_policy=hard, robots/politeness e dedup global."
+    },
+    "auditoria_tecnica": {
+      "arquivo": "runner.py, linha ~641",
+      "codigo": "cap = (self.max_links_per_page if self.max_links_per_page > 0 else len(link_records)); if expand_mode == 'tunnel': cap = min(cap, self.max_tunnel_links); link_records = link_records[:cap]",
+      "semantica_de_0_ja_historica": "CONFIRMADO: max_links_per_page<=0 (0 ou negativo) já significava 'sem corte' antes desta rodada — é inclusive o DEFAULT em runner.py (default=0) e run_experiments.py (default=0); só crawl_massive.py tinha default=15 no próprio argparse da CLI. NENHUMA alteração de código foi necessária.",
+      "ordem_do_corte_confirmada": "o corte (slice [:cap]) ocorre em runner.py DEPOIS de extract_link_records (focused_crawler/discovery.py) já ter aplicado: (1) remoção de boilerplate/nav/header/footer/sidebar (região de conteúdo), (2) filtro de esquema (só http/https), (3) canonicalize() por link, (4) dedup intra-página (set 'seen' por target_url canonicalizado). Ou seja: remover o cap NÃO altera filtro, canonicalização ou dedup — só a quantidade de candidatos que passam adiante.",
+      "impacto_fora_da_contagem": "nenhum — não persiste em checkpoint (mesmo padrão de expand_depth, write-only informativo no manifest['limits']), não altera schema de discoveries.jsonl/manifest, não altera max_urls (contador 'processed' independente do tamanho da frontier)."
+    },
+    "analise_estrutural_offline_piloto": {
+      "fonte": "coleta_piloto_150/discoveries_1787542836188.jsonl (único artefato disponível — HTML bruto NÃO foi persistido no piloto, save_pages=False e sem pages_dir; portanto reprocessamento de HTML para contagem exata de links elegíveis pré-corte NÃO é possível)",
+      "limitacao_honesta": "a distribuição completa (P75/P90/P95/P99/máximo) de links elegíveis ANTES do corte não é reconstruível a partir dos artefatos do piloto, porque extract_link_records() já aplica o corte de 15 antes de qualquer registro ser gravado em discoveries.jsonl — o que foi truncado nunca foi persistido em lugar nenhum.",
+      "metodo_usado": "agrupamento de discoveries.jsonl por discovering_visit_id (não por source_url — 3 páginas com o mesmo final_url pós-redirect, ex. um DOI resolvendo para o mesmo artigo, produziam contagens somadas incorretamente por source_url; corrigido usando o identificador de visita, que é 1:1 por expansão real)",
+      "n_visitas_que_expandiram": 46,
+      "distribuicao_contagem_pos_corte": {"min": 2, "max": 15, "media": 11.28, "mediana": 14.5, "p75": 15, "p90": 15},
+      "visitas_que_bateram_exatamente_no_teto_de_15": 23,
+      "visitas_abaixo_de_15_contagem_exata_sem_truncamento": 23,
+      "interpretacao": "50% (23/46) das páginas que expandiram no piloto bateram exatamente no teto de 15 — evidência estrutural forte de que o corte estava truncando candidatos elegíveis em pelo menos metade dos casos reais, embora a magnitude exata do truncamento (quantos links além de 15 existiam) não seja recuperável dos artefatos existentes.",
+      "dominios_das_paginas_que_bateram_no_teto": {
+        "autismoerealidade.org.br": 9, "bjihs.emnuvens.com.br": 3, "medicina.afya.com.br": 2,
+        "www.tuasaude.com": 2, "bestpractice.bmj.com": 1, "drauziovarella.uol.com.br": 1,
+        "educadiversidade.unesp.br": 1, "www.psitto.com.br": 1, "www1.folha.uol.com.br": 1,
+        "g1.globo.com": 1, "biblioteca.cofen.gov.br": 1
+      },
+      "nota": "análise exclusivamente estrutural — não usa nem calcula relevância, HR, IR, Precision, Recall ou F1."
+    },
+    "frontier_flooding": {
+      "pergunta": "a ausência de limite cria risco técnico impeditivo ou apenas permite que o comportamento natural da arquitetura seja observado dentro do orçamento global?",
+      "resposta": "apenas o comportamento natural, dentro do orçamento global. max_urls=7500 é um teto absoluto sobre o número de classificações de URL, independente do tamanho da frontier (queue): o loop principal é 'while queue and processed < max_urls', e 'processed' incrementa uma vez por URL despachado da fila, nunca por link descoberto. Cada candidato REJECT ainda consome uma posição do orçamento, mas isso já era verdade com o cap de 15 — não é uma propriedade nova introduzida pela remoção do limite. A frontier FIFO (comportamento aproximado de busca em largura) não muda. expansion_policy=hard continua exigindo double-ACCEPT (URL e Página) antes de qualquer expansão, o que já filtra portais irrelevantes antes de poderem injetar muitos candidatos.",
+      "risco_operacional_nao_impeditivo": "checkpoint.json e discoveries.jsonl crescem com o tamanho da frontier (não com URLs processadas) — sem o cap, páginas com muitos links podem gerar uma frontier maior e portanto arquivos de estado maiores; é um custo de armazenamento/E/S, não um risco de corretude, custo financeiro ou terminação.",
+      "risco_de_composicao_fora_de_escopo_desta_decisao": "sem cap por página, um pequeno número de portais com alto fan-out (ex. autismoerealidade.org.br no piloto) pode contribuir desproporcionalmente mais candidatos à frontier do que outras seeds — exatamente o efeito que o limite de 15 mitigava nos experimentos COMPARATIVOS. Para a execução definitiva isso é aceito deliberadamente (item 2 da instrução do usuário): o classificador de URL, não um corte estrutural arbitrário, é responsável pela filtragem semântica. Não é tratado aqui como risco técnico, e nenhuma proposta de limite por domínio, priorização ou randomização foi feita (fora de escopo, conforme instrução)."
+    },
+    "impacto_financeiro": {
+      "max_urls_continua_limitando": "confirmado por leitura de código: 'processed' (número de classificações de URL) é incrementado uma vez por item despachado da fila, independentemente de quantos links a página que o descobriu continha; max_urls=7500 continua sendo o teto absoluto de chamadas de classificação de URL.",
+      "premissa_da_projecao_pessimista_permanece_valida": "a projeção pessimista de ~US$8,60 depende de (a) custo por visita observado/estimado e (b) número de visitas <= max_urls=7500 — nenhuma das duas premissas é afetada por max_links_per_page, que só influencia QUANTOS candidatos entram na frontier, não QUANTOS são classificados no total (isso é sempre <= 7500).",
+      "recalculo": "inalterado: US$3,15 (realista) / US$8,60 (pessimista) para 7500 visitas — ver seção orcamento_definitivo acima."
+    },
+    "decisao_metodologica": {
+      "alternativa_A_max_links_15": "preserva o corte usado nos experimentos comparativos; risco de impedir o classificador de URL de sequer avaliar candidatos elegíveis que aparecem depois do 15º link no documento (confirmado estruturalmente: 50% das expansões do piloto bateram no teto)",
+      "alternativa_B_max_links_0": "remove o corte; classificador de URL passa a ser o único filtro semântico dos candidatos descobertos; nenhuma contraindicação técnica forte identificada (max_urls continua limitando custo/escala; frontier FIFO e expansion_policy=hard preservados; único efeito colateral é crescimento de armazenamento de estado, não impeditivo)",
+      "escolhida": "B — max_links_per_page=0",
+      "criterio_aplicado": "preservar o comportamento natural do Semantic Crawler sem permitir risco técnico não controlado — nenhum risco técnico não controlado foi identificado; não se buscou um 'max_links ótimo', apenas a comparação binária 15 × ilimitado pedida."
+    },
+    "codigo_alterado": false,
+    "code_snapshot_sha256_inalterado": "e9f4d7df6652b80f63df388087293971b73b5b325a6874546a65c266b5bfb909",
+    "testes_novos": {
+      "arquivo": "tests/test_max_links_unlimited.py",
+      "n_testes": 3,
+      "cobertura": [
+        "max_links_per_page=0 não trunca (regressão que documenta o comportamento já existente)",
+        "max_links_per_page=15 ainda trunca (comportamento histórico preservado)",
+        "max_links_per_page negativo também é ilimitado (só '>0' ativa o corte)"
+      ]
+    }
+  },
+
+  "repository": {
+    "decisao": "Repository SQLite formado automaticamente ao final de cada execução de crawl_massive.py (COMPLETED ou INTERRUPTED), a partir do corpus primário já persistido (structured_<rid>.jsonl produzido por --extract).",
+    "implementacao": {
+      "arquivo": "crawl_massive.py",
+      "funcao_nova": "_import_repository(output_dir, structured_jsonl) -> str | None",
+      "db_path": "<output_dir>/repository.db (nome fixo, um banco por output_dir, compartilhado entre resumes do mesmo diretório)",
+      "chamada_llm_adicional": false,
+      "quando_roda": "após pipe.run() retornar normalmente (COMPLETED e INTERRUPTED); NÃO roda em FAILED (exceção não tratada, re-propagada antes de alcançar o ponto de import) — o structured_<rid>.jsonl parcial permanece em disco e pode ser importado manualmente depois com query_repo.py ou Repository.import_jsonl()",
+      "idempotencia": "upsert por url (Repository.upsert, ON CONFLICT DO UPDATE) — reimportar o mesmo arquivo, inclusive após --resume (append no structured_<rid>.jsonl), não duplica registros"
+    },
+    "validacao_offline": {
+      "fonte": "coleta_piloto_150/structured_1787542836188.jsonl (47 linhas, piloto real já executado)",
+      "diretorio_de_teste": "isolado (tmp_path do pytest / diretório de teste separado) — arquivos originais do piloto não foram alterados",
+      "resultado": "47 linhas JSONL == 47 registros em pages (1:1, sem perda nem duplicação); reimportação dupla do mesmo arquivo manteve 47 registros (idempotente); schema/colunas/entities/key_sentences conferidos",
+      "by_source_type_observado": {"general": 20, "government": 10, "ngo": 9, "news": 5, "academic": 3},
+      "by_language_observado": {"pt": 42, "en": 5},
+      "by_decision_url_observado": {"ACCEPT": 47}
+    },
+    "testes_novos": {
+      "arquivo": "tests/test_crawl_massive_repository.py",
+      "n_testes": 5,
+      "cobertura": [
+        "criação do repository.db com registros corretos",
+        "reimportação não duplica (idempotência)",
+        "resume (append no JSONL) absorve só as linhas novas, sem duplicar as existentes",
+        "ausência de structured_<rid>.jsonl não falha (retorna None, sem exceção)",
+        "importação real das 47 linhas do piloto (coleta_piloto_150) reproduz a validação offline manual"
+      ]
+    },
+    "corpus_primario_x_repositorio_operacional": "structured_<rid>.jsonl continua sendo o corpus primário persistido (fonte de verdade); repository.db é derivado, formado por import determinístico do JSONL — a separação é preservada; SQLite não é a única fonte do conteúdo coletado.",
+    "extract_flags": {
+      "--extract": "heurístico (StructuredExtractor), ligado por default em crawl_massive.py (desligável via --no-extract), sem custo de rede",
+      "--extract-llm": "NÃO existe como flag exposta em crawl_massive.py; hardcoded extract_llm=False em _build_namespace — não ativado nesta execução, preserva o mecanismo já usado no piloto sem introduzir uma terceira chamada LLM por página retida"
+    }
+  },
+
+  "stop_reason": {
+    "status": "auditado, correção da E2E-3A confirmada íntegra",
+    "logica": "queue_empty (default) -> shutdown (break explícito) -> max_runtime (break explícito) -> reclassificado para max_urls quando o loop termina sem break, a fila ainda tem itens E processed>=max_urls",
+    "testes": "tests/test_stop_reason.py (5 testes, cobertos pela suíte completa)"
+  },
+
+  "falhas_do_piloto_decomposicao": {
+    "fonte": "out_eval/e2e_piloto/RELATORIO_OPERACIONAL_PILOTO.md, seção 4",
+    "falhas_tecnicas_total": 33,
+    "decomposicao_mutuamente_exclusiva": {
+      "download_25": {"HTTP403": 12, "HTTP404": 4, "SSLError": 3, "HTTP500": 2, "ConnectionError": 2, "HTTP429": 2},
+      "pos_classificacao_8": {"insufficient_content": 5, "pdf_disabled": 2, "blocked_or_gated": 1}
+    },
+    "categoria_separada_nao_contada_como_falha": {
+      "robots_block": 5,
+      "motivo": "SKIPPED_ROBOTS é a política respect_robots=True funcionando como pretendido (bloqueio correto antes de qualquer tentativa de download), não uma falha técnica — por isso NÃO soma aos 33"
+    },
+    "explicacao_da_divergencia_25+8+5=38_vs_33": "a soma 38 citada na preparação desta sessão somava indevidamente a categoria robots (5, política, não falha) aos 33 de falha técnica real (25 download + 8 pós); com a decomposição correta e mutuamente exclusiva, 25+8=33 bate exatamente com o total relatado."
+  },
+
+  "orcamento_definitivo_historico_pre_E2E6": {
+    "nota": "SUPERSEDIDO por 'orcamento_financeiro_e2e6' abaixo — mantido apenas como registro histórico da rodada anterior (max_urls=7500 como orçamento primário). Não usar para decidir a execução definitiva.",
+    "max_urls": 7500,
+    "custo_por_visita_real_piloto": "US$0,06301632 / 150 = US$0,00042011",
+    "custo_por_visita_pessimista": "US$0,0011465 (cenário conservador pré-piloto)",
+    "projecao_realista_7500": "US$3,15 (0,00042011 * 7500)",
+    "projecao_pessimista_7500": "US$8,60 (0,0011465 * 7500)"
+  },
+
+  "auditoria_financeira_final_pre_E2E6": {
+    "nota": "Auditoria feita ANTES da decisão de tornar o orçamento financeiro o critério primário — motivou essa decisão. Três cenários com tarifa oficial + dados de tokens do piloto, para max_urls=7500 hipotético:",
+    "p_post_observado_piloto": "62/150 = 0,4133",
+    "confirmado_us8_60_usa_p_post_historico": "sim — p_post=0,4171 (E2E-2A, pré-piloto), não o 0,4133 observado no piloto; 100% cache-miss; off-peak; tokens médios pré-piloto (2683,8/5998,7), não os do piloto",
+    "cenario_1_observado": {"US_por_visita": 0.00042011, "total_7500": 3.15, "hipoteses": "tokens/cache reais do piloto, off-peak, p_post real embutido"},
+    "cenario_2_conservador_hipoteses_ja_usadas": {"US_por_visita": 0.00114650, "total_7500": 8.60, "hipoteses": "p_post histórico pré-piloto 0,4171, tokens médios pré-piloto, 100% cache-miss, off-peak"},
+    "cenario_3_extremo_operacional_p_post_1": {
+      "US_por_visita": 0.00343792,
+      "hipoteses": "7500 chamadas URL + 7500 chamadas Página (p_post=1), tokens médios REAIS do piloto, tarifa PEAK, 100% cache-miss",
+      "total_5000": 17.19, "total_6000": 20.63, "total_7000": 24.07, "total_7500": 25.78,
+      "observacao": "excede o saldo de US$10 informado pelo usuário por margem considerável — motivou a decisão de tratar o custo real acumulado (não uma projeção fixa por max_urls) como o critério de parada primário, via max_api_cost_usd"
+    },
+    "confirmado_max_urls_conta_cada_url_uma_vez": "sim — runner.py: processed += 1 incondicional, uma vez por URL despachada da fila, independentemente de ACCEPT/REJECT (runner.py, fim do corpo do loop while)"
+  },
+
+  "orcamento_financeiro_e2e6": {
+    "decisao": "max_api_cost_usd = 10.00 como critério PRIMÁRIO de parada. max_urls = -1 (ilimitado). Profundidade e max_links_per_page permanecem sem limite explícito (E2E-4/E2E-5, não reabertos). O Semantic Crawler explora naturalmente o grafo até consumir o orçamento financeiro previamente definido; URLs processadas e profundidade alcançada tornam-se RESULTADOS experimentais, não parâmetros arbitrariamente fixados.",
+    "saldo_real_da_conta_NAO_usado_como_criterio": "confirmado — max_api_cost_usd=10.00 é um teto LOCAL, explícito, reproduzível, registrado no manifest, independente do saldo efetivo da conta DeepSeek (que pode ser maior).",
+
+    "auditoria_telemetria_existente": {
+      "fatos_observados": [
+        "focused_crawler/telemetry.py::estimate_cost() (função pré-existente) usa uma tabela INTERNA antiga (PROVIDER_FALLBACK['deepseek']=(0.27,1.10) USD/1M tokens), SEM distinguir cache_hit/cache_miss — trata todo input_tokens (hit+miss somados) à tarifa cheia. Para deepseek-v4-flash, não casa por nome com MODEL_PRICING (que só tem 'deepseek-chat'/'deepseek-reasoner'), caindo no fallback de provedor.",
+        "cache_hit_tokens/cache_miss_tokens JÁ eram capturados por chamada (LLMCall, campos aditivos desde E2E-1) mas eram 'puramente aditivos' — não usados em NENHUM cálculo de custo antes desta rodada (confirmado por comentário no código-fonte).",
+        "O custo 'real' de US$0,063 reportado no piloto (RELATORIO_OPERACIONAL_PILOTO.md) foi calculado AD HOC (fora do código versionado) a partir de cache_hit_tokens/cache_miss_tokens brutos de llm_calls_<rid>.jsonl com a tarifa oficial — NÃO é o que estimated_cost calcula (que somaria ~US$0,195, tabela interna, sem cache).",
+        "llm_calls_<rid>.jsonl (TelemetryCollector.write_jsonl) só é escrito UMA VEZ, ao final de run() (modo 'w', sobrescreve) — NÃO é crash-safe: um crash real (exceção não tratada, kill do processo) antes do fim de run() perde TODAS as chamadas LLM feitas nesse processo, sem nenhum registro em disco.",
+        "decisions_<rid>.csv/jsonl, em contraste, é gravado e FLUSHED por URL, imediatamente (mesmo padrão que já garante idempotência de resume desde E2E-1B) — inclui, desde sempre, colunas pre_cost/post_cost (deltas do snapshot de custo do telemetry).",
+        "Há timestamp por visita (timestamp_iso em decisions.csv), mas NÃO há timestamp por chamada LLM individual nem detecção de horário peak/off-peak em tempo real."
+      ],
+      "limitacoes": [
+        "estimate_cost() (legado) não é adequado como base do orçamento: desatualizado, sem cache, ~3x mais caro que a tarifa oficial com cache real observada no piloto.",
+        "llm_calls_<rid>.jsonl não é fonte confiável para reconciliação pós-crash (não é crash-safe).",
+        "Não há detecção de peak/off-peak em tempo real por chamada."
+      ],
+      "proposta": "Duas novas funções cache-aware em telemetry.py (estimate_cost_actual, estimate_cost_budget) usando a tarifa oficial congelada; dois novos campos aditivos em LLMCall/TelemetryCollector.snapshot() (cost_actual, cost_budget); QUATRO novas colunas em decisions_<rid>.csv/jsonl (pre/post_cost_budget, pre/post_cost_actual) — reaproveitando o MESMO mecanismo já crash-safe (flush por linha) que garante idempotência de URL desde E2E-1B, em vez de depender de llm_calls.jsonl."
+    },
+
+    "modelo_de_custo": {
+      "formula": "C_total = Σ C_URL + Σ C_Page (apenas chamadas LLM efetivamente realizadas — não inclui HTTP, parsing local, Repository, extração heurística)",
+      "dois_acumuladores": {
+        "api_cost_estimated_actual_usd": "relatório — tarifa oficial OFF-PEAK, split de cache REAL da chamada. None quando split de cache não é reportado (nada é inventado).",
+        "api_cost_budget_usd": "decisão de parada — tarifa oficial PEAK, split de cache REAL quando disponível (fallback: 100% cache-miss sobre input_tokens se não reportado)."
+      },
+      "alternativa_escolhida_para_budget": "Alternativa 1 — peak + cache real (NÃO peak + 100%-cache-miss)",
+      "justificativa": "peak (2x off-peak) já garante que o orçamento nunca subestima o custo real em dólares, em QUALQUER horário de execução (peak-real >= off-peak-real sempre). Usar o split de cache REAL (não uma suposição) dentro dessa margem de 2x evita ser tão conservador a ponto de encerrar a exploração prematuramente: a auditoria financeira mostrou que peak+100%-cache-miss+p_post=1 chegaria a ~US$25,78 para 7500 visitas — um bound extremo/patológico, inadequado como política operacional de orçamento, que interromperia a coleta muito antes do gasto real em dólares justificar. Decisão não baseada em desempenho temático."
+    },
+
+    "tarifas_oficiais_congeladas": {
+      "fonte": "https://api-docs.deepseek.com/quick_start/pricing",
+      "ref_date": "2026-08-24",
+      "nota": "NÃO é eterna — versão congelada usada nesta dissertação.",
+      "off_peak": {"cache_hit": 0.007, "cache_miss": 0.22, "output": 0.66},
+      "peak": {"cache_hit": 0.014, "cache_miss": 0.44, "output": 1.32},
+      "peak_hours_utc": "01:00-04:00 e 06:00-10:00, segunda a sexta"
+    },
+
+    "semantica_max_api_cost_usd": {
+      "fluxo": [
+        "1. uma chamada LLM é realizada",
+        "2. tokens/custo dessa chamada são conhecidos (incluindo split de cache real, se reportado)",
+        "3. custo é acumulado em api_cost_budget_usd (tarifa peak)",
+        "4. verificado APENAS no limite entre visitas — antes de despachar a PRÓXIMA URL da fila, nunca no meio de uma visita já em andamento",
+        "5. se api_cost_budget_usd >= max_api_cost_usd: nenhuma nova URL inicia; execução encerra com stop_reason='max_api_cost'"
+      ],
+      "cli": "--max-api-cost-usd 10.00 (type=float, default=None=sem orçamento)"
+    },
+
+    "atomicidade_por_visita": {
+      "decisao": "budget check = boundary between URL visits (nunca entre URL classifier e Page classifier)",
+      "auditoria_do_fluxo_real": "CrawlerPipeline.run() processa uma visita por iteração do while, INTEIRAMENTE síncrona e sequencial: pré-classificação URL -> download condicional -> classificação Página condicional -> extração -> expansão -> processed+=1 -> só então volta ao topo do loop, onde o orçamento é reavaliado. Uma vez que uma URL é despachada (queue.popleft()), a visita SEMPRE é concluída até o fim, mesmo que o custo já tenha ultrapassado o teto no meio dela.",
+      "overshoot_maximo_estrutural": "exatamente 1 visita: 1 chamada de classificação de URL + NO MÁXIMO 1 chamada de classificação de Página (nunca mais — hard policy garante no máximo 1 chamada de Página por visita, sem retry de rede). Provado por teste (test_overshoot_maximo_e_o_custo_de_exatamente_uma_visita).",
+      "implementacao": "runner.py: while queue and self._urls_allowed(processed): [checks de shutdown/max_runtime/max_api_cost, todos com break] ; url, depth, tunnel_level = queue.popleft() ; <corpo da visita, sempre completo>"
+    },
+
+    "max_urls_ilimitado": {
+      "auditoria_previa": "confirmado: max_urls=0 já significava 'zero visitas' (processed(0) < max_urls(0) é falso, loop nunca roda) — NÃO era 'ilimitado'. -1 (ou qualquer negativo) NÃO funcionava antes: 'processed < -1' é sempre falso, loop jamais executaria — comportamento oposto ao desejado se usado sem a correção.",
+      "implementacao": "novo método CrawlerPipeline._urls_allowed(processed): max_urls < 0 or processed < max_urls. Substitui a condição direta do while. Preserva max_urls=0 (zero visitas) e todo valor positivo (comportamento histórico exato).",
+      "reclassificacao_stop_reason_ajustada": "o bloco que reclassifica queue_empty->max_urls no pós-loop agora exige self.max_urls >= 0 além de queue não-vazia — max_urls negativo NUNCA é reportado como causa da parada.",
+      "cli": "--max-urls aceita negativo em runner.py e crawl_massive.py (argparse type=int, sem validação de range antes/depois — igual ao padrão já usado para --expand-depth)."
+    },
+
+    "checkpoint": {
+      "campos_novos": ["api_cost_budget_usd", "api_cost_actual_usd", "n_calls_url", "n_calls_page"],
+      "compatibilidade": "checkpoint antigo sem esses campos continua legível — snap.get(chave, default) no resume; checkpoint novo restaura os valores via reconciliação (ver abaixo), não apenas o valor bruto salvo.",
+      "auditoria_estrutura_existente": "checkpoint.py é um JSON genérico (save_checkpoint/load_checkpoint) sobre o dict retornado por CrawlerPipeline._make_state() — adicionar chaves não quebra nada; expand_depth/max_links_per_page também NUNCA foram persistidos no checkpoint (mesmo padrão, write-only no manifest)."
+    },
+
+    "resume_e_reconciliacao": {
+      "requisito": "resume NÃO pode zerar api_cost_budget_usd (ex.: US$6 acumulado -> checkpoint -> interrupção -> resume DEVE continuar em US$6, não 0).",
+      "fonte_de_verdade_escolhida": "decisions_<rid>.jsonl (checkpoint + eventos posteriores seria mais complexo e ainda dependeria de uma fonte extra) — MESMA fonte já usada para reconciliar URLs (E2E-1B item 1), reaproveitada para custo: já é flushed por linha (crash-safe, independente de checkpoint_every), já é 1:1 por URL (garantia de dedup existente), já contém pre_cost_budget/post_cost_budget (novas colunas).",
+      "funcao_nova": "runner.py::_read_cost_reconciliation(jsonl_path) -> soma pre/post_cost_budget e pre/post_cost_actual de TODAS as linhas persistidas, conta n_calls_url/n_calls_page. Chamada no resume; o valor do checkpoint é usado só como max() de segurança (defesa em profundidade), não como fonte primária.",
+      "cenario_do_handoff_resolvido": "checkpoint diz US$5 -> 100 chamadas LLM adicionais persistidas em decisions.jsonl -> crash antes do próximo checkpoint -> resume: budget_base = max(checkpoint, reconciliação) = valor CORRETO reconstruído do jsonl, não os US$5 defasados. Provado por teste (test_reconciliacao_apos_crash_entre_checkpoints)."
+    },
+
+    "prevencao_de_dupla_contagem": {
+      "decisao": "NENHUM novo identificador de chamada foi necessário. A unidade de reconciliação é a LINHA de decisions.jsonl (1 por URL, já garantidamente única por rid pelo mecanismo de dedup/visited existente) — cada linha carrega o custo de exatamente 1 chamada URL + no máximo 1 chamada Página (garantia estrutural da arquitetura sequencial, não uma suposição). Reimportar/reler o mesmo arquivo não duplica porque a soma é sempre feita do zero sobre TODAS as linhas persistidas, nunca incrementalmente sobre um estado anterior mais um delta."
+    },
+
+    "stop_reason_novo": {
+      "valor": "max_api_cost",
+      "mapeamento_status": "max_api_cost -> COMPLETED (conclusão planejada pelo orçamento financeiro, mesma tabela de queue_empty/max_urls)",
+      "preservado": ["queue_empty -> COMPLETED", "max_urls -> COMPLETED (compatibilidade)", "max_runtime -> INTERRUPTED", "shutdown -> INTERRUPTED", "exceção -> FAILED"]
+    },
+
+    "manifest": {
+      "campos_novos": ["limits.max_api_cost_usd", "cost_budget_policy (política completa: tarifas, referência temporal, peak/cache-real, justificativa)", "execution_summary.api_cost_budget_usd", "execution_summary.api_cost_actual_usd", "execution_summary.api_cost_overshoot_usd", "execution_summary.n_calls_url", "execution_summary.n_calls_page"],
+      "manifest_inicial_RUNNING": "já registra max_api_cost_usd e cost_budget_policy ANTES da execução (build_crawl_manifest chamado antes de pipe.run()).",
+      "manifest_final": "execution_summary (= result['execution'] do runner) carrega os acumuladores finais."
+    },
+
+    "repository_apos_parada_por_custo": {
+      "confirmado": "_import_repository() em crawl_massive.py roda para QUALQUER stop_reason que retorna normalmente de pipe.run() — incluindo max_api_cost (só NÃO roda em FAILED, via exceção). structured_<rid>.jsonl permanece íntegro (mesma extração heurística, não alterada). SQLite importado normalmente, sem chamada LLM adicional."
+    },
+
+    "testes_novos_e2e6": {
+      "tests/test_telemetry_cost_official.py": 8,
+      "tests/test_budget_stop.py": 6,
+      "tests/test_budget_resume.py": 3,
+      "tests/test_max_urls_unlimited.py": 6,
+      "tests/test_manifest.py (2 novos)": 2,
+      "tests/test_crawl_massive_repository.py (1 novo)": 1,
+      "cobertura": [
+        "custo abaixo do teto -> continua; atinge/supera -> não inicia próxima visita",
+        "atomicidade: Página da visita corrente sempre processada mesmo perto/acima do teto",
+        "overshoot máximo = custo de exatamente 1 visita",
+        "URL REJECT acumula custo sem chamada de Página; orçamento reavaliado antes da próxima",
+        "custo cache-aware (peak=2x off-peak, fallback 100%-miss, None para não-DeepSeek)",
+        "max_urls positivo/zero preserva histórico; negativo ilimitado; interage corretamente com max_api_cost/queue_empty/max_runtime",
+        "checkpoint com custo; resume preserva (não zera); reconciliação pós-crash sem dupla contagem; visita já concluída não reprocessada; orçamento no teto após resume encerra antes de nova visita",
+        "manifest: cost_budget_policy presente/ausente conforme max_api_cost_usd; tarifas corretas",
+        "mapeamento stop_reason max_api_cost -> COMPLETED"
+      ],
+      "sem_rede_ou_chamada_de_api_real": true
+    }
+  },
+
+  "max_runtime": {
+    "valor_min": 2880,
+    "valor_h": 48,
+    "papel": "salvaguarda operacional, NÃO o orçamento principal (que passou a ser max_api_cost_usd, E2E-6)",
+    "criterios_de_parada": {
+      "termino_natural": "queue_empty (fronteira esgotada) -> COMPLETED",
+      "termino_planejado_por_orcamento": "max_api_cost (orçamento financeiro atingido) -> COMPLETED",
+      "compatibilidade": "max_urls atingido (se algum dia configurado como número positivo) -> COMPLETED",
+      "interrupcao_resumivel": ["max_runtime excedido -> INTERRUPTED, resumível com --resume", "shutdown (SIGINT/SIGTERM) -> INTERRUPTED, resumível com --resume"],
+      "falha": "exceção não tratada -> FAILED"
+    },
+    "suporte_tecnico_confirmado": "crawl_massive.py já expõe --max-runtime-min e liga pipe.max_runtime_s; testado em tests/test_stop_reason.py::test_stop_reason_max_runtime_preservado"
+  },
+
+  "checkpoint": {
+    "checkpoint_every": 200,
+    "justificativa": "valor default de crawl_massive.py; mantido (não recalibrado) — ajuste puramente operacional (frequência de segurança de resume), não uma decisão metodológica/temática",
+    "checkpoint_path": "coleta_definitiva/checkpoint.json",
+    "resume_idempotente": "confirmado pela suíte tests/test_resume_idempotencia.py + test_resume_preserva_depth_ilimitado + (E2E-6) test_budget_resume.py"
+  },
+
+  "ledger_financeiro_crash_safe_e2e6_hardening": {
+    "gap_identificado": "Entre uma chamada DeepSeek retornar (custo já conhecido, calculado em memória) e a linha da VISITA correspondente ser gravada em decisions.jsonl, existe uma janela onde outras etapas da mesma visita ainda rodam (download, extração estruturada, expansão) SEM try/except em runner.py. Um crash nessa janela perdia o custo da chamada inteiramente — a reconciliação anterior (baseada em decisions.jsonl, por VISITA) não via nada dessa chamada, mesmo ela tendo sido genuinamente cobrada pela DeepSeek.",
+    "solucao": "Ledger append-only (llm_ledger_<rid>.jsonl): TelemetryCollector.record() agora grava, faz flush() e fsync() de cada LLMCall IMEDIATAMENTE (write+fsync síncronos, mesma call stack de LLMScorer._record_call, sem I/O nem rede adicional entre o retorno da API e a gravação). Granularidade de CHAMADA, não de visita.",
+    "fonte_financeira_de_verdade": "llm_ledger_<rid>.jsonl substitui decisions_<rid>.jsonl como fonte de reconciliação pós-resume (_read_cost_reconciliation agora lê o ledger). checkpoint.json permanece só como apoio/otimização (max() de segurança, nunca fonte primária) — inalterado nessa função.",
+    "janela_residual_e_bound": "A única janela que resta é entre o retorno físico da chamada de API e o RETORNO da chamada fsync() local (uma única escrita de linha JSON, sem rede). Como o crawler é SEQUENCIAL (nunca duas chamadas LLM em voo ao mesmo tempo), o máximo de custo que pode escapar da persistência em qualquer crash é o de EXATAMENTE 1 chamada — nunca uma visita inteira (1 URL + 1 Página), como no desenho anterior. Prevenção de dupla contagem: cada chamada gera 1 call_id novo (nunca reemitido); uma URL reprocessada após crash gera uma chamada NOVA com call_id NOVO — os dois eventos são cobranças reais distintas, corretamente somadas (não é dupla contagem do mesmo evento).",
+    "campos_do_ledger": ["call_id", "visit_id (=url)", "stage", "ts", "provider", "model", "input_tokens", "cache_hit_tokens", "cache_miss_tokens", "output_tokens", "estimated_cost_actual", "estimated_cost_budget"],
+    "atomicidade_por_visita_preservada": "Não reaberta — o orçamento continua checado só entre visitas; uma visita já iniciada sempre é concluída por inteiro. max_api_cost continua mapeando para COMPLETED.",
+    "testes_novos": {
+      "tests/test_budget_ledger.py": 7,
+      "cobertura": [
+        "persistência imediata da chamada de URL (ledger tem a linha antes do fim da visita)",
+        "persistência imediata da chamada de Página",
+        "crash após chamada de URL, antes de decisions.jsonl -> custo não perdido (só no ledger)",
+        "crash após chamada de Página, antes de decisions.jsonl -> custo não perdido",
+        "reconciliação: ledger prevalece sobre checkpoint defasado/corrompido (max() de segurança)",
+        "prevenção de dupla contagem: reler o mesmo ledger múltiplas vezes não infla o total",
+        "resume próximo do limite financeiro encerra sem nova visita"
+      ]
+    }
+  },
+
+  "thresholds_inertes_llm_e2e6_hardening": {
+    "auditados": ["--threshold", "--emb-threshold", "--page-threshold"],
+    "confirmado_inertes_para_mode_llm_deepseek": true,
+    "evidencia": {
+      "--threshold": "CrawlerPipeline._score_url usa hasattr(scorer,'classify_url') como seam — LLMScorer expõe esse método, então retorna direto; self.threshold só é alcançado no ramo GraphOntologyScorer (sem esse método).",
+      "--emb-threshold": "só lido dentro do ramo mode=='embedding' de build_pipeline; nunca acessado para mode=='llm'.",
+      "--page-threshold": "sempre repassado ao PageClassifier, mas em _score_page, o ramo isinstance(scorer, LLMScorer) nunca compara contra self.threshold — só aparece em details['threshold'] (campo informativo, não usado na decisão)."
+    },
+    "acao": "Removidos do comando_definitivo_candidato e dos parâmetros experimentais do protocolo (flags PERMANECEM no código/CLI, usadas por --mode ontology/embedding).",
+    "testes_novos": {"tests/test_thresholds_inertes_llm.py": 5}
+  },
+
+  "execucao_interrompida_1787555380735": {
+    "nota": "A primeira tentativa de execução definitiva (run_id 1787555380735) foi iniciada e interrompida (de forma abrupta, não pelo mecanismo gracioso pretendido) após identificação do truncamento de main_text durante inspeção dos registros já persistidos. NÃO foi retomada. Artefatos preservados intactos, sem nenhuma correção retroativa.",
+    "posmortem": "out_eval/e2e_definitivo/POSMORTEM_EXECUCAO_INTERROMPIDA_1787555380735.md",
+    "resumo": {
+      "decisions": 373, "llm_ledger_calls": 492, "downloads": 165,
+      "discoveries": 3432, "structured_records": 68,
+      "custo_budget_acumulado_usd": 0.1528,
+      "checkpoint_processed": 200, "manifest_status_final": "RUNNING (nunca finalizado)"
+    },
+    "motivo_interrupcao": "truncamento de main_text em MAX_TEXT_CHARS=5000, incompatível com a política metodológica de não aplicar truncamentos artificiais ao conteúdo persistido",
+    "proxima_execucao": "novo run_id, novo diretório coleta_definitiva_final/ (não reutiliza nem sobrescreve coleta_definitiva/)"
+  },
+
+  "correcao_main_text_e2e6_hardening2": {
+    "usos_de_MAX_TEXT_CHARS_encontrados": [
+      {"arquivo": "focused_crawler/extraction/extractor.py", "linha_definicao": "MAX_TEXT_CHARS = 5000 (removida)", "linha_uso": "main_text = text[: self.MAX_TEXT_CHARS] -> corrigido para main_text = text", "ativo_no_protocolo": true},
+      {"arquivo": "focused_crawler/extraction/llm_extractor.py", "linha": "main_text = content[:5000] (magic number, não usa a constante nomeada)", "ativo_no_protocolo": false, "nota": "LLMStructuredExtractor só é usado com --extract-llm, hardcoded False em crawl_massive.py — NÃO ativo no protocolo definitivo. Mesmo padrão de truncamento identificado mas NÃO corrigido nesta rodada (fora do escopo solicitado: apenas StructuredExtractor.main_text)."}
+    ],
+    "escopo_confirmado_do_truncamento_antigo": {
+      "afetava_apenas": "o campo persistido main_text em StructuredExtractor",
+      "NAO_afetava": [
+        "classificação de Página (texto enviado ao DeepSeek vem de extract_clean_text() via PageClassifier/_score_page, caminho totalmente independente de extractor.py)",
+        "texto enviado ao DeepSeek (_build_page_prompt não trunca — comentário explícito no código: 'Sem truncamento aqui')",
+        "extração de entidades (_spot_entities roda sobre a variável 'text' completa, ANTES do corte)",
+        "seleção de key sentences (_extract_key_sentences roda sobre a mesma 'text' completa)",
+        "serialização JSONL (json.dumps apenas serializa o que main_text já contém)",
+        "Repository SQLite (coluna main_text é TEXT, sem limite; Repository.upsert não trunca)"
+      ],
+      "fato_vs_inferencia": "FATO (leitura direta do código): o corte só existia na linha 'main_text = text[:MAX_TEXT_CHARS]'. INFERÊNCIA: nenhum outro caminho de persistência/serialização introduz truncamento adicional — confirmado por leitura de db.py (upsert), _auto_import_db (só chama import_jsonl) e o schema SQL (TEXT sem VARCHAR(n))."
+    },
+    "correcao_aplicada": "focused_crawler/extraction/extractor.py: main_text = text (texto limpo integral); MAX_TEXT_CHARS removido (não substituído por outro teto). excerpt (300) e MAX_KEY_SENTENCES (5) preservados, inalterados.",
+    "validacao_end_to_end": "texto_limpo_completo -> structured JSONL completo -> SQLite completo, provado com textos de ~20.000 e ~100.000 caracteres, comparando tamanho E conteúdo (não só len()), incluindo trecho inicial e final.",
+    "gap_de_cobertura_do_code_snapshot_corrigido": "focused_crawler/extraction/extractor.py e llm_extractor.py NUNCA estiveram em _PIPELINE_CODE_FILES (achado durante esta correção) — adicionados nesta rodada; formam diretamente o corpus persistido e deveriam estar cobertos desde sempre.",
+    "testes_novos": {"tests/test_extractor_texto_integral.py": 6}
+  },
+
+  "auditoria_save_pages_e2e6_hardening2": {
+    "semantica_real_encontrada_ANTES_da_correcao": {
+      "o_que_salva": "HTML bruto completo (sem truncamento) da página, em texto",
+      "condicao_de_gravacao_original": "stored == True, i.e., SOMENTE páginas RETIDAS no corpus (post_status==COMPLETED and post_decision==ACCEPT sob hard policy) — REJEITADAS pelo classificador de Página NÃO geravam snapshot, mesmo tendo sido baixadas com sucesso e efetivamente analisadas",
+      "ponto_do_fluxo": "DEPOIS da classificação de Página (a condição depende de stored, que só é conhecido após a decisão)",
+      "mismatch_com_a_politica_desejada": "a preferência conceitual do usuário (URL ACCEPT -> download -> snapshot -> classificador Página -> decisão, preservando TODA página baixada e analisada, independente de ACCEPT/REJECT) NÃO correspondia ao comportamento original — corrigido nesta rodada"
+    },
+    "demais_pontos_auditados": {
+      "formato_extensao": "texto plano, extensão .html",
+      "diretorio": "<output_dir>/pages_<rid>/",
+      "nomenclatura": "page_<saved_idx:04d>.html — índice sequencial monotônico, não codifica URL/visit_id no nome (correlação via html_path em decisions.csv/jsonl e snapshot_path em downloads.jsonl)",
+      "relacao_com_visit_id": "indireta — via decisions.jsonl (visit_id + html_path na mesma linha)",
+      "relacao_com_url": "html salvo é o conteúdo já baixado (dl.html), correspondente ao final_url pós-redirect quando há redirecionamento; original_url/final_url continuam registrados separadamente em decisions.csv/downloads.jsonl",
+      "comportamento_com_redirects": "salva o conteúdo FINAL (pós-redirect); rastreabilidade preservada via campos final_url/redirected já existentes, não pelo nome do arquivo",
+      "snapshot_path_em_downloads_jsonl": "confirmado, sim — campo já existente, populado com o mesmo caminho de decisions.csv quando save_pages ativo",
+      "deduplicacao": "NENHUMA — duas URLs distintas que redirecionam para o MESMO final_url (final_url_duplicate=True) geram DOIS arquivos físicos com conteúdo idêntico, sob índices diferentes. Não corrigido nesta rodada (fora do escopo solicitado; documentado como comportamento conhecido)",
+      "risco_de_sobrescrita_ENCONTRADO_E_CORRIGIDO": "saved_idx (contador do próximo nome de arquivo) era restaurado apenas de snap.get('saved_idx', checkpoint) no resume — o MESMO tipo de defasagem que afetou processed/orçamento antes das correções anteriores. Um resume após crash com checkpoint desatualizado podia reiniciar saved_idx num valor MENOR que os arquivos já salvos e SOBRESCREVER snapshots existentes com conteúdo de outra URL. Corrigido: nova função _read_saved_idx(pages_dir) reconstrói o próximo índice seguro a partir dos arquivos page_*.html REALMENTE presentes em disco; resume usa max(checkpoint, reconciliado).",
+      "impacto_em_classificacao_expansao_ou_conteudo_enviado_aos_classificadores": "nenhum — save_pages é uma escrita de arquivo local, posicionada depois de toda decisão já ter sido tomada; não introduz chamada LLM nem altera nenhum caminho de decisão (provado por teste dedicado comparando execução idêntica com/sem a flag)."
+    },
+    "politica_corrigida": "salva toda página baixada com SUCESSO e efetivamente analisada pelo classificador de Página (download_status==COMPLETED and page_classifier is not None), independente de ACCEPT/REJECT. Quando não há page_classifier ativo (fora do escopo da execução definitiva), preserva o comportamento histórico (condicionado a stored).",
+    "decisao": "APROVADO para habilitar na próxima execução definitiva, após as duas correções acima (condição de gravação + reconciliação crash-safe de saved_idx)",
+    "testes_novos": {"tests/test_save_pages_snapshot.py": 8}
+  },
+
+  "impacto_de_armazenamento_snapshots": {
+    "fonte": "downloads_1787555380735.jsonl (execução interrompida) — 135 downloads COMPLETED com content_length real",
+    "estatisticas_observadas_bytes": {"media_com_outlier": 305759, "mediana": 61936, "p90": 280315, "max_um_outlier": 16163323, "media_sem_o_maior_outlier": 187418},
+    "total_135_paginas_reais": "≈39,4 MB (com o outlier de 16MB) / ≈24,6 MB (sem ele)",
+    "extrapolacao_para_orcamento_de_10_usd": "usando a taxa de custo/download observada (US$0,1528 / 165 downloads) como proporção, ≈10.800 downloads caberiam em US$10 -> ≈670 MB (mediana) a ≈2-3 GB (média, sensível a outliers de páginas muito grandes) de snapshots. ORDEM DE GRANDEZA: centenas de MB a poucos GB — não um risco técnico de disco para armazenamento local típico.",
+    "nota": "estimativa informativa, não usada para criar nenhum novo limite arbitrário — nenhum teto de armazenamento foi proposto ou implementado."
+  },
+
+  "code_snapshot": {
+    "code_snapshot_sha256_novo": "09ea8c72beed4cc765ffcab0cb7717aadcf139d5e710ba5bbcf04b9f69d84806",
+    "code_snapshot_sha256_anterior_ledger_e2e6": "1d1ea4dfe2efaba6dc408fbe251bed55e8d1e6b6b8ad2636babb54b79a4c76b2",
+    "code_snapshot_sha256_anterior_orcamento_e2e6": "bd14c5e7d5a7dc849bd0d355a789594694e02a0a2e970f71aae21e5712a690da",
+    "code_snapshot_sha256_anterior_max_links_e2e5": "e9f4d7df6652b80f63df388087293971b73b5b325a6874546a65c266b5bfb909",
+    "code_snapshot_sha256_pos_stop_reason_E2E_3A": "4f0ee31b3c2050b4b5d4a4b57ac1776296f17536d31ab03df295ed00923f7650",
+    "code_snapshot_sha256_gravado_no_protocolo_piloto_original": "9ca64ab76adeffdb39946cbf8161cdcfbab428992f8545aae7656f58917ac7c7",
+    "arquivos_alterados_nesta_rodada": ["focused_crawler/extraction/extractor.py", "runner.py", "focused_crawler/manifest.py (_PIPELINE_CODE_FILES ampliado)"],
+    "gerado_por": "focused_crawler.manifest._build_code_snapshot",
+    "resumo_das_alteracoes": [
+      "focused_crawler/extraction/extractor.py: MAX_TEXT_CHARS removido; main_text = text (integral, sem truncamento)",
+      "runner.py: condição de gravação de snapshot (--save-pages) corrigida de 'stored' para 'download_status==COMPLETED and page_classifier ativo' (com fallback ao comportamento antigo se não há page_classifier); nova função _read_saved_idx() reconcilia saved_idx a partir dos arquivos reais em pages_dir no resume (max() com o checkpoint, mesmo padrão já usado para custo/URLs)",
+      "focused_crawler/manifest.py: _PIPELINE_CODE_FILES ampliado com focused_crawler/extraction/extractor.py e llm_extractor.py (gap de cobertura pré-existente, corrigido)"
+    ],
+    "arquivos_nao_alterados_nesta_rodada": ["crawl_massive.py", "focused_crawler/scoring/llm.py", "focused_crawler/telemetry.py", "focused_crawler/repository/db.py", "focused_crawler/checkpoint.py"]
+  },
+
+  "suite_de_testes": {
+    "total": 213,
+    "passou": 213,
+    "falhou": 0,
+    "novos_testes_hardening2": 14,
+    "novos_testes_hardening1": 12,
+    "novos_testes_e2e6_orcamento": 26,
+    "novos_testes_acumulados_rodadas_anteriores": {
+      "tests/test_depth_unlimited.py": 8,
+      "tests/test_crawl_massive_repository.py": 5,
+      "tests/test_max_links_unlimited.py": 3
+    },
+    "sem_rede_ou_chamada_de_api_real": true
+  },
+
+  "necessidade_de_segunda_caracterizacao": {
+    "decisao": "NÃO necessária",
+    "motivo": "A antiga proposta de 450 URLs visava obter evidência sobre 'depth ideal'. Essa pergunta deixou de existir: a execução definitiva não usa profundidade nem max_urls como critério de parada (E2E-6: o orçamento passou a ser financeiro, agora crash-safe até o nível de chamada individual). Repository/import offline foi validado sem rede. O truncamento de main_text e a semântica de --save-pages foram auditados e corrigidos sem rede, com testes offline determinísticos (incluindo textos sintéticos de até 100.000 caracteres). Não há nenhuma informação ESSENCIAL ausente que só pudesse vir de uma nova coleta.",
+    "proibicoes_reafirmadas": "Nenhum ajuste de threshold, modelo, texto representativo, prompt, seeds, PDF, idioma ou expansion_policy foi feito ou é recomendado com base em desempenho temático — nem nesta rodada, nem em nenhuma etapa futura. As correções de main_text/save_pages são correções de implementação (bugs/gaps confirmados por leitura de código), não recalibrações temáticas."
+  },
+
+  "comando_definitivo_candidato_NAO_EXECUTADO": "python crawl_massive.py --mode llm --seeds seeds.txt --domain \"Transtorno do Espectro Autista (TEA)\" --rep-file representativo_google_geral.txt --page-rep-file representativo_google_scholar.txt --llm-provider deepseek_api --llm-model deepseek-v4-flash --expansion-policy hard --max-links-per-page 0 --max-urls -1 --expand-depth -1 --max-api-cost-usd 10.00 --save-pages --per-domain-delay 1.0 --global-delay 0.0 --respect-robots --checkpoint coleta_definitiva_final/checkpoint.json --checkpoint-every 200 --max-runtime-min 2880 --output-dir coleta_definitiva_final",
+
+  "questoes_pendentes_para_auditoria_externa": [
+    "confirmar que a política peak+cache-real (Alternativa 1) é aceitável para o acumulador de orçamento, em vez de peak+100%-cache-miss (Alternativa 2, mais conservadora mas para prematuramente)",
+    "confirmar checkpoint_every=200 como ajuste puramente operacional",
+    "confirmar max_api_cost_usd=10.00 como orçamento primário",
+    "confirmar remoção de --threshold/--emb-threshold/--page-threshold do comando (inertes, auditoria de código)",
+    "confirmar habilitação de --save-pages (política corrigida: toda página baixada+analisada, não só ACCEPT) e o impacto de armazenamento estimado (centenas de MB a poucos GB)",
+    "autorização explícita do usuário para EXECUTAR o comando acima (nenhuma execução ocorreu até esta rodada — a execução anterior, run_id 1787555380735, foi interrompida e não será retomada)"
+  ],
+
+  "riscos_residuais": [
+    "api_cost_estimated_actual_usd (relatório) assume sempre off-peak por chamada — pode subestimar levemente o custo real se a execução rodar parcialmente em peak; não afeta a decisão de parada (api_cost_budget_usd, peak, já conservador).",
+    "Se o provedor não reportar cache_hit/miss_tokens numa chamada isolada, o orçamento cai no fallback 100%-cache-miss só para ESSA chamada — mais conservador, nunca subestima.",
+    "checkpoint_every=200: em crash, até 200 URLs podem precisar ser relidas do ledger no resume — custo de I/O, não de corretude.",
+    "Janela residual teórica entre o retorno da API e o retorno de fsync() local: máximo de 1 chamada perdida em qualquer crash, dado o crawler sequencial.",
+    "Ausência de deduplicação de snapshots entre URLs que redirecionam para o mesmo final_url — duplica conteúdo físico em disco nesse cenário (documentado, não corrigido; impacto de armazenamento marginal frente à estimativa geral).",
+    "LLMStructuredExtractor (llm_extractor.py) mantém o mesmo padrão de truncamento (content[:5000]) — INATIVO no protocolo definitivo (extract_llm=False sempre), não corrigido nesta rodada por estar fora do escopo solicitado."
+  ],
+
+  "decisao_e2e_6_hardening2": "PRONTO PARA REINICIAR EXECUÇÃO DEFINITIVA (aguardando auditoria externa e autorização explícita do usuário — não reiniciar automaticamente)"
+}

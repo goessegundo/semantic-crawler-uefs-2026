@@ -1,0 +1,4 @@
+﻿abordagem,n_ACCEPT_tematico_processavel_base,ACCEPT_excluidos_PENDENTE_classificador,ACCEPT_restantes_para_recall,n_REJECT_tematico_processavel_base,REJECT_excluidos_PENDENTE_classificador,REJECT_restantes_para_recall
+llm_ollama_gemma2_representativo_google_scholar,43,13,30,114,15,99
+llm_ollama_gemma2_representativo_google_geral,43,14,29,114,14,100
+llm_ollama_gemma2_representativo_ontologia,43,12,31,114,14,100

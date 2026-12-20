@@ -1,0 +1,13 @@
+experiment,variant,mode,rep_file,total_urls,accepted,rejected,accept_rate
+llm_gemini_representativo_google_scholar,llm_gemini_representativo_google_scholar,llm,—,369,289,80,0.7832
+llm_gemini_representativo_google_geral,llm_gemini_representativo_google_geral,llm,—,369,285,84,0.7724
+llm_gemini_representativo_ontologia,llm_gemini_representativo_ontologia,llm,—,369,289,80,0.7832
+llm_deepseek_representativo_google_scholar,llm_deepseek_representativo_google_scholar,llm,—,321,198,123,0.6168
+llm_deepseek_representativo_google_geral,llm_deepseek_representativo_google_geral,llm,—,336,206,130,0.6131
+llm_deepseek_representativo_ontologia,llm_deepseek_representativo_ontologia,llm,—,336,216,120,0.6429
+llm_ollama_gemma2_representativo_google_scholar,llm_ollama_gemma2_representativo_google_scholar,llm,—,352,168,184,0.4773
+llm_ollama_gemma2_representativo_google_geral,llm_ollama_gemma2_representativo_google_geral,llm,—,340,219,121,0.6441
+llm_ollama_gemma2_representativo_ontologia,llm_ollama_gemma2_representativo_ontologia,llm,—,328,185,143,0.564
+emb_representativo_google_scholar,emb_representativo_google_scholar,embedding,—,375,358,17,0.9547
+emb_representativo_google_geral,emb_representativo_google_geral,embedding,—,346,323,23,0.9335
+emb_representativo_ontologia,emb_representativo_ontologia,embedding,—,375,362,13,0.9653

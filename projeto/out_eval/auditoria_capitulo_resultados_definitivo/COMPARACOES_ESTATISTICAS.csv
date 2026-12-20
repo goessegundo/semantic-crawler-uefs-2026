@@ -1,0 +1,28 @@
+escopo,estagio,par,teste,b,c,n_discordante,p_valor,metrica,diferenca_A_menos_B,ic95_lo,ic95_hi,inclui_zero,B_bootstrap,seed,arquivo_fonte
+FULL,URL,DeepSeek Geral x Gemini Ontologia,McNemar exato bilateral,41,11,52,0.000035888,,,,,,,,out_eval/pool_url_metrics_r2/mcnemar_r2.json
+FULL,URL,DeepSeek Geral x Gemini Ontologia,Bootstrap pareado estratificado,,,,,Precision,0.100974,0.063213,0.140877,FALSE,10000,20260807 (SeedSequence.spawn),out_eval/pool_url_metrics_r3/bootstrap_r3.json
+FULL,URL,DeepSeek Geral x Gemini Ontologia,Bootstrap pareado estratificado,,,,,Recall,-0.069767,-0.116279,-0.031008,FALSE,10000,20260807 (SeedSequence.spawn),out_eval/pool_url_metrics_r3/bootstrap_r3.json
+FULL,URL,DeepSeek Geral x Gemini Ontologia,Bootstrap pareado estratificado,,,,,F1,0.053237,0.018288,0.087522,FALSE,10000,20260807 (SeedSequence.spawn),out_eval/pool_url_metrics_r3/bootstrap_r3.json
+FULL,URL,DeepSeek Geral x Gemini Ontologia,Bootstrap pareado estratificado,,,,,BalancedAccuracy,0.07345,0.034044,0.111757,FALSE,10000,20260807 (SeedSequence.spawn),out_eval/pool_url_metrics_r3/bootstrap_r3.json
+FULL,URL,DeepSeek Geral x Gemini Ontologia,Bootstrap pareado estratificado,,,,,MCC,0.096753,0.024396,0.167324,FALSE,10000,20260807 (SeedSequence.spawn),out_eval/pool_url_metrics_r3/bootstrap_r3.json
+FULL,URL,DeepSeek Geral x Gemma Ontologia,McNemar exato bilateral,37,27,64,0.260435477,,,,,,,,out_eval/pool_url_metrics_r2/mcnemar_r2.json
+FULL,URL,DeepSeek Geral x Gemma Ontologia,Bootstrap pareado estratificado,,,,,Precision,0.020064,-0.03088,0.071415,TRUE,10000,20260807 (SeedSequence.spawn),out_eval/pool_url_metrics_r3/bootstrap_r3.json
+FULL,URL,DeepSeek Geral x Gemma Ontologia,Bootstrap pareado estratificado,,,,,Recall,0.077519,0.007752,0.147287,FALSE,10000,20260807 (SeedSequence.spawn),out_eval/pool_url_metrics_r3/bootstrap_r3.json
+FULL,URL,DeepSeek Geral x Gemma Ontologia,Bootstrap pareado estratificado,,,,,F1,0.041457,-0.006753,0.08974,TRUE,10000,20260807 (SeedSequence.spawn),out_eval/pool_url_metrics_r3/bootstrap_r3.json
+FULL,URL,DeepSeek Geral x Gemma Ontologia,Bootstrap pareado estratificado,,,,,BalancedAccuracy,0.03876,-0.010013,0.086953,TRUE,10000,20260807 (SeedSequence.spawn),out_eval/pool_url_metrics_r3/bootstrap_r3.json
+FULL,URL,DeepSeek Geral x Gemma Ontologia,Bootstrap pareado estratificado,,,,,MCC,0.081299,-0.014225,0.17644,TRUE,10000,20260807 (SeedSequence.spawn),out_eval/pool_url_metrics_r3/bootstrap_r3.json
+FULL,Pagina,DeepSeek Scholar x Gemini Scholar,McNemar exato bilateral,8,5,13,0.5810546875,,,,,,,,out_eval/metricas_conteudo_408/inferencial/mcnemar_deepseek_scholar_vs_gemini_scholar.csv
+FULL,Pagina,DeepSeek Scholar x Gemini Scholar,Bootstrap pareado estratificado,,,,,Precision,0.0558,0.0112,0.1028,FALSE,10000,42 (default_rng),out_eval/metricas_conteudo_408/inferencial/bootstrap_differences_deepseek_vs_gemini.csv
+FULL,Pagina,DeepSeek Scholar x Gemini Scholar,Bootstrap pareado estratificado,,,,,Recall,-0.0381,-0.0762,-0.0095,FALSE,10000,42 (default_rng),out_eval/metricas_conteudo_408/inferencial/bootstrap_differences_deepseek_vs_gemini.csv
+FULL,Pagina,DeepSeek Scholar x Gemini Scholar,Bootstrap pareado estratificado,,,,,Specificity,0.0414,0.0118,0.0769,FALSE,10000,42 (default_rng),out_eval/metricas_conteudo_408/inferencial/bootstrap_differences_deepseek_vs_gemini.csv
+FULL,Pagina,DeepSeek Scholar x Gemini Scholar,Bootstrap pareado estratificado,,,,,F1,0.0103,-0.0223,0.041,TRUE,10000,42 (default_rng),out_eval/metricas_conteudo_408/inferencial/bootstrap_differences_deepseek_vs_gemini.csv
+UNSEEN_194,URL,DeepSeek Geral x Gemini Ontologia,McNemar exato bilateral,26,3,29,0.00001524,,,,,,,,out_eval/robustez_unseen/url/inferencia/resumo_rodada6.json
+UNSEEN_194,URL,DeepSeek Geral x Gemini Ontologia,Bootstrap pareado estratificado,,,,,Precision,0.1184,0.066,0.1804,FALSE,10000,20260807 (SeedSequence.spawn),out_eval/robustez_unseen/url/inferencia/resumo_rodada6.json
+UNSEEN_194,URL,DeepSeek Geral x Gemini Ontologia,Bootstrap pareado estratificado,,,,,Recall,-0.0652,-0.1522,0.0,TRUE,10000,20260807 (SeedSequence.spawn),out_eval/robustez_unseen/url/inferencia/resumo_rodada6.json
+UNSEEN_194,URL,DeepSeek Geral x Gemini Ontologia,Bootstrap pareado estratificado,,,,,F1,0.0906,0.0353,0.1465,FALSE,10000,20260807 (SeedSequence.spawn),out_eval/robustez_unseen/url/inferencia/resumo_rodada6.json
+UNSEEN_194,URL,DeepSeek Geral x Gemma Ontologia,McNemar exato bilateral,24,14,38,0.14330665,,,,,,,,out_eval/robustez_unseen/url/inferencia/resumo_rodada6.json
+UNSEEN_194,URL,DeepSeek Geral x Gemma Ontologia,Bootstrap pareado estratificado,,,,,Precision,0.066,-0.0171,0.1508,TRUE,10000,20260807 (SeedSequence.spawn),out_eval/robustez_unseen/url/inferencia/resumo_rodada6.json
+UNSEEN_194,Pagina,DeepSeek Scholar x Gemini Scholar,McNemar exato bilateral,5,2,7,0.453125,,,,,,,,out_eval/robustez_unseen/pagina/inferencia/resumo_rodada3.json
+UNSEEN_194,Pagina,DeepSeek Scholar x Gemini Scholar,Bootstrap pareado estratificado,,,,,Precision,0.0689,-0.0143,0.1522,TRUE,10000,20260807 (default_rng),out_eval/robustez_unseen/pagina/inferencia/resumo_rodada3.json
+UNSEEN_194,Pagina,DeepSeek Scholar x Gemini Scholar,Bootstrap pareado estratificado,,,,,Recall,-0.0233,-0.0698,0.0,TRUE,10000,20260807 (default_rng),out_eval/robustez_unseen/pagina/inferencia/resumo_rodada3.json
+UNSEEN_194,Pagina,DeepSeek Scholar x Gemini Scholar,Bootstrap pareado estratificado,,,,,F1,0.0274,-0.0247,0.0783,TRUE,10000,20260807 (default_rng),out_eval/robustez_unseen/pagina/inferencia/resumo_rodada3.json

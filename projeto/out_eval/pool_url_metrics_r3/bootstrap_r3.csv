@@ -1,0 +1,11 @@
+label,A,B,metrica,observado,bootstrap_media,bootstrap_mediana,ic95_lo,ic95_hi,ic95_inclui_zero,prop_diff_maior_0,prop_diff_menor_0,prop_diff_igual_0,n_replicas_validas,n_replicas_nan
+deepseek_geral_x_gemini_ontologia,llm_deepseek_representativo_google_geral,llm_gemini_representativo_ontologia,precision,0.100974,0.101064,0.100384,0.063213,0.140877,False,1.0,0.0,0.0,10000,0
+deepseek_geral_x_gemini_ontologia,llm_deepseek_representativo_google_geral,llm_gemini_representativo_ontologia,recall,-0.069767,-0.069628,-0.069767,-0.116279,-0.031008,False,0.0,0.9997,0.0003,10000,0
+deepseek_geral_x_gemini_ontologia,llm_deepseek_representativo_google_geral,llm_gemini_representativo_ontologia,f1,0.053237,0.053117,0.05322,0.018288,0.087522,False,0.9983,0.0017,0.0,10000,0
+deepseek_geral_x_gemini_ontologia,llm_deepseek_representativo_google_geral,llm_gemini_representativo_ontologia,ba,0.07345,0.073292,0.073385,0.034044,0.111757,False,1.0,0.0,0.0,10000,0
+deepseek_geral_x_gemini_ontologia,llm_deepseek_representativo_google_geral,llm_gemini_representativo_ontologia,mcc,0.096753,0.096915,0.096901,0.024396,0.167324,False,0.9954,0.0046,0.0,10000,0
+deepseek_geral_x_ollama_ontologia,llm_deepseek_representativo_google_geral,llm_ollama_gemma2_representativo_ontologia,precision,0.020064,0.020148,0.019915,-0.03088,0.071415,True,0.7779,0.2204,0.0017,10000,0
+deepseek_geral_x_ollama_ontologia,llm_deepseek_representativo_google_geral,llm_ollama_gemma2_representativo_ontologia,recall,0.077519,0.076925,0.077519,0.007752,0.147287,False,0.9792,0.0123,0.0085,10000,0
+deepseek_geral_x_ollama_ontologia,llm_deepseek_representativo_google_geral,llm_ollama_gemma2_representativo_ontologia,f1,0.041457,0.04138,0.041033,-0.006753,0.08974,True,0.9533,0.0462,0.0005,10000,0
+deepseek_geral_x_ollama_ontologia,llm_deepseek_representativo_google_geral,llm_ollama_gemma2_representativo_ontologia,ba,0.03876,0.038584,0.038178,-0.010013,0.086953,True,0.9377,0.0618,0.0005,10000,0
+deepseek_geral_x_ollama_ontologia,llm_deepseek_representativo_google_geral,llm_ollama_gemma2_representativo_ontologia,mcc,0.081299,0.08085,0.080321,-0.014225,0.17644,True,0.9517,0.0478,0.0005,10000,0

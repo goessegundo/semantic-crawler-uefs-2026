@@ -1,0 +1,46 @@
+indicador,valor,unidade,arquivo_fonte,campo_fonte,observacao
+run_id,1787558816390,,coleta_definitiva_final/manifest_1787558816390.json,run_id,execucao valida/final
+execucao_descartada_anterior,1787555380735,,coleta_definitiva/manifest_1787555380735.json,run_id,interrompida por bug de truncamento de main_text; corrigido antes da final
+classificador_url,llm_deepseek_representativo_google_geral (deepseek_api / deepseek-v4-flash),,manifest_1787558816390.json,url_classifier,representative_text=representativo_google_geral.txt
+classificador_pagina,llm_deepseek_representativo_google_scholar (deepseek_api / deepseek-v4-flash),,manifest_1787558816390.json,page_classifier,representative_text=representativo_google_scholar.txt
+hash_texto_representativo_url,38c7e5e1152b9fd52a7f72a4d8978f4714fd45d713b6a04e9255f1dda5aac987,sha256,manifest_1787558816390.json,url_classifier.representative_text.hash.sha256,
+hash_texto_representativo_pagina,47a26824813117393c2fd702ce7e4305826cd21863c6f62079d6697e2cf9796d,sha256,manifest_1787558816390.json,page_classifier.representative_text.hash.sha256,
+seeds,44,URLs,manifest_1787558816390.json,seeds.hash,sha256 46520b740d9f52c1879fc25914125c6b106b302544a2dd1e37ec580c6ee58dee
+expansion_policy,hard,,manifest_1787558816390.json,cli_args_resolved.expansion_policy,
+expand_depth_configurado,-1 (ilimitado),,manifest_1787558816390.json,cli_args_resolved.expand_depth,
+profundidade_observada_maxima,3,,RELATORIO_ENCERRAMENTO_1787558816390.md,tabela depth/visitas,depth0=44 depth1=510 depth2=2876 depth3=6743
+max_links_per_page,0 (ilimitado),,manifest_1787558816390.json,cli_args_resolved.max_links_per_page,
+max_urls,-1 (ilimitado),,manifest_1787558816390.json,cli_args_resolved.max_urls,
+timeout_http,10.0,segundos,manifest_1787558816390.json,timeouts.http_timeout_s,constante hardcoded em downloader.py sem flag CLI
+timeout_llm,600,segundos,manifest_1787558816390.json,timeouts.llm_timeout_s,default de LLMScorer.timeout_s sem flag CLI propria
+retries_http,0,,manifest_1787558816390.json,retries.http,
+retries_llm,1 nova tentativa apenas se 1a resposta nao produzir JSON parseavel (DeepSeek),,manifest_1787558816390.json,retries.llm,nao e retry de rede/timeout
+robots_respeitado,True,,manifest_1787558816390.json,politeness.robots_respected,robots_block_on_error=False
+pdf_habilitado,False,,manifest_1787558816390.json,pdf_enabled,
+checkpoint_every,200,URLs,manifest_1787558816390.json,cli_args_resolved.checkpoint_every,
+duracao_maxima_configurada,2880,minutos,manifest_1787558816390.json,limits.max_runtime_min,nao acionada (execucao durou 6h27m)
+orcamento_maximo,10.00,USD,manifest_1787558816390.json,limits.max_api_cost_usd,
+controle_preventivo_orcamento,estimated_cost_budget (tarifa PEAK DeepSeek sobre split de cache real; checado entre visitas),,RECONCILIACAO_FINANCEIRA_E2E.md,secao 4.1,nunca subestima o gasto real
+condicao_real_de_parada,max_api_cost -> status COMPLETED; fila NAO vazia (nao e saturacao da fronteira),,manifest_1787558816390.json + RELATORIO_ENCERRAMENTO,execution_summary.stop_reason,queue_remaining=54923
+duracao_efetiva,6h26m58s,,RELATORIO_ENCERRAMENTO_1787558816390.md,secao Tempos,inicio 2026-08-24T05:06:56 fim 11:33:54
+fronteira_ao_encerrar,54923,URLs na fila,manifest_1787558816390.json,execution_summary.queue_remaining,
+urls_descobertas,65096,URLs,manifest_1787558816390.json,execution_summary.urls_discovered,
+urls_pre_classificadas,10173,URLs,manifest_1787558816390.json,execution_summary.urls_pre_classified,
+urls_pre_aceitas,7522,URLs,manifest_1787558816390.json,execution_summary.urls_pre_accepted,
+downloads_tentados,5175,,manifest_1787558816390.json,execution_summary.downloads_attempted,
+downloads_bem_sucedidos,4223,,manifest_1787558816390.json,execution_summary.downloads_succeeded,
+paginas_pos_classificadas,3353,,manifest_1787558816390.json,execution_summary.pages_post_classified,universo temático de Página com decisão válida
+page_accept,2356,,manifest_1787558816390.json,execution_summary.pages_post_accepted,igual a pages_stored e pages_expanded
+page_reject,997,,METRICAS_EFETIVIDADE_E2E.md,secao 3,2356+997=3353
+falhas_tecnicas_totais,1822,,manifest_1787558816390.json,execution_summary.technical_failures,ver decomposicao por motivo no relatorio de encerramento
+falhas_llm,0,de 13526 chamadas,manifest_1787558816390.json,execution_summary.llm.failures,
+HR_autoreferenciado,0.70265,proporcao,METRICAS_EFETIVIDADE_E2E.md,secao 3,NAO e harvest_rate gold-relativa; = 2356/3353
+IR_autoreferenciado,0.29735,proporcao,METRICAS_EFETIVIDADE_E2E.md,secao 3,= 997/3353
+HR_wilson_ic95_lo,0.68696,proporcao,METRICAS_EFETIVIDADE_E2E.md,secao 4,
+HR_wilson_ic95_hi,0.71789,proporcao,METRICAS_EFETIVIDADE_E2E.md,secao 4,Clopper-Pearson em paralelo: [0.68686;0.71809]
+custo_preventivo_acumulado_budget_peak,10.00808197,USD,RECONCILIACAO_FINANCEIRA_E2E.md,secao 4.1,criterio de parada; bate com manifest.api_cost_budget_usd
+custo_referencia_observado_offpeak,5.00402528,USD,RECONCILIACAO_FINANCEIRA_E2E.md,secao 4.2,NAO e fatura real; estimativa de piso assumindo 100% off-peak
+custo_terceiro_campo_nao_confiavel,13.98361389,USD,RECONCILIACAO_FINANCEIRA_E2E.md,secao 4.3,tabela de precos generica/antiga; recomendado nao citar
+tokens_input_total,51460527,tokens,manifest_1787558816390.json,execution_summary.llm.total_input_tokens,
+tokens_output_total,81156,tokens,manifest_1787558816390.json,execution_summary.llm.total_output_tokens,
+n_calls_llm_total,13526,chamadas,manifest_1787558816390.json,execution_summary.llm.n_calls,pre=10173 post=3353

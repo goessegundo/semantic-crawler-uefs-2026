@@ -1,0 +1,40 @@
+# Segredos e ambiente local
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# Caches e temporários
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.tmp
+*.swp
+Thumbs.db
+.DS_Store
+
+# Conteúdo de terceiros e artefatos reconstruíveis (não versionar)
+pages/
+pages_*/
+*.html
+*.htm
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Ontologia: redistribuição depende de verificação de licença
+*.owl
+
+# Modelos baixados e arquivos compactados
+*.safetensors
+*.bin
+*.pt
+*.gguf
+*.7z
+*.zip

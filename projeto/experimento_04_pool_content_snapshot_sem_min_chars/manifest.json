@@ -1,0 +1,161 @@
+{
+  "experiment_dir": "<PROJECT_ROOT>\\experimento_04_pool_content_snapshot_sem_min_chars",
+  "snapshot_dir": "<PROJECT_ROOT>\\experimento_04_pool_content_snapshot_sem_min_chars",
+  "experiment_run_id": "20260723T181928-6115504f",
+  "started_at": "2026-07-23T18:19:28",
+  "n_pool_urls": 408,
+  "approaches": {
+    "onto": {
+      "mode": "ontology",
+      "provider": null,
+      "model": null,
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\onto",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\onto\\pool_decisions_20260723T181929-252a3d52.csv",
+      "run_id": "20260723T181929-252a3d52",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\onto\\config.json",
+      "representative_source": null
+    },
+    "llm_gemini_representativo_google_scholar": {
+      "mode": "llm",
+      "provider": "gemini",
+      "model": "models/gemini-3.1-flash-lite",
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_gemini_representativo_google_scholar",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_gemini_representativo_google_scholar\\pool_decisions_20260723T182025-446bc079.csv",
+      "run_id": "20260723T182025-446bc079",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_gemini_representativo_google_scholar\\config.json",
+      "representative_source": "representativo_google_scholar.txt"
+    },
+    "llm_deepseek_representativo_google_scholar": {
+      "mode": "llm",
+      "provider": "deepseek_api",
+      "model": "deepseek-v4-flash",
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_deepseek_representativo_google_scholar",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_deepseek_representativo_google_scholar\\pool_decisions_20260723T182846-43b15d03.csv",
+      "run_id": "20260723T182846-43b15d03",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_deepseek_representativo_google_scholar\\config.json",
+      "representative_source": "representativo_google_scholar.txt"
+    },
+    "llm_ollama_gemma2_representativo_google_scholar": {
+      "mode": "llm",
+      "provider": "ollama",
+      "model": "gemma2:2b",
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_google_scholar",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_google_scholar\\pool_decisions_20260723T183617-00654a4d.csv",
+      "run_id": "20260723T183617-00654a4d",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_google_scholar\\config.json",
+      "representative_source": "representativo_google_scholar.txt"
+    },
+    "emb_representativo_google_scholar": {
+      "mode": "embedding",
+      "provider": null,
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\emb_representativo_google_scholar",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\emb_representativo_google_scholar\\pool_decisions_20260724T140856-8eafff7e.csv",
+      "run_id": "20260724T140856-8eafff7e",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\emb_representativo_google_scholar\\config.json",
+      "representative_source": "representativo_google_scholar.txt"
+    },
+    "llm_gemini_representativo_google_geral": {
+      "mode": "llm",
+      "provider": "gemini",
+      "model": "models/gemini-3.1-flash-lite",
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_gemini_representativo_google_geral",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_gemini_representativo_google_geral\\pool_decisions_20260724T140923-550d7c36.csv",
+      "run_id": "20260724T140923-550d7c36",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_gemini_representativo_google_geral\\config.json",
+      "representative_source": "representativo_google_geral.txt"
+    },
+    "llm_deepseek_representativo_google_geral": {
+      "mode": "llm",
+      "provider": "deepseek_api",
+      "model": "deepseek-v4-flash",
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_deepseek_representativo_google_geral",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_deepseek_representativo_google_geral\\pool_decisions_20260724T141338-a03ec97e.csv",
+      "run_id": "20260724T141338-a03ec97e",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_deepseek_representativo_google_geral\\config.json",
+      "representative_source": "representativo_google_geral.txt"
+    },
+    "llm_ollama_gemma2_representativo_google_geral": {
+      "mode": "llm",
+      "provider": "ollama",
+      "model": "gemma2:2b",
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_google_geral",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_google_geral\\pool_decisions_20260725T012543-a61360eb.csv",
+      "run_id": "20260725T012543-a61360eb",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_google_geral\\config.json",
+      "representative_source": "representativo_google_geral.txt"
+    },
+    "emb_representativo_google_geral": {
+      "mode": "embedding",
+      "provider": null,
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\emb_representativo_google_geral",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\emb_representativo_google_geral\\pool_decisions_20260724T170634-df8ebc5e.csv",
+      "run_id": "20260724T170634-df8ebc5e",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\emb_representativo_google_geral\\config.json",
+      "representative_source": "representativo_google_geral.txt"
+    },
+    "llm_gemini_representativo_ontologia": {
+      "mode": "llm",
+      "provider": "gemini",
+      "model": "models/gemini-3.1-flash-lite",
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_gemini_representativo_ontologia",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_gemini_representativo_ontologia\\pool_decisions_20260724T170657-063ae2dd.csv",
+      "run_id": "20260724T170657-063ae2dd",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_gemini_representativo_ontologia\\config.json",
+      "representative_source": "representativo_ontologia.txt"
+    },
+    "llm_deepseek_representativo_ontologia": {
+      "mode": "llm",
+      "provider": "deepseek_api",
+      "model": "deepseek-v4-flash",
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_deepseek_representativo_ontologia",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_deepseek_representativo_ontologia\\pool_decisions_20260724T171058-5ea7af2a.csv",
+      "run_id": "20260724T171058-5ea7af2a",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_deepseek_representativo_ontologia\\config.json",
+      "representative_source": "representativo_ontologia.txt"
+    },
+    "llm_ollama_gemma2_representativo_ontologia": {
+      "mode": "llm",
+      "provider": "ollama",
+      "model": "gemma2:2b",
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_ontologia",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_ontologia\\pool_decisions_20260725T220239-68b38244.csv",
+      "run_id": "20260725T220239-68b38244",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_ontologia\\config.json",
+      "representative_source": "representativo_ontologia.txt"
+    },
+    "emb_representativo_ontologia": {
+      "mode": "embedding",
+      "provider": null,
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "output_dir": "experimento_04_pool_content_snapshot_sem_min_chars\\emb_representativo_ontologia",
+      "decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\emb_representativo_ontologia\\pool_decisions_20260724T173909-4501bf45.csv",
+      "run_id": "20260724T173909-4501bf45",
+      "config_json": "experimento_04_pool_content_snapshot_sem_min_chars\\emb_representativo_ontologia\\config.json",
+      "representative_source": "representativo_ontologia.txt"
+    }
+  },
+  "finished_at": "2026-07-24T17:39:29",
+  "repair_log": [
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_google_geral",
+      "reason": "Queda do servico Ollama (ollama.exe) durante a execucao original de 2026-07-24 -- ambos processos (python.exe e ollama.exe) foram encontrados encerrados apos a conclusao do script; pipeline google_geral teve so 21/408 decisoes reais e ontologia teve 0/408 antes da queda; reparo integral (do zero) sobre o mesmo snapshot_index.jsonl, sem novo download",
+      "old_run_id": "20260724T142144-64e6dd27",
+      "old_decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_google_geral\\pool_decisions_20260724T142144-64e6dd27.csv",
+      "new_run_id": "20260725T012543-a61360eb",
+      "new_decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_google_geral\\pool_decisions_20260725T012543-a61360eb.csv",
+      "repaired_at": "2026-07-26T16:57:09"
+    },
+    {
+      "approach_id": "llm_ollama_gemma2_representativo_ontologia",
+      "reason": "Queda do servico Ollama (ollama.exe) durante a execucao original de 2026-07-24 -- ambos processos (python.exe e ollama.exe) foram encontrados encerrados apos a conclusao do script; pipeline google_geral teve so 21/408 decisoes reais e ontologia teve 0/408 antes da queda; reparo integral (do zero) sobre o mesmo snapshot_index.jsonl, sem novo download",
+      "old_run_id": "20260724T171749-dd063bca",
+      "old_decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_ontologia\\pool_decisions_20260724T171749-dd063bca.csv",
+      "new_run_id": "20260725T220239-68b38244",
+      "new_decisions_csv": "experimento_04_pool_content_snapshot_sem_min_chars\\llm_ollama_gemma2_representativo_ontologia\\pool_decisions_20260725T220239-68b38244.csv",
+      "repaired_at": "2026-07-26T16:57:09"
+    }
+  ],
+  "repaired_at": "2026-07-26T16:57:09"
+}

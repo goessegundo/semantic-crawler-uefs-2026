@@ -1,0 +1,14 @@
+﻿abordagem,unseen_total,unseen_encontradas_no_decisions_csv,unseen_sem_linha_no_decisions_csv,gold_ACCEPT,gold_REJECT,gold_PENDENTE,processable_true,processable_false,decisao_ACCEPT,decisao_REJECT,decisao_PENDENTE_total,decisao_PENDENTE_baseline_processable_false,decisao_PENDENTE_classificador_processable_true
+onto,219,219,0,46,119,54,183,36,60,123,36,36,0
+llm_gemini_representativo_google_scholar,219,219,0,46,119,54,183,36,52,131,36,36,0
+llm_deepseek_representativo_google_scholar,219,219,0,46,119,54,183,36,45,138,36,36,0
+llm_ollama_gemma2_representativo_google_scholar,219,219,0,46,119,54,183,36,103,52,64,36,28
+emb_representativo_google_scholar,219,219,0,46,119,54,183,36,38,145,36,36,0
+llm_gemini_representativo_google_geral,219,219,0,46,119,54,183,36,54,129,36,36,0
+llm_deepseek_representativo_google_geral,219,219,0,46,119,54,183,36,45,138,36,36,0
+llm_ollama_gemma2_representativo_google_geral,219,219,0,46,119,54,183,36,114,41,64,36,28
+emb_representativo_google_geral,219,219,0,46,119,54,183,36,22,161,36,36,0
+llm_gemini_representativo_ontologia,219,219,0,46,119,54,183,36,53,130,36,36,0
+llm_deepseek_representativo_ontologia,219,219,0,46,119,54,183,36,46,137,36,36,0
+llm_ollama_gemma2_representativo_ontologia,219,219,0,46,119,54,183,36,103,54,62,36,26
+emb_representativo_ontologia,219,219,0,46,119,54,183,36,37,146,36,36,0

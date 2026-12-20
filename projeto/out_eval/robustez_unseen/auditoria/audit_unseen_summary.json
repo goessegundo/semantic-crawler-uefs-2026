@@ -1,0 +1,61 @@
+{
+  "arquivo_canonico_piloto": "<WORKSPACE>\\calibracao_piloto_multilingue.xlsx",
+  "piloto194": {
+    "n_linhas_com_url_raw": 194,
+    "n_urls_unicas_raw": 194,
+    "n_urls_dict": 194,
+    "duplicatas_url_exata": 0,
+    "distribuicao_labels": {
+      "ACCEPT": 71,
+      "REJECT": 95,
+      "PENDENTE": 28
+    },
+    "colisoes_canonicalizacao": {}
+  },
+  "relacao_pilot_gold_csv": {
+    "arquivo": "<PROJECT_ROOT>\\pilot_gold.csv",
+    "n_linhas": 166,
+    "urls_em_pilot_gold_mas_nao_labeled_em_194": [],
+    "urls_labeled_em_194_mas_nao_em_pilot_gold": [],
+    "mismatches_de_label": [],
+    "conclusao": "pilot_gold.csv == subconjunto ACCEPT/REJECT de calibracao_piloto_multilingue.xlsx"
+  },
+  "pool408": {
+    "arquivo": "<PROJECT_ROOT>\\out_eval\\gold_humano\\gold_final_pool_408.csv",
+    "n_linhas_raw": 408,
+    "n_urls_unicas_raw": 408,
+    "duplicatas_url_exata": 0,
+    "colisoes_canonicalizacao": {}
+  },
+  "overlap_piloto194_x_pool408": {
+    "metodo_canonicalizacao": "focused_crawler.discovery.canonicalize (remove fragmento, lowercase scheme/host, remove porta padrao; mantem path/query)",
+    "interseccao_canonica": 189,
+    "piloto_nao_no_pool": 5,
+    "pool_nao_no_piloto": 219,
+    "pct_overlap_sobre_pool": 46.32,
+    "pct_overlap_sobre_piloto": 97.42
+  },
+  "UNSEEN_194": {
+    "definicao": "pool408 cujo canonical NAO esta entre as 194 URLs canonicas do piloto (inclui PENDENTE do piloto como 'visto')",
+    "ACCEPT": 46,
+    "REJECT": 119,
+    "PENDENTE": 54,
+    "OUTRO": 0,
+    "TOTAL": 219,
+    "ACCEPT_REJECT": 165
+  },
+  "UNSEEN_166": {
+    "definicao": "pool408 cujo canonical NAO esta entre as 166 URLs canonicas de pilot_gold.csv (ACCEPT/REJECT apenas)",
+    "ACCEPT": 54,
+    "REJECT": 120,
+    "PENDENTE": 73,
+    "OUTRO": 0,
+    "TOTAL": 247,
+    "ACCEPT_REJECT": 174
+  },
+  "diferenca_194_vs_166": {
+    "n_urls_apenas_em_unseen166": 28,
+    "n_urls_apenas_em_unseen194": 0,
+    "detalhe_csv": "<PROJECT_ROOT>\\out_eval\\robustez_unseen\\auditoria\\diff_unseen194_vs_unseen166.csv"
+  }
+}

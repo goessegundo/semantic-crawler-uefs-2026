@@ -1,0 +1,215 @@
+﻿[20:04:59] === Reexecução controlada — pré-download, pool de 408 URLs ===
+[20:04:59] Pool carregado: 408 URLs (validado: 408, sem vazios, sem duplicatas)
+[20:04:59] Seeds registradas: 44
+[20:04:59] Eventos de descoberta agregados de 13 abordagens: 4529
+[20:04:59] Carregando GraphOntologyScorer (ontologia)...
+.\.venv\Scripts\python.exe : * Owlready2 * WARNING: ObjectProperty 
+http://purl.org/autism-ontology/1.0/autism-core.owl#autism_accession_number belongs to more than one entity types: 
+[owl.AnnotationProperty, owl.ObjectProperty, assessment-result.autism_annotation_property]; I'm trying to fix it...
+No linha:1 caractere:333
++ ... \refactor"; .\.venv\Scripts\python.exe build_pool_url_eval.py *> pool ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (* Owlready2 * W...ng to fix it...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+* Owlready2 * WARNING: ObjectProperty http://purl.org/autism-ontology/1.0/autism-core.owl#has_reference belongs to 
+more than one entity types: [owl.AnnotationProperty, owl.ObjectProperty]; I'm trying to fix it...
+* Owlready2 * WARNING: ObjectProperty http://purl.org/autism-ontology/1.0/autism-rules.owl#has_vocabulary_term belongs 
+to more than one entity types: [owl.AnnotationProperty, owl.ObjectProperty, owl.FunctionalProperty]; I'm trying to fix 
+it...
+* Owlready2 * WARNING: ObjectProperty http://purl.org/autism-ontology/1.0/autism-rules.owl#preffered_name belongs to 
+more than one entity types: [owl.AnnotationProperty, owl.ObjectProperty, owl.FunctionalProperty]; I'm trying to fix 
+it...
+* Owlready2 * WARNING: DataProperty http://protege.stanford.edu/plugins/owl/protege#defaultLanguage belongs to more 
+than one entity types: [owl.AnnotationProperty, owl.DatatypeProperty, owl.FunctionalProperty]; I'm trying to fix it...
+* Owlready2 * WARNING: DataProperty http://purl.org/autism-ontology/1.0/autism-rules.owl#has_definition belongs to 
+more than one entity types: [owl.AnnotationProperty, owl.DatatypeProperty, owl.FunctionalProperty]; I'm trying to fix 
+it...
+* Owlready2 * WARNING: DataProperty http://purl.org/autism-ontology/1.0/autism-rules.owl#has_definition_source belongs 
+to more than one entity types: [owl.AnnotationProperty, owl.DatatypeProperty, owl.FunctionalProperty]; I'm trying to 
+fix it...
+* Owlready2 * WARNING: DataProperty http://purl.org/autism-ontology/1.0/autism-rules.owl#reference belongs to more 
+than one entity types: [owl.AnnotationProperty, owl.DatatypeProperty]; I'm trying to fix it...
+[20:05:00] Carregando EmbeddingScorer (google_scholar)...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits 
+and faster downloads.
+[EMB] Carregando modelo sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 ...
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6974.62it/s]
+[EMB] Modelo carregado. threshold=0.18
+[20:05:08] Carregando EmbeddingScorer (google_geral)...
+[EMB] Carregando modelo sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 ...
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7085.75it/s]
+[EMB] Modelo carregado. threshold=0.18
+[20:05:16] Carregando EmbeddingScorer (ontologia)...
+[EMB] Carregando modelo sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 ...
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6896.53it/s]
+[EMB] Modelo carregado. threshold=0.18
+[20:05:23] Inicializando LLMScorer (gemini / google_scholar)...
+[INFO LLM] LLMScorer inicializado: provider=gemini, model=models/gemini-3.1-flash-lite
+[20:05:24] Inicializando LLMScorer (gemini / google_geral)...
+[INFO LLM] LLMScorer inicializado: provider=gemini, model=models/gemini-3.1-flash-lite
+[20:05:24] Inicializando LLMScorer (gemini / ontologia)...
+[INFO LLM] LLMScorer inicializado: provider=gemini, model=models/gemini-3.1-flash-lite
+[20:05:25] Inicializando LLMScorer (deepseek / google_scholar)...
+[INFO LLM] LLMScorer inicializado: provider=deepseek_api, model=deepseek-v4-flash, base_url=https://api.deepseek.com
+[20:05:26] Inicializando LLMScorer (deepseek / google_geral)...
+[INFO LLM] LLMScorer inicializado: provider=deepseek_api, model=deepseek-v4-flash, base_url=https://api.deepseek.com
+[20:05:26] Inicializando LLMScorer (deepseek / ontologia)...
+[INFO LLM] LLMScorer inicializado: provider=deepseek_api, model=deepseek-v4-flash, base_url=https://api.deepseek.com
+[20:05:26] Inicializando LLMScorer (ollama / google_scholar)...
+[INFO LLM] LLMScorer inicializado: provider=ollama, model=gemma2:2b, base_url=http://localhost:11434
+[20:05:26] Inicializando LLMScorer (ollama / google_geral)...
+[INFO LLM] LLMScorer inicializado: provider=ollama, model=gemma2:2b, base_url=http://localhost:11434
+[20:05:26] Inicializando LLMScorer (ollama / ontologia)...
+[INFO LLM] LLMScorer inicializado: provider=ollama, model=gemma2:2b, base_url=http://localhost:11434
+[20:05:26] --- Abordagem onto (ontology, 408 URLs) ---
+[20:05:27]   50/408 — ACCEPT=49 REJECT=1 PENDENTE=0
+[20:05:28]   100/408 — ACCEPT=98 REJECT=2 PENDENTE=0
+[20:05:29]   150/408 — ACCEPT=148 REJECT=2 PENDENTE=0
+[20:05:30]   200/408 — ACCEPT=188 REJECT=12 PENDENTE=0
+[20:05:31]   250/408 — ACCEPT=237 REJECT=13 PENDENTE=0
+[20:05:32]   300/408 — ACCEPT=281 REJECT=19 PENDENTE=0
+[20:05:33]   350/408 — ACCEPT=330 REJECT=20 PENDENTE=0
+[20:05:33]   400/408 — ACCEPT=380 REJECT=20 PENDENTE=0
+[20:05:34]   408/408 — ACCEPT=388 REJECT=20 PENDENTE=0
+[20:05:34]   Concluído onto: {'ACCEPT': 388, 'REJECT': 20, 'PENDENTE': 0} — 7.2s total, 18ms/URL em média
+[20:05:34] --- Abordagem llm_gemini_representativo_google_scholar (llm, 408 URLs) ---
+[20:06:06]   50/408 — ACCEPT=41 REJECT=9 PENDENTE=0
+[20:06:42]   100/408 — ACCEPT=84 REJECT=16 PENDENTE=0
+[20:07:13]   150/408 — ACCEPT=119 REJECT=31 PENDENTE=0
+[20:07:43]   200/408 — ACCEPT=157 REJECT=43 PENDENTE=0
+[20:08:13]   250/408 — ACCEPT=201 REJECT=49 PENDENTE=0
+[20:08:43]   300/408 — ACCEPT=243 REJECT=57 PENDENTE=0
+[AVISO LLM] Erro ao chamar Gemini: 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL'}}
+[20:09:14]   350/408 — ACCEPT=280 REJECT=69 PENDENTE=1
+[20:09:44]   400/408 — ACCEPT=302 REJECT=97 PENDENTE=1
+[20:09:49]   408/408 — ACCEPT=307 REJECT=100 PENDENTE=1
+[20:09:49]   Concluído llm_gemini_representativo_google_scholar: {'ACCEPT': 307, 'REJECT': 100, 'PENDENTE': 1} — 255.4s total, 626ms/URL em média
+[20:09:49] --- Abordagem llm_gemini_representativo_google_geral (llm, 408 URLs) ---
+[20:10:22]   50/408 — ACCEPT=42 REJECT=8 PENDENTE=0
+[20:10:53]   100/408 — ACCEPT=85 REJECT=15 PENDENTE=0
+[20:11:24]   150/408 — ACCEPT=118 REJECT=32 PENDENTE=0
+[20:12:01]   200/408 — ACCEPT=156 REJECT=44 PENDENTE=0
+[20:12:32]   250/408 — ACCEPT=202 REJECT=48 PENDENTE=0
+[20:13:03]   300/408 — ACCEPT=245 REJECT=55 PENDENTE=0
+[20:13:34]   350/408 — ACCEPT=283 REJECT=67 PENDENTE=0
+[20:14:04]   400/408 — ACCEPT=303 REJECT=97 PENDENTE=0
+[20:14:09]   408/408 — ACCEPT=307 REJECT=101 PENDENTE=0
+[20:14:09]   Concluído llm_gemini_representativo_google_geral: {'ACCEPT': 307, 'REJECT': 101, 'PENDENTE': 0} — 259.5s total, 636ms/URL em média
+[20:14:09] --- Abordagem llm_gemini_representativo_ontologia (llm, 408 URLs) ---
+[20:14:41]   50/408 — ACCEPT=41 REJECT=9 PENDENTE=0
+[20:15:13]   100/408 — ACCEPT=82 REJECT=18 PENDENTE=0
+[20:15:44]   150/408 — ACCEPT=117 REJECT=33 PENDENTE=0
+[20:16:14]   200/408 — ACCEPT=157 REJECT=43 PENDENTE=0
+[20:16:45]   250/408 — ACCEPT=201 REJECT=49 PENDENTE=0
+[20:17:16]   300/408 — ACCEPT=244 REJECT=56 PENDENTE=0
+[20:17:46]   350/408 — ACCEPT=279 REJECT=71 PENDENTE=0
+[20:18:17]   400/408 — ACCEPT=303 REJECT=97 PENDENTE=0
+[20:18:23]   408/408 — ACCEPT=307 REJECT=101 PENDENTE=0
+[20:18:23]   Concluído llm_gemini_representativo_ontologia: {'ACCEPT': 307, 'REJECT': 101, 'PENDENTE': 0} — 253.9s total, 622ms/URL em média
+[20:18:23] --- Abordagem llm_deepseek_representativo_google_scholar (llm, 408 URLs) ---
+[20:19:21]   50/408 — ACCEPT=39 REJECT=11 PENDENTE=0
+[20:20:19]   100/408 — ACCEPT=68 REJECT=32 PENDENTE=0
+[20:21:16]   150/408 — ACCEPT=98 REJECT=52 PENDENTE=0
+[20:22:11]   200/408 — ACCEPT=130 REJECT=70 PENDENTE=0
+[20:23:08]   250/408 — ACCEPT=166 REJECT=84 PENDENTE=0
+[20:24:04]   300/408 — ACCEPT=205 REJECT=95 PENDENTE=0
+[20:25:01]   350/408 — ACCEPT=222 REJECT=128 PENDENTE=0
+[20:25:58]   400/408 — ACCEPT=231 REJECT=169 PENDENTE=0
+[20:26:08]   408/408 — ACCEPT=232 REJECT=176 PENDENTE=0
+[20:26:08]   Concluído llm_deepseek_representativo_google_scholar: {'ACCEPT': 232, 'REJECT': 176, 'PENDENTE': 0} — 465.0s total, 1140ms/URL em média
+[20:26:08] --- Abordagem llm_deepseek_representativo_google_geral (llm, 408 URLs) ---
+[20:27:05]   50/408 — ACCEPT=39 REJECT=11 PENDENTE=0
+[20:28:00]   100/408 — ACCEPT=66 REJECT=34 PENDENTE=0
+[20:28:56]   150/408 — ACCEPT=98 REJECT=52 PENDENTE=0
+[20:29:51]   200/408 — ACCEPT=129 REJECT=71 PENDENTE=0
+[20:30:47]   250/408 — ACCEPT=166 REJECT=84 PENDENTE=0
+[20:31:41]   300/408 — ACCEPT=206 REJECT=94 PENDENTE=0
+[20:32:35]   350/408 — ACCEPT=223 REJECT=127 PENDENTE=0
+[20:33:29]   400/408 — ACCEPT=233 REJECT=167 PENDENTE=0
+[20:33:38]   408/408 — ACCEPT=234 REJECT=174 PENDENTE=0
+[20:33:38]   Concluído llm_deepseek_representativo_google_geral: {'ACCEPT': 234, 'REJECT': 174, 'PENDENTE': 0} — 450.5s total, 1104ms/URL em média
+[20:33:38] --- Abordagem llm_deepseek_representativo_ontologia (llm, 408 URLs) ---
+[20:34:33]   50/408 — ACCEPT=41 REJECT=9 PENDENTE=0
+[20:35:27]   100/408 — ACCEPT=70 REJECT=30 PENDENTE=0
+[20:36:22]   150/408 — ACCEPT=106 REJECT=44 PENDENTE=0
+[20:37:17]   200/408 — ACCEPT=138 REJECT=62 PENDENTE=0
+[20:38:11]   250/408 — ACCEPT=175 REJECT=75 PENDENTE=0
+[20:39:05]   300/408 — ACCEPT=214 REJECT=86 PENDENTE=0
+[20:39:57]   350/408 — ACCEPT=229 REJECT=121 PENDENTE=0
+[20:40:47]   400/408 — ACCEPT=238 REJECT=162 PENDENTE=0
+[20:40:55]   408/408 — ACCEPT=239 REJECT=169 PENDENTE=0
+[20:40:55]   Concluído llm_deepseek_representativo_ontologia: {'ACCEPT': 239, 'REJECT': 169, 'PENDENTE': 0} — 437.1s total, 1071ms/URL em média
+[20:40:55] --- Abordagem llm_ollama_gemma2_representativo_google_scholar (llm, 408 URLs) ---
+[21:04:11]   50/408 — ACCEPT=32 REJECT=18 PENDENTE=0
+[21:26:11]   100/408 — ACCEPT=61 REJECT=39 PENDENTE=0
+[21:48:51]   150/408 — ACCEPT=92 REJECT=58 PENDENTE=0
+[22:10:41]   200/408 — ACCEPT=122 REJECT=78 PENDENTE=0
+[22:33:01]   250/408 — ACCEPT=158 REJECT=92 PENDENTE=0
+[22:58:49]   300/408 — ACCEPT=191 REJECT=109 PENDENTE=0
+[23:21:43]   350/408 — ACCEPT=222 REJECT=128 PENDENTE=0
+[23:46:02]   400/408 — ACCEPT=244 REJECT=156 PENDENTE=0
+[23:50:39]   408/408 — ACCEPT=244 REJECT=164 PENDENTE=0
+[23:50:39]   Concluído llm_ollama_gemma2_representativo_google_scholar: {'ACCEPT': 244, 'REJECT': 164, 'PENDENTE': 0} — 11383.5s total, 27901ms/URL em média
+[23:50:39] --- Abordagem llm_ollama_gemma2_representativo_google_geral (llm, 408 URLs) ---
+[00:17:38]   50/408 — ACCEPT=38 REJECT=12 PENDENTE=0
+[00:41:38]   100/408 — ACCEPT=72 REJECT=28 PENDENTE=0
+[01:05:52]   150/408 — ACCEPT=106 REJECT=44 PENDENTE=0
+[01:29:29]   200/408 — ACCEPT=138 REJECT=62 PENDENTE=0
+[01:54:00]   250/408 — ACCEPT=179 REJECT=71 PENDENTE=0
+[02:22:00]   300/408 — ACCEPT=215 REJECT=85 PENDENTE=0
+[02:46:51]   350/408 — ACCEPT=248 REJECT=102 PENDENTE=0
+[03:12:42]   400/408 — ACCEPT=271 REJECT=129 PENDENTE=0
+[03:17:46]   408/408 — ACCEPT=271 REJECT=137 PENDENTE=0
+[03:17:46]   Concluído llm_ollama_gemma2_representativo_google_geral: {'ACCEPT': 271, 'REJECT': 137, 'PENDENTE': 0} — 12426.7s total, 30458ms/URL em média
+[03:17:46] --- Abordagem llm_ollama_gemma2_representativo_ontologia (llm, 408 URLs) ---
+[03:38:49]   50/408 — ACCEPT=31 REJECT=19 PENDENTE=0
+[03:58:10]   100/408 — ACCEPT=56 REJECT=44 PENDENTE=0
+[04:18:11]   150/408 — ACCEPT=88 REJECT=62 PENDENTE=0
+[04:37:32]   200/408 — ACCEPT=121 REJECT=79 PENDENTE=0
+[04:57:41]   250/408 — ACCEPT=158 REJECT=92 PENDENTE=0
+[05:21:02]   300/408 — ACCEPT=191 REJECT=109 PENDENTE=0
+[05:42:04]   350/408 — ACCEPT=221 REJECT=129 PENDENTE=0
+[06:03:34]   400/408 — ACCEPT=237 REJECT=163 PENDENTE=0
+[06:07:46]   408/408 — ACCEPT=237 REJECT=171 PENDENTE=0
+[06:07:46]   Concluído llm_ollama_gemma2_representativo_ontologia: {'ACCEPT': 237, 'REJECT': 171, 'PENDENTE': 0} — 10200.4s total, 25001ms/URL em média
+[06:07:46] --- Abordagem emb_representativo_google_scholar (embedding, 408 URLs) ---
+[06:07:50]   50/408 — ACCEPT=50 REJECT=0 PENDENTE=0
+[06:07:54]   100/408 — ACCEPT=100 REJECT=0 PENDENTE=0
+[06:07:57]   150/408 — ACCEPT=150 REJECT=0 PENDENTE=0
+[06:08:00]   200/408 — ACCEPT=195 REJECT=5 PENDENTE=0
+[06:08:04]   250/408 — ACCEPT=245 REJECT=5 PENDENTE=0
+[06:08:07]   300/408 — ACCEPT=284 REJECT=16 PENDENTE=0
+[06:08:11]   350/408 — ACCEPT=331 REJECT=19 PENDENTE=0
+[06:08:14]   400/408 — ACCEPT=372 REJECT=28 PENDENTE=0
+[06:08:15]   408/408 — ACCEPT=378 REJECT=30 PENDENTE=0
+[06:08:15]   Concluído emb_representativo_google_scholar: {'ACCEPT': 378, 'REJECT': 30, 'PENDENTE': 0} — 28.8s total, 70ms/URL em média
+[06:08:15] --- Abordagem emb_representativo_google_geral (embedding, 408 URLs) ---
+[06:08:19]   50/408 — ACCEPT=50 REJECT=0 PENDENTE=0
+[06:08:22]   100/408 — ACCEPT=99 REJECT=1 PENDENTE=0
+[06:08:26]   150/408 — ACCEPT=149 REJECT=1 PENDENTE=0
+[06:08:28]   200/408 — ACCEPT=193 REJECT=7 PENDENTE=0
+[06:08:32]   250/408 — ACCEPT=242 REJECT=8 PENDENTE=0
+[06:08:35]   300/408 — ACCEPT=278 REJECT=22 PENDENTE=0
+[06:08:39]   350/408 — ACCEPT=322 REJECT=28 PENDENTE=0
+[06:08:42]   400/408 — ACCEPT=359 REJECT=41 PENDENTE=0
+[06:08:43]   408/408 — ACCEPT=362 REJECT=46 PENDENTE=0
+[06:08:43]   Concluído emb_representativo_google_geral: {'ACCEPT': 362, 'REJECT': 46, 'PENDENTE': 0} — 27.8s total, 68ms/URL em média
+[06:08:43] --- Abordagem emb_representativo_ontologia (embedding, 408 URLs) ---
+[06:08:47]   50/408 — ACCEPT=50 REJECT=0 PENDENTE=0
+[06:08:50]   100/408 — ACCEPT=100 REJECT=0 PENDENTE=0
+[06:08:53]   150/408 — ACCEPT=150 REJECT=0 PENDENTE=0
+[06:08:56]   200/408 — ACCEPT=195 REJECT=5 PENDENTE=0
+[06:09:00]   250/408 — ACCEPT=245 REJECT=5 PENDENTE=0
+[06:09:04]   300/408 — ACCEPT=289 REJECT=11 PENDENTE=0
+[06:09:07]   350/408 — ACCEPT=336 REJECT=14 PENDENTE=0
+[06:09:10]   400/408 — ACCEPT=376 REJECT=24 PENDENTE=0
+[06:09:11]   408/408 — ACCEPT=380 REJECT=28 PENDENTE=0
+[06:09:11]   Concluído emb_representativo_ontologia: {'ACCEPT': 380, 'REJECT': 28, 'PENDENTE': 0} — 28.4s total, 70ms/URL em média
+[06:09:11] === Execução concluída. Manifest e resumo gravados em <PROJECT_ROOT>\experimento_04_pool_url\manifest.json ===

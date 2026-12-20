@@ -1,0 +1,16 @@
+{
+  "run_id": "20260724T170657-063ae2dd",
+  "experiment_run_id": "20260723T181928-6115504f",
+  "approach_id": "llm_gemini_representativo_ontologia",
+  "approach": "llm",
+  "provider": "gemini",
+  "model": "models/gemini-3.1-flash-lite",
+  "representative_source": "representativo_ontologia.txt",
+  "domain": "Transtorno do Espectro Autista (TEA)",
+  "params": {
+    "rep_file": "representativo_ontologia.txt",
+    "source": "snapshot_unico"
+  },
+  "inputs": [],
+  "created_at": "2026-07-24T17:06:57"
+}

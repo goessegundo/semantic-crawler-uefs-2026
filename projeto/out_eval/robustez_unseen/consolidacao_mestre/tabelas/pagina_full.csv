@@ -1,0 +1,14 @@
+﻿abordagem,familia,N_total,N_tematico_bruto,N_efetivo,TP,FP,FN,TN,Precision,Recall,F1,Accuracy,Specificity,BalancedAccuracy,MCC,gold_PENDENTE_excluidos_do_tematico,PENDENTE_baseline_processable_false,PENDENTE_classificador_processable_true,timeout_n,tempo_medio_completadas_ms,tempo_total_tentativas_ms,custo_total
+onto,Ontologia,408,309,274,84,40,21,129,0.6774,0.8,0.7336,0.7774,0.7633,0.7817,0.5502,39,95,0,0,157.2,49212.0,
+llm_gemini_representativo_google_scholar,Gemini,408,309,274,101,13,4,156,0.886,0.9619,0.9224,0.938,0.9231,0.9425,0.8729,39,95,0,0,1594.4,499060.0,0.493591
+llm_gemini_representativo_google_geral,Gemini,408,309,274,101,14,4,155,0.8783,0.9619,0.9182,0.9343,0.9172,0.9395,0.866,39,95,0,0,804.4,251769.0,0.53528
+llm_gemini_representativo_ontologia,Gemini,408,309,274,100,13,5,156,0.885,0.9524,0.9174,0.9343,0.9231,0.9377,0.8646,39,95,0,0,768.8,240621.0,0.470494
+llm_deepseek_representativo_google_scholar,DeepSeek,408,309,274,97,6,8,163,0.9417,0.9238,0.9327,0.9489,0.9645,0.9442,0.8916,39,95,0,0,1442.0,451340.0,0.473189
+llm_deepseek_representativo_google_geral,DeepSeek,408,309,274,97,7,8,162,0.9327,0.9238,0.9282,0.9453,0.9586,0.9412,0.884,39,95,0,0,1546.7,484120.0,0.51612
+llm_deepseek_representativo_ontologia,DeepSeek,408,309,274,96,7,9,162,0.932,0.9143,0.9231,0.9416,0.9586,0.9364,0.8761,39,95,0,0,1311.1,410362.0,0.45054
+llm_ollama_gemma2_representativo_google_scholar,Gemma,408,309,227,79,100,1,47,0.4413,0.9875,0.61,0.5551,0.3197,0.6536,0.3594,39,95,47,47,158045.7,70336770.0,0.0
+llm_ollama_gemma2_representativo_google_geral,Gemma,408,309,226,77,105,1,43,0.4231,0.9872,0.5923,0.531,0.2905,0.6389,0.3334,39,95,48,48,170969.0,74205337.0,0.0
+llm_ollama_gemma2_representativo_ontologia,Gemma,408,309,231,82,94,0,55,0.4659,1.0,0.6357,0.5931,0.3691,0.6846,0.4147,39,95,43,43,155938.5,67991840.0,0.0
+emb_representativo_google_scholar,Embedding,408,309,274,77,14,28,155,0.8462,0.7333,0.7857,0.8467,0.9172,0.8252,0.6715,39,95,0,0,72.9,22827.0,
+emb_representativo_google_geral,Embedding,408,309,274,50,6,55,163,0.8929,0.4762,0.6211,0.7774,0.9645,0.7203,0.5313,39,95,0,0,69.3,21682.0,
+emb_representativo_ontologia,Embedding,408,309,274,78,12,27,157,0.8667,0.7429,0.8,0.8577,0.929,0.8359,0.6955,39,95,0,0,65.3,20436.0,

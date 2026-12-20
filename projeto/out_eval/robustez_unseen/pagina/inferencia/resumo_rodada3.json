@@ -1,0 +1,329 @@
+{
+  "A_full_vs_unseen": [
+    {
+      "abordagem": "onto",
+      "N_metricas_full": "274",
+      "N_metricas_unseen": "157",
+      "Precision_full": "0.6774",
+      "Precision_unseen": "0.5088",
+      "Precision_delta_unseen_menos_full": "-0.1686",
+      "Recall_full": "0.8",
+      "Recall_unseen": "0.6744",
+      "Recall_delta_unseen_menos_full": "-0.1256",
+      "F1_full": "0.7336",
+      "F1_unseen": "0.58",
+      "F1_delta_unseen_menos_full": "-0.1536"
+    },
+    {
+      "abordagem": "llm_gemini_representativo_google_scholar",
+      "N_metricas_full": "274",
+      "N_metricas_unseen": "157",
+      "Precision_full": "0.886",
+      "Precision_unseen": "0.82",
+      "Precision_delta_unseen_menos_full": "-0.066",
+      "Recall_full": "0.9619",
+      "Recall_unseen": "0.9535",
+      "Recall_delta_unseen_menos_full": "-0.0084",
+      "F1_full": "0.9224",
+      "F1_unseen": "0.8817",
+      "F1_delta_unseen_menos_full": "-0.0407"
+    },
+    {
+      "abordagem": "llm_deepseek_representativo_google_scholar",
+      "N_metricas_full": "274",
+      "N_metricas_unseen": "157",
+      "Precision_full": "0.9417",
+      "Precision_unseen": "0.8889",
+      "Precision_delta_unseen_menos_full": "-0.0528",
+      "Recall_full": "0.9238",
+      "Recall_unseen": "0.9302",
+      "Recall_delta_unseen_menos_full": "0.0064",
+      "F1_full": "0.9327",
+      "F1_unseen": "0.9091",
+      "F1_delta_unseen_menos_full": "-0.0236"
+    },
+    {
+      "abordagem": "llm_ollama_gemma2_representativo_google_scholar",
+      "N_metricas_full": "227",
+      "N_metricas_unseen": "129",
+      "Precision_full": "0.4413",
+      "Precision_unseen": "0.3021",
+      "Precision_delta_unseen_menos_full": "-0.1392",
+      "Recall_full": "0.9875",
+      "Recall_unseen": "0.9667",
+      "Recall_delta_unseen_menos_full": "-0.0208",
+      "F1_full": "0.61",
+      "F1_unseen": "0.4603",
+      "F1_delta_unseen_menos_full": "-0.1497"
+    },
+    {
+      "abordagem": "emb_representativo_google_scholar",
+      "N_metricas_full": "274",
+      "N_metricas_unseen": "157",
+      "Precision_full": "0.8462",
+      "Precision_unseen": "0.8158",
+      "Precision_delta_unseen_menos_full": "-0.0304",
+      "Recall_full": "0.7333",
+      "Recall_unseen": "0.7209",
+      "Recall_delta_unseen_menos_full": "-0.0124",
+      "F1_full": "0.7857",
+      "F1_unseen": "0.7654",
+      "F1_delta_unseen_menos_full": "-0.0203"
+    },
+    {
+      "abordagem": "llm_gemini_representativo_google_geral",
+      "N_metricas_full": "274",
+      "N_metricas_unseen": "157",
+      "Precision_full": "0.8783",
+      "Precision_unseen": "0.7885",
+      "Precision_delta_unseen_menos_full": "-0.0898",
+      "Recall_full": "0.9619",
+      "Recall_unseen": "0.9535",
+      "Recall_delta_unseen_menos_full": "-0.0084",
+      "F1_full": "0.9182",
+      "F1_unseen": "0.8632",
+      "F1_delta_unseen_menos_full": "-0.055"
+    },
+    {
+      "abordagem": "llm_deepseek_representativo_google_geral",
+      "N_metricas_full": "274",
+      "N_metricas_unseen": "157",
+      "Precision_full": "0.9327",
+      "Precision_unseen": "0.8889",
+      "Precision_delta_unseen_menos_full": "-0.0438",
+      "Recall_full": "0.9238",
+      "Recall_unseen": "0.9302",
+      "Recall_delta_unseen_menos_full": "0.0064",
+      "F1_full": "0.9282",
+      "F1_unseen": "0.9091",
+      "F1_delta_unseen_menos_full": "-0.0191"
+    },
+    {
+      "abordagem": "llm_ollama_gemma2_representativo_google_geral",
+      "N_metricas_full": "226",
+      "N_metricas_unseen": "129",
+      "Precision_full": "0.4231",
+      "Precision_unseen": "0.2667",
+      "Precision_delta_unseen_menos_full": "-0.1564",
+      "Recall_full": "0.9872",
+      "Recall_unseen": "0.9655",
+      "Recall_delta_unseen_menos_full": "-0.0217",
+      "F1_full": "0.5923",
+      "F1_unseen": "0.4179",
+      "F1_delta_unseen_menos_full": "-0.1744"
+    },
+    {
+      "abordagem": "emb_representativo_google_geral",
+      "N_metricas_full": "274",
+      "N_metricas_unseen": "157",
+      "Precision_full": "0.8929",
+      "Precision_unseen": "0.8636",
+      "Precision_delta_unseen_menos_full": "-0.0293",
+      "Recall_full": "0.4762",
+      "Recall_unseen": "0.4419",
+      "Recall_delta_unseen_menos_full": "-0.0343",
+      "F1_full": "0.6211",
+      "F1_unseen": "0.5846",
+      "F1_delta_unseen_menos_full": "-0.0365"
+    },
+    {
+      "abordagem": "llm_gemini_representativo_ontologia",
+      "N_metricas_full": "274",
+      "N_metricas_unseen": "157",
+      "Precision_full": "0.885",
+      "Precision_unseen": "0.8039",
+      "Precision_delta_unseen_menos_full": "-0.0811",
+      "Recall_full": "0.9524",
+      "Recall_unseen": "0.9535",
+      "Recall_delta_unseen_menos_full": "0.0011",
+      "F1_full": "0.9174",
+      "F1_unseen": "0.8723",
+      "F1_delta_unseen_menos_full": "-0.0451"
+    },
+    {
+      "abordagem": "llm_deepseek_representativo_ontologia",
+      "N_metricas_full": "274",
+      "N_metricas_unseen": "157",
+      "Precision_full": "0.932",
+      "Precision_unseen": "0.8889",
+      "Precision_delta_unseen_menos_full": "-0.0431",
+      "Recall_full": "0.9143",
+      "Recall_unseen": "0.9302",
+      "Recall_delta_unseen_menos_full": "0.0159",
+      "F1_full": "0.9231",
+      "F1_unseen": "0.9091",
+      "F1_delta_unseen_menos_full": "-0.014"
+    },
+    {
+      "abordagem": "llm_ollama_gemma2_representativo_ontologia",
+      "N_metricas_full": "231",
+      "N_metricas_unseen": "131",
+      "Precision_full": "0.4659",
+      "Precision_unseen": "0.3196",
+      "Precision_delta_unseen_menos_full": "-0.1463",
+      "Recall_full": "1.0",
+      "Recall_unseen": "1.0",
+      "Recall_delta_unseen_menos_full": "0.0",
+      "F1_full": "0.6357",
+      "F1_unseen": "0.4844",
+      "F1_delta_unseen_menos_full": "-0.1513"
+    },
+    {
+      "abordagem": "emb_representativo_ontologia",
+      "N_metricas_full": "274",
+      "N_metricas_unseen": "157",
+      "Precision_full": "0.8667",
+      "Precision_unseen": "0.8108",
+      "Precision_delta_unseen_menos_full": "-0.0559",
+      "Recall_full": "0.7429",
+      "Recall_unseen": "0.6977",
+      "Recall_delta_unseen_menos_full": "-0.0452",
+      "F1_full": "0.8",
+      "F1_unseen": "0.75",
+      "F1_delta_unseen_menos_full": "-0.05"
+    }
+  ],
+  "B_ranking_full": [
+    "llm_deepseek_representativo_google_scholar",
+    "llm_deepseek_representativo_google_geral",
+    "llm_deepseek_representativo_ontologia",
+    "llm_gemini_representativo_google_scholar",
+    "llm_gemini_representativo_google_geral",
+    "llm_gemini_representativo_ontologia",
+    "emb_representativo_ontologia",
+    "emb_representativo_google_scholar",
+    "onto",
+    "llm_ollama_gemma2_representativo_ontologia",
+    "emb_representativo_google_geral",
+    "llm_ollama_gemma2_representativo_google_scholar",
+    "llm_ollama_gemma2_representativo_google_geral"
+  ],
+  "B_ranking_unseen": [
+    "llm_deepseek_representativo_google_scholar",
+    "llm_deepseek_representativo_google_geral",
+    "llm_deepseek_representativo_ontologia",
+    "llm_gemini_representativo_google_scholar",
+    "llm_gemini_representativo_ontologia",
+    "llm_gemini_representativo_google_geral",
+    "emb_representativo_google_scholar",
+    "emb_representativo_ontologia",
+    "emb_representativo_google_geral",
+    "onto",
+    "llm_ollama_gemma2_representativo_ontologia",
+    "llm_ollama_gemma2_representativo_google_scholar",
+    "llm_ollama_gemma2_representativo_google_geral"
+  ],
+  "B_familias": [
+    {
+      "familia": "DeepSeek",
+      "F1_medio_full": 0.928,
+      "F1_medio_unseen": 0.9091
+    },
+    {
+      "familia": "Embedding",
+      "F1_medio_full": 0.7356,
+      "F1_medio_unseen": 0.7
+    },
+    {
+      "familia": "Gemini",
+      "F1_medio_full": 0.9193,
+      "F1_medio_unseen": 0.8724
+    },
+    {
+      "familia": "Gemma",
+      "F1_medio_full": 0.6127,
+      "F1_medio_unseen": 0.4542
+    },
+    {
+      "familia": "Ontologia",
+      "F1_medio_full": 0.7336,
+      "F1_medio_unseen": 0.58
+    }
+  ],
+  "C_deepseek": {
+    "n_diferentes_Scholar_x_Geral": 2,
+    "n_diferentes_Scholar_x_Ontologia": 1,
+    "n_diferentes_Geral_x_Ontologia": 3,
+    "n_urls_unseen_total": 219
+  },
+  "D_mcnemar": {
+    "par": "DeepSeek Scholar x Gemini Scholar",
+    "universo": "URLs do UNSEEN_194 com gold em {ACCEPT,REJECT} e predicao valida (ACCEPT/REJECT) em AMBAS as abordagens",
+    "n_eligivel_ambas_matrizes": 157,
+    "ambos_corretos": 144,
+    "b_deepseek_correto_gemini_incorreto": 5,
+    "c_deepseek_incorreto_gemini_correto": 2,
+    "ambos_incorretos": 6,
+    "n_discordante_b_mais_c": 7,
+    "p_bilateral_exato_binomial": 0.453125,
+    "discordancias_por_gold": {
+      "ACCEPT": {
+        "b_ds_correto_gm_incorreto": 0,
+        "c_ds_incorreto_gm_correto": 1
+      },
+      "REJECT": {
+        "b_ds_correto_gm_incorreto": 5,
+        "c_ds_incorreto_gm_correto": 1
+      }
+    }
+  },
+  "E_bootstrap": {
+    "par": "DeepSeek Scholar - Gemini Scholar",
+    "metodo": "bootstrap pareado estratificado por gold (ACCEPT/REJECT), reamostragem independente dentro de cada estrato preservando n_accept e n_reject observados",
+    "B": 10000,
+    "seed": 20260807,
+    "n_eligivel_ambas_matrizes": 157,
+    "n_accept_estrato": 43,
+    "n_reject_estrato": 114,
+    "delta_observado_Precision_deepseek_menos_gemini": 0.0689,
+    "delta_observado_Recall_deepseek_menos_gemini": -0.0233,
+    "delta_observado_F1_deepseek_menos_gemini": 0.0274,
+    "bootstrap_delta_Precision": {
+      "mean_delta": 0.0677,
+      "ci95_low": -0.0143,
+      "ci95_high": 0.1522,
+      "n_replicas_validas": 10000
+    },
+    "bootstrap_delta_Recall": {
+      "mean_delta": -0.0233,
+      "ci95_low": -0.0698,
+      "ci95_high": 0.0,
+      "n_replicas_validas": 10000
+    },
+    "bootstrap_delta_F1": {
+      "mean_delta": 0.0266,
+      "ci95_low": -0.0247,
+      "ci95_high": 0.0783,
+      "n_replicas_validas": 10000
+    }
+  },
+  "F_gemma": [
+    {
+      "abordagem": "llm_ollama_gemma2_representativo_google_scholar",
+      "n_ACCEPT_tematico_processavel_base": 43,
+      "ACCEPT_excluidos_PENDENTE_classificador": 13,
+      "ACCEPT_restantes_para_recall": 30,
+      "n_REJECT_tematico_processavel_base": 114,
+      "REJECT_excluidos_PENDENTE_classificador": 15,
+      "REJECT_restantes_para_recall": 99
+    },
+    {
+      "abordagem": "llm_ollama_gemma2_representativo_google_geral",
+      "n_ACCEPT_tematico_processavel_base": 43,
+      "ACCEPT_excluidos_PENDENTE_classificador": 14,
+      "ACCEPT_restantes_para_recall": 29,
+      "n_REJECT_tematico_processavel_base": 114,
+      "REJECT_excluidos_PENDENTE_classificador": 14,
+      "REJECT_restantes_para_recall": 100
+    },
+    {
+      "abordagem": "llm_ollama_gemma2_representativo_ontologia",
+      "n_ACCEPT_tematico_processavel_base": 43,
+      "ACCEPT_excluidos_PENDENTE_classificador": 12,
+      "ACCEPT_restantes_para_recall": 31,
+      "n_REJECT_tematico_processavel_base": 114,
+      "REJECT_excluidos_PENDENTE_classificador": 14,
+      "REJECT_restantes_para_recall": 100
+    }
+  ]
+}

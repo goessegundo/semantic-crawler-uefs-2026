@@ -1,0 +1,19 @@
+﻿etapa,n,detalhe
+1. Total do pool,408,408 URLs/paginas do experimento_04_pool_content_snapshot_sem_min_chars
+   gold ACCEPT,129,
+   gold REJECT,180,
+   gold PENDENTE,99,excluido das metricas tematicas
+2. gold tematico valido (ACCEPT+REJECT),309,129+180=309
+"   desses: processable=false (baseline, nunca chegam ao classificador)",35,"ACCEPT=24 REJECT=11 (perdidos por indisponibilidade de entrada, nao por falha do classificador)"
+   desses: processable=true (potencialmente decidiveis),274,ACCEPT=105 REJECT=169 -> este e o n_eleg=274 das 10 abordagens com cobertura 100%
+3. n_eligible efetivo por abordagem,,274 para as 10 abordagens sem PENDENTE do classificador; 274 - timeouts_com_gold_valido para as 3 Gemma
+"95 processable=false, por gold",,
+   processable=false & gold ACCEPT,24,
+   processable=false & gold REJECT,11,
+   processable=false & gold PENDENTE,60,
+   soma,95,deve ser 95
+"313 processable=true, por gold",,
+   processable=true & gold ACCEPT,105,
+   processable=true & gold REJECT,169,
+   processable=true & gold PENDENTE,39,excluido mesmo com entrada disponivel
+   soma,313,deve ser 313

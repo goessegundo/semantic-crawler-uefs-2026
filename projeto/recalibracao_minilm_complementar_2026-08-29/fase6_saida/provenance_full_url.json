@@ -1,0 +1,67 @@
+{
+  "onto": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\onto\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  },
+  "llm_gemini_representativo_google_scholar": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\llm_gemini_representativo_google_scholar\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  },
+  "llm_gemini_representativo_google_geral": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\llm_gemini_representativo_google_geral\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  },
+  "llm_gemini_representativo_ontologia": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\llm_gemini_representativo_ontologia\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  },
+  "llm_deepseek_representativo_google_scholar": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\llm_deepseek_representativo_google_scholar\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  },
+  "llm_deepseek_representativo_google_geral": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\llm_deepseek_representativo_google_geral\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  },
+  "llm_deepseek_representativo_ontologia": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\llm_deepseek_representativo_ontologia\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  },
+  "llm_ollama_gemma2_representativo_google_scholar": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\llm_ollama_gemma2_representativo_google_scholar\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  },
+  "llm_ollama_gemma2_representativo_google_geral": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\llm_ollama_gemma2_representativo_google_geral\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  },
+  "llm_ollama_gemma2_representativo_ontologia": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\llm_ollama_gemma2_representativo_ontologia\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  },
+  "emb_representativo_google_scholar": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\emb_representativo_google_scholar\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  },
+  "emb_representativo_google_geral": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\emb_representativo_google_geral\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  },
+  "emb_representativo_ontologia": {
+    "arquivo": "<PROJECT_ROOT>\\experimento_04_pool_url\\emb_representativo_ontologia\\decisions_pool_url.csv",
+    "n_bruto": 408,
+    "urls_sem_gold": 0
+  }
+}

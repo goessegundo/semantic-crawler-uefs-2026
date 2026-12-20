@@ -1,0 +1,59 @@
+{
+  "started_at": "2026-07-12T17:13:23",
+  "finished_at": "2026-07-12T17:24:23",
+  "stop_reason": "queue_empty",
+  "queue_remaining": 0,
+  "urls_discovered": 369,
+  "urls_pre_classified": 369,
+  "urls_pre_accepted": 285,
+  "pre_total_ms": 243444,
+  "download_total_ms": 243606,
+  "post_total_ms": 156432,
+  "downloads_attempted": 285,
+  "downloads_succeeded": 246,
+  "pages_post_classified": 182,
+  "pages_post_accepted": 113,
+  "pages_stored": 113,
+  "pages_expanded": 36,
+  "technical_failures": 103,
+  "technical_failures_by_reason": {
+    "ConnectionError": 11,
+    "HTTP500": 2,
+    "SSLError": 3,
+    "HTTP404": 4,
+    "blocked_or_gated": 4,
+    "download_timeout": 2,
+    "HTTP403": 14,
+    "empty_text": 30,
+    "insufficient_content": 26,
+    "pdf_disabled": 4,
+    "HTTP429": 2,
+    "HTTP400": 1
+  },
+  "llm": {
+    "n_calls": 551,
+    "failures": 0,
+    "total_input_tokens": 2173176,
+    "total_output_tokens": 2908,
+    "total_estimated_cost": 0.659223,
+    "tokens_reliable": true,
+    "by_stage": {
+      "pre": {
+        "n": 369,
+        "total_ms": 242989,
+        "mean_ms": 658.5
+      },
+      "post": {
+        "n": 182,
+        "total_ms": 146004,
+        "mean_ms": 802.2
+      },
+      "extract": {
+        "n": 0,
+        "total_ms": 0,
+        "mean_ms": 0
+      }
+    },
+    "local_mean_inference_ms": null
+  }
+}

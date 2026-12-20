@@ -1,0 +1,16 @@
+.\.venv\Scripts\python.exe run_experiments.py `
+  --seeds seeds.txt `
+  --domain "Transtorno do Espectro Autista (TEA)" `
+  --owl dominio.owl `
+  --rep-files-llm representativo_google_scholar.txt representativo_google_geral.txt representativo_ontologia.txt `
+  --rep-files-emb representativo_google_scholar.txt representativo_google_geral.txt representativo_ontologia.txt `
+  --llm-providers gemini deepseek_api ollama `
+  --llm-model models/gemini-3.1-flash-lite `
+  --deepseek-model deepseek-v4-flash `
+  --ollama-models gemma2:2b `
+  --threshold 0.24 --emb-threshold 0.18 `
+  --onto-page-threshold 0.24 --emb-page-threshold 0.54 `
+  --max-urls 500 --expand-depth 1 --expansion-policy observe_only `
+  --max-links-per-page 15 `
+  --experiment-dir experimento_04 `
+  --save-pages --classify-pages --extract

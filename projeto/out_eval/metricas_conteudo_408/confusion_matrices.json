@@ -1,0 +1,132 @@
+[
+  {
+    "abordagem": "onto",
+    "TP": 84,
+    "TN": 129,
+    "FP": 40,
+    "FN": 21,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 35,
+    "n_both_pendente_excluded": 60
+  },
+  {
+    "abordagem": "llm_gemini_representativo_google_scholar",
+    "TP": 101,
+    "TN": 156,
+    "FP": 13,
+    "FN": 4,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 35,
+    "n_both_pendente_excluded": 60
+  },
+  {
+    "abordagem": "llm_deepseek_representativo_google_scholar",
+    "TP": 97,
+    "TN": 163,
+    "FP": 6,
+    "FN": 8,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 35,
+    "n_both_pendente_excluded": 60
+  },
+  {
+    "abordagem": "llm_ollama_gemma2_representativo_google_scholar",
+    "TP": 79,
+    "TN": 47,
+    "FP": 100,
+    "FN": 1,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 82,
+    "n_both_pendente_excluded": 60
+  },
+  {
+    "abordagem": "emb_representativo_google_scholar",
+    "TP": 77,
+    "TN": 155,
+    "FP": 14,
+    "FN": 28,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 35,
+    "n_both_pendente_excluded": 60
+  },
+  {
+    "abordagem": "llm_gemini_representativo_google_geral",
+    "TP": 101,
+    "TN": 155,
+    "FP": 14,
+    "FN": 4,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 35,
+    "n_both_pendente_excluded": 60
+  },
+  {
+    "abordagem": "llm_deepseek_representativo_google_geral",
+    "TP": 97,
+    "TN": 162,
+    "FP": 7,
+    "FN": 8,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 35,
+    "n_both_pendente_excluded": 60
+  },
+  {
+    "abordagem": "llm_ollama_gemma2_representativo_google_geral",
+    "TP": 77,
+    "TN": 43,
+    "FP": 105,
+    "FN": 1,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 83,
+    "n_both_pendente_excluded": 60
+  },
+  {
+    "abordagem": "emb_representativo_google_geral",
+    "TP": 50,
+    "TN": 163,
+    "FP": 6,
+    "FN": 55,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 35,
+    "n_both_pendente_excluded": 60
+  },
+  {
+    "abordagem": "llm_gemini_representativo_ontologia",
+    "TP": 100,
+    "TN": 156,
+    "FP": 13,
+    "FN": 5,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 35,
+    "n_both_pendente_excluded": 60
+  },
+  {
+    "abordagem": "llm_deepseek_representativo_ontologia",
+    "TP": 96,
+    "TN": 162,
+    "FP": 7,
+    "FN": 9,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 35,
+    "n_both_pendente_excluded": 60
+  },
+  {
+    "abordagem": "llm_ollama_gemma2_representativo_ontologia",
+    "TP": 82,
+    "TN": 55,
+    "FP": 94,
+    "FN": 0,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 78,
+    "n_both_pendente_excluded": 60
+  },
+  {
+    "abordagem": "emb_representativo_ontologia",
+    "TP": 78,
+    "TN": 157,
+    "FP": 12,
+    "FN": 27,
+    "n_gold_pendente_pred_valid_excluded": 39,
+    "n_gold_valid_pred_pendente_excluded": 35,
+    "n_both_pendente_excluded": 60
+  }
+]

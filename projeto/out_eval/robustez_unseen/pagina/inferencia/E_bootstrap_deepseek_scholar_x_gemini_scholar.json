@@ -1,0 +1,30 @@
+{
+  "par": "DeepSeek Scholar - Gemini Scholar",
+  "metodo": "bootstrap pareado estratificado por gold (ACCEPT/REJECT), reamostragem independente dentro de cada estrato preservando n_accept e n_reject observados",
+  "B": 10000,
+  "seed": 20260807,
+  "n_eligivel_ambas_matrizes": 157,
+  "n_accept_estrato": 43,
+  "n_reject_estrato": 114,
+  "delta_observado_Precision_deepseek_menos_gemini": 0.0689,
+  "delta_observado_Recall_deepseek_menos_gemini": -0.0233,
+  "delta_observado_F1_deepseek_menos_gemini": 0.0274,
+  "bootstrap_delta_Precision": {
+    "mean_delta": 0.0677,
+    "ci95_low": -0.0143,
+    "ci95_high": 0.1522,
+    "n_replicas_validas": 10000
+  },
+  "bootstrap_delta_Recall": {
+    "mean_delta": -0.0233,
+    "ci95_low": -0.0698,
+    "ci95_high": 0.0,
+    "n_replicas_validas": 10000
+  },
+  "bootstrap_delta_F1": {
+    "mean_delta": 0.0266,
+    "ci95_low": -0.0247,
+    "ci95_high": 0.0783,
+    "n_replicas_validas": 10000
+  }
+}

@@ -1,0 +1,14 @@
+﻿abordagem,possui_chamadas_api,n_tentativas_processable,tempo_medio_completadas_ms,n_completadas_com_tempo,tempo_medio_todas_tentativas_ms,n_tentativas_com_tempo,tempo_total_tentativas_ms,custo_total,custo_medio_por_completada
+onto,False,313,157.2,313,157.2,313,49212.0,,
+llm_gemini_representativo_google_scholar,True,313,1594.4,313,1594.4,313,499060.0,0.493591,0.001577
+llm_deepseek_representativo_google_scholar,True,313,1442.0,313,1442.0,313,451340.0,0.473189,0.001512
+llm_ollama_gemma2_representativo_google_scholar,True,313,158045.7,266,224718.1,313,70336770.0,0.0,0.0
+emb_representativo_google_scholar,False,313,72.9,313,72.9,313,22827.0,,
+llm_gemini_representativo_google_geral,True,313,804.4,313,804.4,313,251769.0,0.53528,0.00171
+llm_deepseek_representativo_google_geral,True,313,1546.7,313,1546.7,313,484120.0,0.51612,0.001649
+llm_ollama_gemma2_representativo_google_geral,True,313,170969.0,265,237077.8,313,74205337.0,0.0,0.0
+emb_representativo_google_geral,False,313,69.3,313,69.3,313,21682.0,,
+llm_gemini_representativo_ontologia,True,313,768.8,313,768.8,313,240621.0,0.470494,0.001503
+llm_deepseek_representativo_ontologia,True,313,1311.1,313,1311.1,313,410362.0,0.45054,0.001439
+llm_ollama_gemma2_representativo_ontologia,True,313,155938.5,270,217226.3,313,67991840.0,0.0,0.0
+emb_representativo_ontologia,False,313,65.3,313,65.3,313,20436.0,,

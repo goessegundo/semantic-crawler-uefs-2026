@@ -1,0 +1,125 @@
+{
+  "titulo": "Consolidacao Experimental Mestre -- Focused Crawler TEA (Dissertacao PGCC/UEFS)",
+  "abordagens_13": {
+    "onto": {
+      "label": "Ontologia",
+      "familia": "Ontologia"
+    },
+    "llm_gemini_representativo_google_scholar": {
+      "label": "Gemini + Scholar",
+      "familia": "Gemini"
+    },
+    "llm_gemini_representativo_google_geral": {
+      "label": "Gemini + Google Geral",
+      "familia": "Gemini"
+    },
+    "llm_gemini_representativo_ontologia": {
+      "label": "Gemini + Ontologia",
+      "familia": "Gemini"
+    },
+    "llm_deepseek_representativo_google_scholar": {
+      "label": "DeepSeek + Scholar",
+      "familia": "DeepSeek"
+    },
+    "llm_deepseek_representativo_google_geral": {
+      "label": "DeepSeek + Google Geral",
+      "familia": "DeepSeek"
+    },
+    "llm_deepseek_representativo_ontologia": {
+      "label": "DeepSeek + Ontologia",
+      "familia": "DeepSeek"
+    },
+    "llm_ollama_gemma2_representativo_google_scholar": {
+      "label": "Gemma + Scholar",
+      "familia": "Gemma"
+    },
+    "llm_ollama_gemma2_representativo_google_geral": {
+      "label": "Gemma + Google Geral",
+      "familia": "Gemma"
+    },
+    "llm_ollama_gemma2_representativo_ontologia": {
+      "label": "Gemma + Ontologia",
+      "familia": "Gemma"
+    },
+    "emb_representativo_google_scholar": {
+      "label": "Embedding + Scholar",
+      "familia": "Embedding"
+    },
+    "emb_representativo_google_geral": {
+      "label": "Embedding + Google Geral",
+      "familia": "Embedding"
+    },
+    "emb_representativo_ontologia": {
+      "label": "Embedding + Ontologia",
+      "familia": "Embedding"
+    }
+  },
+  "modelos": {
+    "gemini": "models/gemini-3.1-flash-lite",
+    "deepseek": "deepseek-v4-flash",
+    "ollama": "gemma2:2b"
+  },
+  "thresholds_congelados": {
+    "url_ontologia": 0.24,
+    "url_embedding": 0.18,
+    "pagina_ontologia": 0.24,
+    "pagina_embedding": 0.54
+  },
+  "universos": {
+    "pool_completo": {
+      "total": 408,
+      "ACCEPT": 129,
+      "REJECT": 180,
+      "PENDENTE": 99,
+      "tematico": 309
+    },
+    "piloto_calibracao": {
+      "arquivo_canonico": "<WORKSPACE>\\calibracao_piloto_multilingue.xlsx",
+      "total": 194,
+      "unicas": 194,
+      "ACCEPT": 71,
+      "REJECT": 95,
+      "PENDENTE": 28,
+      "pilot_gold_csv": {
+        "total": 166,
+        "ACCEPT": 71,
+        "REJECT": 95,
+        "nota": "subconjunto exato ACCEPT/REJECT das 194, efetivamente usado no sweep de thresholds"
+      }
+    },
+    "unseen_194": {
+      "definicao": "pool408 cujo canonical NAO esta entre as 194 URLs canonicas do piloto (definicao conservadora, inclui PENDENTE do piloto como 'visto')",
+      "intersecao_piloto_pool": 189,
+      "piloto_fora_do_pool": 5,
+      "piloto_fora_do_pool_labels": "5 URLs, todas REJECT (IFSUL x3, gov.br imposto de renda x2)",
+      "total": 219,
+      "ACCEPT": 46,
+      "REJECT": 119,
+      "PENDENTE": 54,
+      "tematico": 165,
+      "prevalencia_ACCEPT_pct": 27.88
+    },
+    "unseen_166_alternativo_nao_adotado": {
+      "definicao": "pool408 - URLs de pilot_gold.csv",
+      "total": 247,
+      "nota": "auditado na Rodada 0 apenas para comparacao metodologica; NAO usado nos resultados oficiais desta consolidacao"
+    },
+    "prevalencia_ACCEPT_full_pct": 41.7,
+    "prevalencia_ACCEPT_unseen_pct": 27.9
+  },
+  "qc_issues": [],
+  "ranking_url_unseen194_confere_com_correcao_aprovada": true,
+  "arquivos_tabelas": [
+    "eficiencia.csv",
+    "familias.csv",
+    "inferencia_consolidada.csv",
+    "pagina_full.csv",
+    "pagina_full_vs_unseen.csv",
+    "pagina_unseen194.csv",
+    "rankings_individuais.csv",
+    "robustez_conclusoes.csv",
+    "url_full.csv",
+    "url_full_vs_unseen.csv",
+    "url_unseen194.csv"
+  ]
+}

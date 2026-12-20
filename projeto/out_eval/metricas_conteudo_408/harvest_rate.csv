@@ -1,0 +1,14 @@
+﻿abordagem,HR_content,HR_numerator_TP,HR_denominador_pred_ACCEPT_gold_valido,Precision_ACCEPT,HR_igual_Precision
+onto,0.6774,84,124,0.6774,True
+llm_gemini_representativo_google_scholar,0.886,101,114,0.886,True
+llm_deepseek_representativo_google_scholar,0.9417,97,103,0.9417,True
+llm_ollama_gemma2_representativo_google_scholar,0.4413,79,179,0.4413,True
+emb_representativo_google_scholar,0.8462,77,91,0.8462,True
+llm_gemini_representativo_google_geral,0.8783,101,115,0.8783,True
+llm_deepseek_representativo_google_geral,0.9327,97,104,0.9327,True
+llm_ollama_gemma2_representativo_google_geral,0.4231,77,182,0.4231,True
+emb_representativo_google_geral,0.8929,50,56,0.8929,True
+llm_gemini_representativo_ontologia,0.885,100,113,0.885,True
+llm_deepseek_representativo_ontologia,0.932,96,103,0.932,True
+llm_ollama_gemma2_representativo_ontologia,0.4659,82,176,0.4659,True
+emb_representativo_ontologia,0.8667,78,90,0.8667,True

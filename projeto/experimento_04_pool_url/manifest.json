@@ -1,0 +1,227 @@
+{
+  "type": "pre_download_only_controlled_reexecution",
+  "source_experiment": "<PROJECT_ROOT>\\experimento_04",
+  "pool_source": "<PROJECT_ROOT>\\out_eval\\pool_gold04\\pool_enriched.csv",
+  "pool_url_count": 408,
+  "pool_url_sha256": "6cb1e9258cfb89e59c6617f430ce9b1a0beac07390c2733fcee2c4ccd640038d",
+  "domain": "Transtorno do Espectro Autista (TEA)",
+  "thresholds": {
+    "ontology": 0.24,
+    "embedding": 0.18,
+    "llm": "binary_decision_no_threshold"
+  },
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "llm_providers": {
+    "gemini": {
+      "provider": "gemini",
+      "model_name": "models/gemini-3.1-flash-lite",
+      "base_url": null
+    },
+    "deepseek": {
+      "provider": "deepseek_api",
+      "model_name": "deepseek-v4-flash",
+      "base_url": null
+    },
+    "ollama": {
+      "provider": "ollama",
+      "model_name": "gemma2:2b",
+      "base_url": "http://localhost:11434"
+    }
+  },
+  "representative_texts": {
+    "google_scholar": {
+      "name": "representativo_google_scholar.txt",
+      "path": "<PROJECT_ROOT>\\representativo_google_scholar.txt",
+      "sha256": "47a26824813117393c2fd702ce7e4305826cd21863c6f62079d6697e2cf9796d",
+      "size_bytes": 6506
+    },
+    "google_geral": {
+      "name": "representativo_google_geral.txt",
+      "path": "<PROJECT_ROOT>\\representativo_google_geral.txt",
+      "sha256": "38c7e5e1152b9fd52a7f72a4d8978f4714fd45d713b6a04e9255f1dda5aac987",
+      "size_bytes": 8807
+    },
+    "ontologia": {
+      "name": "representativo_ontologia.txt",
+      "path": "<PROJECT_ROOT>\\representativo_ontologia.txt",
+      "sha256": "8c55572b7eca17d8fa026687744a26a7eab55c0f0d171f3fa05d6e6e6954e70a",
+      "size_bytes": 5158
+    }
+  },
+  "context_construction": "uniao das evidencias de descoberta (discoveries_*.jsonl) das 13 execucoes originais de experimento_04, agregadas via focused_crawler.discovery.ProvenanceStore (mesma logica de agregacao/cap usada no crawler original) — contexto identico para todas as 13 abordagens re-executadas",
+  "approaches": [
+    "onto",
+    "llm_gemini_representativo_google_scholar",
+    "llm_gemini_representativo_google_geral",
+    "llm_gemini_representativo_ontologia",
+    "llm_deepseek_representativo_google_scholar",
+    "llm_deepseek_representativo_google_geral",
+    "llm_deepseek_representativo_ontologia",
+    "llm_ollama_gemma2_representativo_google_scholar",
+    "llm_ollama_gemma2_representativo_google_geral",
+    "llm_ollama_gemma2_representativo_ontologia",
+    "emb_representativo_google_scholar",
+    "emb_representativo_google_geral",
+    "emb_representativo_ontologia"
+  ],
+  "started_at": "2026-07-30T20:04:59",
+  "finished_at": "2026-07-31T06:09:11",
+  "summary": {
+    "onto": {
+      "mode": "ontology",
+      "provider": null,
+      "model": null,
+      "representative_text": "",
+      "n": 408,
+      "ACCEPT": 388,
+      "REJECT": 20,
+      "PENDENTE": 0,
+      "total_time_s": 7.2,
+      "avg_time_ms": 17.7
+    },
+    "llm_gemini_representativo_google_scholar": {
+      "mode": "llm",
+      "provider": "gemini",
+      "model": "models/gemini-3.1-flash-lite",
+      "representative_text": "google_scholar",
+      "n": 408,
+      "ACCEPT": 307,
+      "REJECT": 100,
+      "PENDENTE": 1,
+      "total_time_s": 255.4,
+      "avg_time_ms": 626.0
+    },
+    "llm_gemini_representativo_google_geral": {
+      "mode": "llm",
+      "provider": "gemini",
+      "model": "models/gemini-3.1-flash-lite",
+      "representative_text": "google_geral",
+      "n": 408,
+      "ACCEPT": 307,
+      "REJECT": 101,
+      "PENDENTE": 0,
+      "total_time_s": 259.5,
+      "avg_time_ms": 636.0
+    },
+    "llm_gemini_representativo_ontologia": {
+      "mode": "llm",
+      "provider": "gemini",
+      "model": "models/gemini-3.1-flash-lite",
+      "representative_text": "ontologia",
+      "n": 408,
+      "ACCEPT": 307,
+      "REJECT": 101,
+      "PENDENTE": 0,
+      "total_time_s": 253.9,
+      "avg_time_ms": 622.3
+    },
+    "llm_deepseek_representativo_google_scholar": {
+      "mode": "llm",
+      "provider": "deepseek_api",
+      "model": "deepseek-v4-flash",
+      "representative_text": "google_scholar",
+      "n": 408,
+      "ACCEPT": 232,
+      "REJECT": 176,
+      "PENDENTE": 0,
+      "total_time_s": 465.0,
+      "avg_time_ms": 1139.8
+    },
+    "llm_deepseek_representativo_google_geral": {
+      "mode": "llm",
+      "provider": "deepseek_api",
+      "model": "deepseek-v4-flash",
+      "representative_text": "google_geral",
+      "n": 408,
+      "ACCEPT": 234,
+      "REJECT": 174,
+      "PENDENTE": 0,
+      "total_time_s": 450.5,
+      "avg_time_ms": 1104.2
+    },
+    "llm_deepseek_representativo_ontologia": {
+      "mode": "llm",
+      "provider": "deepseek_api",
+      "model": "deepseek-v4-flash",
+      "representative_text": "ontologia",
+      "n": 408,
+      "ACCEPT": 239,
+      "REJECT": 169,
+      "PENDENTE": 0,
+      "total_time_s": 437.1,
+      "avg_time_ms": 1071.2
+    },
+    "llm_ollama_gemma2_representativo_google_scholar": {
+      "mode": "llm",
+      "provider": "ollama",
+      "model": "gemma2:2b",
+      "representative_text": "google_scholar",
+      "n": 408,
+      "ACCEPT": 244,
+      "REJECT": 164,
+      "PENDENTE": 0,
+      "total_time_s": 11383.5,
+      "avg_time_ms": 27900.6
+    },
+    "llm_ollama_gemma2_representativo_google_geral": {
+      "mode": "llm",
+      "provider": "ollama",
+      "model": "gemma2:2b",
+      "representative_text": "google_geral",
+      "n": 408,
+      "ACCEPT": 271,
+      "REJECT": 137,
+      "PENDENTE": 0,
+      "total_time_s": 12426.7,
+      "avg_time_ms": 30457.7
+    },
+    "llm_ollama_gemma2_representativo_ontologia": {
+      "mode": "llm",
+      "provider": "ollama",
+      "model": "gemma2:2b",
+      "representative_text": "ontologia",
+      "n": 408,
+      "ACCEPT": 237,
+      "REJECT": 171,
+      "PENDENTE": 0,
+      "total_time_s": 10200.4,
+      "avg_time_ms": 25001.1
+    },
+    "emb_representativo_google_scholar": {
+      "mode": "embedding",
+      "provider": null,
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "representative_text": "google_scholar",
+      "n": 408,
+      "ACCEPT": 378,
+      "REJECT": 30,
+      "PENDENTE": 0,
+      "total_time_s": 28.8,
+      "avg_time_ms": 70.5
+    },
+    "emb_representativo_google_geral": {
+      "mode": "embedding",
+      "provider": null,
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "representative_text": "google_geral",
+      "n": 408,
+      "ACCEPT": 362,
+      "REJECT": 46,
+      "PENDENTE": 0,
+      "total_time_s": 27.8,
+      "avg_time_ms": 68.1
+    },
+    "emb_representativo_ontologia": {
+      "mode": "embedding",
+      "provider": null,
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "representative_text": "ontologia",
+      "n": 408,
+      "ACCEPT": 380,
+      "REJECT": 28,
+      "PENDENTE": 0,
+      "total_time_s": 28.4,
+      "avg_time_ms": 69.5
+    }
+  }
+}

@@ -1,0 +1,4 @@
+﻿familia,par,n_discordantes,b_A_so_correto,c_B_so_correto,p_bruto,p_ajustado_holm,significativo_5pct_ajustado,direcao
+Embedding,emb_representativo_google_scholar x emb_representativo_google_geral,35,27,8,0.0018782254774123432,0.0037564509548246865,True,emb_representativo_google_scholar favorecida em 27 casos; emb_representativo_google_geral favorecida em 8 casos
+Embedding,emb_representativo_google_scholar x emb_representativo_ontologia,7,2,5,0.453125,0.453125,False,emb_representativo_google_scholar favorecida em 2 casos; emb_representativo_ontologia favorecida em 5 casos
+Embedding,emb_representativo_google_geral x emb_representativo_ontologia,34,6,28,0.00019512558355927467,0.000585376750677824,True,emb_representativo_google_geral favorecida em 6 casos; emb_representativo_ontologia favorecida em 28 casos

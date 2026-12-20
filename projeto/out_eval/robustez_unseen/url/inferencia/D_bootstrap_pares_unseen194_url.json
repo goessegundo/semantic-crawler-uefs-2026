@@ -1,0 +1,68 @@
+{
+  "DeepSeek_Geral_x_Gemini_Ontologia": {
+    "par": "llm_deepseek_representativo_google_geral - llm_gemini_representativo_ontologia",
+    "seed_base": 20260807,
+    "seed_scheme": "np.random.SeedSequence(20260807).spawn(2) -> streams independentes por comparacao (mesmo esquema do FULL, pool_url_metrics_r3)",
+    "B": 10000,
+    "n_accept_estrato": 46,
+    "n_reject_estrato": 119,
+    "delta_observado_Precision": 0.1184,
+    "delta_observado_Recall": -0.0652,
+    "delta_observado_F1": 0.0906,
+    "bootstrap_delta_Precision": {
+      "mean_delta": 0.1194,
+      "ci95_low": 0.066,
+      "ci95_high": 0.1804,
+      "ic95_inclui_zero": false,
+      "n_replicas_validas": 10000
+    },
+    "bootstrap_delta_Recall": {
+      "mean_delta": -0.0647,
+      "ci95_low": -0.1522,
+      "ci95_high": 0.0,
+      "ic95_inclui_zero": true,
+      "n_replicas_validas": 10000
+    },
+    "bootstrap_delta_F1": {
+      "mean_delta": 0.091,
+      "ci95_low": 0.0353,
+      "ci95_high": 0.1465,
+      "ic95_inclui_zero": false,
+      "n_replicas_validas": 10000
+    },
+    "par_label": "DeepSeek_Geral - Gemini_Ontologia"
+  },
+  "DeepSeek_Geral_x_Gemma_Ontologia": {
+    "par": "llm_deepseek_representativo_google_geral - llm_ollama_gemma2_representativo_ontologia",
+    "seed_base": 20260807,
+    "seed_scheme": "np.random.SeedSequence(20260807).spawn(2) -> streams independentes por comparacao (mesmo esquema do FULL, pool_url_metrics_r3)",
+    "B": 10000,
+    "n_accept_estrato": 46,
+    "n_reject_estrato": 119,
+    "delta_observado_Precision": 0.066,
+    "delta_observado_Recall": 0.2174,
+    "delta_observado_F1": 0.1141,
+    "bootstrap_delta_Precision": {
+      "mean_delta": 0.0662,
+      "ci95_low": -0.0171,
+      "ci95_high": 0.1508,
+      "ic95_inclui_zero": true,
+      "n_replicas_validas": 10000
+    },
+    "bootstrap_delta_Recall": {
+      "mean_delta": 0.2171,
+      "ci95_low": 0.1087,
+      "ci95_high": 0.3478,
+      "ic95_inclui_zero": false,
+      "n_replicas_validas": 10000
+    },
+    "bootstrap_delta_F1": {
+      "mean_delta": 0.1146,
+      "ci95_low": 0.0297,
+      "ci95_high": 0.2049,
+      "ic95_inclui_zero": false,
+      "n_replicas_validas": 10000
+    },
+    "par_label": "DeepSeek_Geral - Gemma_Ontologia"
+  }
+}

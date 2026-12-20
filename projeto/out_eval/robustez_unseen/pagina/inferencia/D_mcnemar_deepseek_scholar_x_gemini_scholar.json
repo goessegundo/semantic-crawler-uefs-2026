@@ -1,0 +1,21 @@
+{
+  "par": "DeepSeek Scholar x Gemini Scholar",
+  "universo": "URLs do UNSEEN_194 com gold em {ACCEPT,REJECT} e predicao valida (ACCEPT/REJECT) em AMBAS as abordagens",
+  "n_eligivel_ambas_matrizes": 157,
+  "ambos_corretos": 144,
+  "b_deepseek_correto_gemini_incorreto": 5,
+  "c_deepseek_incorreto_gemini_correto": 2,
+  "ambos_incorretos": 6,
+  "n_discordante_b_mais_c": 7,
+  "p_bilateral_exato_binomial": 0.453125,
+  "discordancias_por_gold": {
+    "ACCEPT": {
+      "b_ds_correto_gm_incorreto": 0,
+      "c_ds_incorreto_gm_correto": 1
+    },
+    "REJECT": {
+      "b_ds_correto_gm_incorreto": 5,
+      "c_ds_incorreto_gm_correto": 1
+    }
+  }
+}

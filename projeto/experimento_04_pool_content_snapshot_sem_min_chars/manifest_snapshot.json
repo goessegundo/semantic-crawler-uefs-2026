@@ -1,0 +1,27 @@
+{
+  "snapshot_dir": "<PROJECT_ROOT>\\experimento_04_pool_content_snapshot_sem_min_chars",
+  "pool_csv": "<PROJECT_ROOT>\\out_eval\\pool_gold04\\pool_enriched.csv",
+  "download_timeout": 10.0,
+  "enable_pdf_text": false,
+  "enforce_min_content_chars": false,
+  "min_content_chars_value": null,
+  "started_at": "2026-07-23T16:46:20",
+  "finished_at": "2026-07-23T16:53:25",
+  "n_urls": 408,
+  "n_download_ok": 363,
+  "n_processable": 313,
+  "n_pendente": 95,
+  "reason_counts": {
+    "ConnectionError": 13,
+    "download_timeout": 3,
+    "HTTP500": 2,
+    "HTTP404": 5,
+    "pdf_disabled": 4,
+    "HTTP403": 16,
+    "empty_text": 39,
+    "SSLError": 3,
+    "blocked_or_gated": 7,
+    "HTTP400": 1,
+    "HTTP429": 2
+  }
+}

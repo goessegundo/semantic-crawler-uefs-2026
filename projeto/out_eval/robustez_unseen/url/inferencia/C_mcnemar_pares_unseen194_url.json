@@ -1,0 +1,44 @@
+{
+  "DeepSeek_Geral_x_Gemini_Ontologia": {
+    "par": "llm_deepseek_representativo_google_geral x llm_gemini_representativo_ontologia",
+    "n_eligivel": 165,
+    "ambos_corretos": 100,
+    "b_primeiro_correto_segundo_incorreto": 26,
+    "c_primeiro_incorreto_segundo_correto": 3,
+    "ambos_incorretos": 36,
+    "n_discordante": 29,
+    "p_bilateral_exato": 1.524e-05,
+    "discordancias_por_gold": {
+      "ACCEPT": {
+        "b": 0,
+        "c": 3
+      },
+      "REJECT": {
+        "b": 26,
+        "c": 0
+      }
+    },
+    "par_label": "DeepSeek_Geral x Gemini_Ontologia"
+  },
+  "DeepSeek_Geral_x_Gemma_Ontologia": {
+    "par": "llm_deepseek_representativo_google_geral x llm_ollama_gemma2_representativo_ontologia",
+    "n_eligivel": 165,
+    "ambos_corretos": 102,
+    "b_primeiro_correto_segundo_incorreto": 24,
+    "c_primeiro_incorreto_segundo_correto": 14,
+    "ambos_incorretos": 25,
+    "n_discordante": 38,
+    "p_bilateral_exato": 0.14330665,
+    "discordancias_por_gold": {
+      "ACCEPT": {
+        "b": 10,
+        "c": 0
+      },
+      "REJECT": {
+        "b": 14,
+        "c": 14
+      }
+    },
+    "par_label": "DeepSeek_Geral x Gemma_Ontologia"
+  }
+}

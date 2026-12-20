@@ -1,0 +1,14 @@
+﻿abordagem,pred_ACCEPT,pred_REJECT,pred_PENDENTE_total,pend_baseline_n,pend_baseline_denom,pend_classifier_n,pend_classifier_denom,timeout_n,timeout_denom,timeout_rate,coverage_processable,coverage_processable_num,coverage_processable_denom,classifier_pending_rate,coverage_end_to_end,coverage_end_to_end_num,coverage_end_to_end_denom,unexpected_baseline_with_decision,other_classifier_pending_reasons
+onto,133,180,95,95,95,0,313,0,313,0.0,1.0,313,313,0.0,0.7672,313,408,0,{}
+llm_gemini_representativo_google_scholar,119,194,95,95,95,0,313,0,313,0.0,1.0,313,313,0.0,0.7672,313,408,0,{}
+llm_deepseek_representativo_google_scholar,105,208,95,95,95,0,313,0,313,0.0,1.0,313,313,0.0,0.7672,313,408,0,{}
+llm_ollama_gemma2_representativo_google_scholar,191,75,142,95,95,47,313,47,313,0.1502,0.8498,266,313,0.1502,0.652,266,408,0,{}
+emb_representativo_google_scholar,93,220,95,95,95,0,313,0,313,0.0,1.0,313,313,0.0,0.7672,313,408,0,{}
+llm_gemini_representativo_google_geral,120,193,95,95,95,0,313,0,313,0.0,1.0,313,313,0.0,0.7672,313,408,0,{}
+llm_deepseek_representativo_google_geral,106,207,95,95,95,0,313,0,313,0.0,1.0,313,313,0.0,0.7672,313,408,0,{}
+llm_ollama_gemma2_representativo_google_geral,194,71,143,95,95,48,313,48,313,0.1534,0.8466,265,313,0.1534,0.6495,265,408,0,{}
+emb_representativo_google_geral,56,257,95,95,95,0,313,0,313,0.0,1.0,313,313,0.0,0.7672,313,408,0,{}
+llm_gemini_representativo_ontologia,118,195,95,95,95,0,313,0,313,0.0,1.0,313,313,0.0,0.7672,313,408,0,{}
+llm_deepseek_representativo_ontologia,106,207,95,95,95,0,313,0,313,0.0,1.0,313,313,0.0,0.7672,313,408,0,{}
+llm_ollama_gemma2_representativo_ontologia,185,85,138,95,95,43,313,43,313,0.1374,0.8626,270,313,0.1374,0.6618,270,408,0,{}
+emb_representativo_ontologia,91,222,95,95,95,0,313,0,313,0.0,1.0,313,313,0.0,0.7672,313,408,0,{}

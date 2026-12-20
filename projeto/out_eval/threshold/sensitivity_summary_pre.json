@@ -1,0 +1,104 @@
+{
+  "architecture_version": "no-chunks-single-text-2026-07-10",
+  "generated_at": "2026-07-11T13:49:37",
+  "level": "pre",
+  "relevance_judgments": "<PROJECT_ROOT>\\pilot_gold.csv",
+  "grid": {
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.02
+  },
+  "n_gold_labeled": 166,
+  "approaches": {
+    "onto": {
+      "decisions_csv": "<PROJECT_ROOT>\\experimento_pilot\\onto\\decisions_1783788160248.csv",
+      "n_eval": 149,
+      "best_f1": {
+        "threshold": 0.24,
+        "precision": 0.4186046511627907,
+        "recall": 0.9473684210526315,
+        "f1": 0.5806451612903226,
+        "accuracy": 0.47651006711409394,
+        "n_accept": 129,
+        "n_eval": 149,
+        "tp": 54,
+        "fp": 75,
+        "fn": 3,
+        "tn": 17
+      },
+      "best_recall_min_precision": {
+        "min_precision_required": 0.5,
+        "threshold": 0.4,
+        "precision": 0.5,
+        "recall": 0.19298245614035087,
+        "f1": 0.27848101265822783,
+        "accuracy": 0.6174496644295302,
+        "n_accept": 22,
+        "n_eval": 149,
+        "tp": 11,
+        "fp": 11,
+        "fn": 46,
+        "tn": 81
+      },
+      "best_precision_min_recall": {
+        "min_recall_required": 0.5,
+        "threshold": 0.28,
+        "precision": 0.4444444444444444,
+        "recall": 0.7017543859649122,
+        "f1": 0.54421768707483,
+        "accuracy": 0.5503355704697986,
+        "n_accept": 90,
+        "n_eval": 149,
+        "tp": 40,
+        "fp": 50,
+        "fn": 17,
+        "tn": 42
+      }
+    },
+    "embedding": {
+      "decisions_csv": "<PROJECT_ROOT>\\experimento_pilot\\emb_representativo_google_scholar\\decisions_1783788383541.csv",
+      "n_eval": 150,
+      "best_f1": {
+        "threshold": 0.18,
+        "precision": 0.4744525547445255,
+        "recall": 0.9558823529411765,
+        "f1": 0.6341463414634148,
+        "accuracy": 0.5,
+        "n_accept": 137,
+        "n_eval": 150,
+        "tp": 65,
+        "fp": 72,
+        "fn": 3,
+        "tn": 10
+      },
+      "best_recall_min_precision": {
+        "min_precision_required": 0.5,
+        "threshold": 0.26,
+        "precision": 0.5,
+        "recall": 0.8529411764705882,
+        "f1": 0.6304347826086956,
+        "accuracy": 0.5466666666666666,
+        "n_accept": 116,
+        "n_eval": 150,
+        "tp": 58,
+        "fp": 58,
+        "fn": 10,
+        "tn": 24
+      },
+      "best_precision_min_recall": {
+        "min_recall_required": 0.5,
+        "threshold": 0.56,
+        "precision": 0.6027397260273972,
+        "recall": 0.6470588235294118,
+        "f1": 0.6241134751773049,
+        "accuracy": 0.6466666666666666,
+        "n_accept": 73,
+        "n_eval": 150,
+        "tp": 44,
+        "fp": 29,
+        "fn": 24,
+        "tn": 53
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+﻿approach_id,familia,F1_full,posicao_full,F1_unseen,posicao_unseen,delta_posicao_unseen_menos_full
+onto,Ontologia,0.5891,13,0.4231,13,0
+llm_gemini_representativo_google_scholar,Gemini,0.7115,7,0.6013,4,-3
+llm_gemini_representativo_google_geral,Gemini,0.7095,8,0.5897,7,-1
+llm_gemini_representativo_ontologia,Gemini,0.7155,6,0.5974,5,-1
+llm_deepseek_representativo_google_scholar,DeepSeek,0.7672,3,0.6829,3,0
+llm_deepseek_representativo_google_geral,DeepSeek,0.7687,1,0.688,1,0
+llm_deepseek_representativo_ontologia,DeepSeek,0.7677,2,0.688,2,0
+llm_ollama_gemma2_representativo_google_scholar,Gemma,0.7254,5,0.5965,6,1
+llm_ollama_gemma2_representativo_google_geral,Gemma,0.6877,9,0.5512,9,0
+llm_ollama_gemma2_representativo_ontologia,Gemma,0.7273,4,0.5739,8,4
+emb_representativo_google_scholar,Embedding,0.6029,12,0.4513,12,0
+emb_representativo_google_geral,Embedding,0.6056,11,0.4731,10,-1
+emb_representativo_ontologia,Embedding,0.6146,10,0.4663,11,1

@@ -1,0 +1,52 @@
+bloco,estagio,escopo,cenario,metrica,valor,unidade,N,arquivo_fonte,campo_fonte,observacao
+A,URL,FULL,Banco de URLs,total,408,URLs,408,out_eval/gold_humano/gold_final_pool_408.csv,linhas,
+A,URL,FULL,Banco de URLs,gold_ACCEPT,129,URLs,408,out_eval/gold_humano/gold_final_pool_408.csv,gold_final,
+A,URL,FULL,Banco de URLs,gold_REJECT,180,URLs,408,out_eval/gold_humano/gold_final_pool_408.csv,gold_final,
+A,URL,FULL,Banco de URLs,gold_INDISPONIVEL,99,URLs,408,out_eval/gold_humano/gold_final_pool_408.csv,gold_final,valor persistido no arquivo e literal PENDENTE
+A,URL,FULL,Banco de URLs,universo_tematico_URL,309,URLs,408,out_eval/pool_url_metrics_r1/confirmacao_n_tematico.txt,,ACCEPT+REJECT confirmado nas 13 abordagens
+A,Pagina,FULL,Banco de URLs,universo_processavel,313,URLs,408,out_eval/metricas_conteudo_408/coverage_pending.csv,n_attempted_processable,
+A,Pagina,FULL,Banco de URLs,universo_tematico_pagina_padrao,274,URLs,313,out_eval/metricas_conteudo_408/thematic_metrics.csv,n_eligible,10 de 13 cenarios
+A,Pagina,FULL,Gemma,universo_tematico_pagina_reduzido,226-231,URLs,313,out_eval/metricas_conteudo_408/thematic_metrics.csv,n_eligible,reduzido por timeout LLM
+B,URL,FULL,DeepSeek+Geral,F1_vencedor,0.7687,proporcao,309,out_eval/pool_url_metrics_r1/metrics_r1_full.csv,f1,maior F1 entre as 13 abordagens de URL
+B,URL,FULL,DeepSeek+Geral,Precision,0.6629,proporcao,309,out_eval/pool_url_metrics_r1/metrics_r1_full.csv,precision,
+B,URL,FULL,DeepSeek+Geral,Recall,0.9147,proporcao,309,out_eval/pool_url_metrics_r1/metrics_r1_full.csv,recall,
+C,Pagina,FULL,DeepSeek+Scholar,F1_vencedor,0.9327,proporcao,274,out_eval/metricas_conteudo_408/thematic_metrics.csv,F1,maior F1 e maior Precision entre as 13 abordagens de Pagina
+C,Pagina,FULL,DeepSeek+Scholar,Precision,0.9417,proporcao,274,out_eval/metricas_conteudo_408/thematic_metrics.csv,Precision,
+C,Pagina,FULL,DeepSeek+Scholar,Recall,0.9238,proporcao,274,out_eval/metricas_conteudo_408/thematic_metrics.csv,Recall,
+D,URL,UNSEEN_194,definicao,cardinalidade_bruta,219,URLs,408,out_eval/robustez_unseen/auditoria/audit_unseen_summary.json,UNSEEN_194.TOTAL,
+D,URL,UNSEEN_194,definicao,ACCEPT,46,URLs,219,out_eval/robustez_unseen/auditoria/audit_unseen_summary.json,UNSEEN_194.ACCEPT,
+D,URL,UNSEEN_194,definicao,REJECT,119,URLs,219,out_eval/robustez_unseen/auditoria/audit_unseen_summary.json,UNSEEN_194.REJECT,
+D,URL,UNSEEN_194,definicao,INDISPONIVEL,54,URLs,219,out_eval/robustez_unseen/auditoria/audit_unseen_summary.json,UNSEEN_194.PENDENTE,
+D,URL,UNSEEN_194,definicao,universo_tematico,165,URLs,219,out_eval/robustez_unseen/auditoria/audit_unseen_summary.json,ACCEPT_REJECT,
+D,Pagina,UNSEEN_194,definicao,universo_efetivo_padrao,157,URLs,219,out_eval/robustez_unseen/pagina/metricas/metricas_pagina_unseen194.csv,N_metricas_efetivo,10 de 13 cenarios
+D,Pagina,UNSEEN_194,definicao,universo_efetivo_gemma,129-131,URLs,219,out_eval/robustez_unseen/pagina/metricas/metricas_pagina_unseen194.csv,N_metricas_efetivo,reduzido por timeout LLM
+D,URL,UNSEEN_194,DeepSeek+Geral,F1,0.6880,proporcao,165,out_eval/robustez_unseen/url/metricas/metricas_url_unseen194.csv,F1,empatado com DeepSeek+Ontologia
+D,Pagina,UNSEEN_194,DeepSeek+Scholar,F1,0.9091,proporcao,157,out_eval/robustez_unseen/pagina/metricas/metricas_pagina_unseen194.csv,F1,empatado com DeepSeek+Geral e DeepSeek+Ontologia
+E,URL,FULL,DeepSeek Geral x Gemini Ontologia,McNemar_p,0.000035888,p-valor,309,out_eval/pool_url_metrics_r2/mcnemar_r2.json,p_valor_exato_bilateral,significativo
+E,URL,FULL,DeepSeek Geral x Gemma Ontologia,McNemar_p,0.260435,p-valor,309,out_eval/pool_url_metrics_r2/mcnemar_r2.json,p_valor_exato_bilateral,nao significativo
+E,Pagina,FULL,DeepSeek Scholar x Gemini Scholar,McNemar_p,0.581055,p-valor,274,out_eval/metricas_conteudo_408/inferencial/mcnemar_deepseek_scholar_vs_gemini_scholar.csv,p_value_exato_bilateral,nao significativo - F1 IC inclui zero
+E,Pagina,FULL,DeepSeek Scholar x Gemini Scholar,bootstrap_F1_ic95,[-0.0223;0.0410],diferenca,274,out_eval/metricas_conteudo_408/inferencial/bootstrap_differences_deepseek_vs_gemini.csv,IC95_diferenca,inclui zero - nao sustenta superioridade de F1
+E,URL,UNSEEN_194,DeepSeek Geral x Gemini Ontologia,McNemar_p,0.00001524,p-valor,165,out_eval/robustez_unseen/url/inferencia/resumo_rodada6.json,p_bilateral_exato,significativo - confirma FULL
+E,Pagina,UNSEEN_194,DeepSeek Scholar x Gemini Scholar,McNemar_p,0.453125,p-valor,157,out_eval/robustez_unseen/pagina/inferencia/resumo_rodada3.json,p_bilateral_exato_binomial,nao significativo - consistente com FULL
+F,URL,FULL,DeepSeek+Geral,tempo_medio_ms,1103.5,ms,408,out_eval/pool_url_metrics_r1/metrics_r1_full.csv,time_mean_ms,denominador=408 (todas tentativas)
+F,Pagina,FULL,DeepSeek+Scholar,tempo_medio_completadas_ms,1442.0,ms,313,out_eval/metricas_conteudo_408/time_cost.csv,tempo_medio_completadas_ms,
+F,Pagina,FULL,DeepSeek+Scholar,custo_total_usd,0.473189,USD,313,out_eval/metricas_conteudo_408/time_cost.csv,custo_total,tarifa de fallback nao exata
+F,Pagina,FULL,DeepSeek+Geral,custo_total_usd,0.51612,USD,313,out_eval/metricas_conteudo_408/time_cost.csv,custo_total,tarifa de fallback nao exata
+F,URL,FULL,todas_13_abordagens,custo_total_usd,NAO_LOCALIZADO,USD,408,out_eval/auditoria_tempo_custo_13_cenarios/AUDITORIA_TEMPO_CUSTO_13_CENARIOS.md,secao A,telemetria nao acionada nesta reexecucao
+G,,,,classificador_URL_selecionado,llm_deepseek_representativo_google_geral,,,out_eval/robustez_unseen/consolidacao_mestre/selecao_final_classificadores.json,congelamento.classificador_url_congelado,
+G,,,,classificador_Pagina_selecionado,llm_deepseek_representativo_google_scholar,,,out_eval/robustez_unseen/consolidacao_mestre/selecao_final_classificadores.json,congelamento.classificador_pagina_congelado,
+H,,,execucao_E2E,run_id,1787558816390,,,coleta_definitiva_final/manifest_1787558816390.json,run_id,
+H,,,execucao_E2E,stop_reason,max_api_cost,,,manifest_1787558816390.json,execution_summary.stop_reason,fila NAO vazia - nao e saturacao
+H,,,execucao_E2E,Page_ACCEPT,2356,,3353,manifest_1787558816390.json,execution_summary.pages_post_accepted,
+H,,,execucao_E2E,Page_REJECT,997,,3353,out_eval/e2e_resultados_finais/METRICAS_EFETIVIDADE_E2E.md,secao 3,
+H,,,execucao_E2E,HR_autoreferenciado,0.70265,proporcao,3353,out_eval/e2e_resultados_finais/METRICAS_EFETIVIDADE_E2E.md,secao 3,nao e gold-relativa
+H,,,execucao_E2E,HR_wilson_ic95,[0.68696;0.71789],proporcao,3353,out_eval/e2e_resultados_finais/METRICAS_EFETIVIDADE_E2E.md,secao 4,
+H,,,execucao_E2E,custo_preventivo_budget_peak,10.00808197,USD,,out_eval/e2e_resultados_finais/RECONCILIACAO_FINANCEIRA_E2E.md,secao 4.1,criterio de parada
+H,,,execucao_E2E,custo_referencia_offpeak,5.00402528,USD,,out_eval/e2e_resultados_finais/RECONCILIACAO_FINANCEIRA_E2E.md,secao 4.2,nao e fatura real
+I,,,repositorio,quantidade_documentos,2356,registros,,interface_consulta/RELATORIO_INDEXACAO.md,secao D,
+I,,,repositorio,hash_sha256,92ed134c4c6350076d889733514bf2b249c0f87401c60cbcbb39f87dea10ac24,sha256,,interface_consulta/RELATORIO_INDEXACAO.md,secao C,
+I,,,repositorio,tamanho_bytes,66826240,bytes,,interface_consulta/RELATORIO_INDEXACAO.md,secao E,
+J,,,indexacao,documentos_indexados,2356,registros,,interface_consulta/RELATORIO_INDEXACAO.md,index_meta.document_count,
+J,,,indexacao,tempo_construcao_s,2.584,segundos,,interface_consulta/RELATORIO_INDEXACAO.md,secao E,
+J,,,indexacao,hash_retrieval_index_db,NAO_PERSISTIDO,,,interface_consulta/RELATORIO_INDEXACAO.md,,nao inventar
+J,,,testes,quantidade_testes,58,funcoes,,interface_consulta/test_retrieval_service.py,contagem grep,

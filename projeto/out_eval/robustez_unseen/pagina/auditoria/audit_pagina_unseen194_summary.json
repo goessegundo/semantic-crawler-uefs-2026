@@ -1,0 +1,265 @@
+{
+  "definicao_unseen": "UNSEEN_194 (Rodada 0, aprovado) — pool408 cujo canonical nao esta entre as 194 URLs canonicas do piloto calibracao_piloto_multilingue.xlsx",
+  "fonte_gold": "<PROJECT_ROOT>\\out_eval\\gold_humano\\gold_final_pool_408.csv",
+  "fonte_snapshot_index": "<PROJECT_ROOT>\\experimento_04_pool_content_snapshot_sem_min_chars\\snapshot_index.jsonl",
+  "fonte_manifest_13_abordagens": "<PROJECT_ROOT>\\experimento_04_pool_content_snapshot_sem_min_chars\\manifest.json",
+  "url_matching": {
+    "n_urls_unseen194_csv": 219,
+    "n_match_exato_no_gold": 219,
+    "n_match_apenas_canonico_no_gold": 0,
+    "n_sem_match": 0,
+    "conclusao": "100% das URLs do unseen_194.csv casam EXATAMENTE (string identica) com o gold_final_pool_408.csv — esperado, pois unseen_194.csv foi derivado diretamente das linhas do proprio pool408. A canonicalizacao auditada na Rodada 0 foi usada apenas para excluir URLs do piloto; aqui o casamento com gold/snapshot/decisions e por identidade de string, ja que todos compartilham a mesma origem (pool_408)."
+  },
+  "unseen_194_universo": {
+    "n_urls": 219,
+    "gold_ACCEPT": 46,
+    "gold_REJECT": 119,
+    "gold_PENDENTE": 54,
+    "gold_OUTRO": 0,
+    "processable_true": 183,
+    "processable_false": 36
+  },
+  "consistencia_entre_abordagens": {
+    "universo_identico_entre_13_abordagens": true,
+    "processable_true_valores_distintos": [
+      183
+    ],
+    "processable_false_valores_distintos": [
+      36
+    ],
+    "gold_ACCEPT_valores_distintos": [
+      46
+    ],
+    "gold_REJECT_valores_distintos": [
+      119
+    ],
+    "gold_PENDENTE_valores_distintos": [
+      54
+    ],
+    "unseen_sem_linha_no_decisions_csv_valores_distintos": [
+      0
+    ]
+  },
+  "reproducibilidade_sem_reexecucao": {
+    "afirmacao": "Todas as 13 abordagens podem ser reavaliadas no UNSEEN_194 apenas filtrando as linhas ja persistidas em pool_decisions_*.csv pelo conjunto de URLs do unseen_194.csv — nenhuma chamada a modelo/API foi feita nesta auditoria.",
+    "decisions_csv_todas_com_408_linhas": true,
+    "todas_urls_unseen_encontradas_em_todas_abordagens": true
+  },
+  "regras_metodologicas_replicadas_da_avaliacao_principal": {
+    "fonte_regras": "out_eval/metricas_conteudo_408/run_metrics_conteudo.py",
+    "gold_pendente_tratamento": "mantido como categoria separada (gold_PENDENTE), nao removido do universo bruto — exclusao do calculo tematico so ocorre na etapa de metricas (Rodada 2, nao executada aqui)",
+    "processable_false_tratamento": "contabilizado como decisao_PENDENTE_baseline (equivalente ao 'pend_baseline' da avaliacao principal)",
+    "processable_true_com_decisao_vazia": "contabilizado como decisao_PENDENTE_classificador (equivalente ao 'pend_classifier' da avaliacao principal, inclui timeouts e outras causas)",
+    "nenhuma_metrica_precision_recall_f1_calculada_nesta_rodada": true
+  },
+  "abordagens": [
+    {
+      "abordagem": "onto",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 60,
+      "decisao_REJECT": 123,
+      "decisao_PENDENTE_total": 36,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 0
+    },
+    {
+      "abordagem": "llm_gemini_representativo_google_scholar",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 52,
+      "decisao_REJECT": 131,
+      "decisao_PENDENTE_total": 36,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 0
+    },
+    {
+      "abordagem": "llm_deepseek_representativo_google_scholar",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 45,
+      "decisao_REJECT": 138,
+      "decisao_PENDENTE_total": 36,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 0
+    },
+    {
+      "abordagem": "llm_ollama_gemma2_representativo_google_scholar",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 103,
+      "decisao_REJECT": 52,
+      "decisao_PENDENTE_total": 64,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 28
+    },
+    {
+      "abordagem": "emb_representativo_google_scholar",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 38,
+      "decisao_REJECT": 145,
+      "decisao_PENDENTE_total": 36,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 0
+    },
+    {
+      "abordagem": "llm_gemini_representativo_google_geral",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 54,
+      "decisao_REJECT": 129,
+      "decisao_PENDENTE_total": 36,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 0
+    },
+    {
+      "abordagem": "llm_deepseek_representativo_google_geral",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 45,
+      "decisao_REJECT": 138,
+      "decisao_PENDENTE_total": 36,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 0
+    },
+    {
+      "abordagem": "llm_ollama_gemma2_representativo_google_geral",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 114,
+      "decisao_REJECT": 41,
+      "decisao_PENDENTE_total": 64,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 28
+    },
+    {
+      "abordagem": "emb_representativo_google_geral",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 22,
+      "decisao_REJECT": 161,
+      "decisao_PENDENTE_total": 36,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 0
+    },
+    {
+      "abordagem": "llm_gemini_representativo_ontologia",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 53,
+      "decisao_REJECT": 130,
+      "decisao_PENDENTE_total": 36,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 0
+    },
+    {
+      "abordagem": "llm_deepseek_representativo_ontologia",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 46,
+      "decisao_REJECT": 137,
+      "decisao_PENDENTE_total": 36,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 0
+    },
+    {
+      "abordagem": "llm_ollama_gemma2_representativo_ontologia",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 103,
+      "decisao_REJECT": 54,
+      "decisao_PENDENTE_total": 62,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 26
+    },
+    {
+      "abordagem": "emb_representativo_ontologia",
+      "unseen_total": 219,
+      "unseen_encontradas_no_decisions_csv": 219,
+      "unseen_sem_linha_no_decisions_csv": 0,
+      "gold_ACCEPT": 46,
+      "gold_REJECT": 119,
+      "gold_PENDENTE": 54,
+      "processable_true": 183,
+      "processable_false": 36,
+      "decisao_ACCEPT": 37,
+      "decisao_REJECT": 146,
+      "decisao_PENDENTE_total": 36,
+      "decisao_PENDENTE_baseline_processable_false": 36,
+      "decisao_PENDENTE_classificador_processable_true": 0
+    }
+  ]
+}

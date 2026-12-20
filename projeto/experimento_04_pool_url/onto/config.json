@@ -1,0 +1,20 @@
+{
+  "run_id": "20260730T200534-18ed2a6a",
+  "approach_id": "onto",
+  "mode": "ontology",
+  "provider": null,
+  "model": null,
+  "representative_source": null,
+  "domain": "Transtorno do Espectro Autista (TEA)",
+  "threshold": 0.24,
+  "inputs": [
+    {
+      "name": "dominio.owl",
+      "path": "<PROJECT_ROOT>\\dominio.owl",
+      "sha256": "0c226ce7f2fcfaa21982a13fce4b0335c4a6ecdca0c91e5b0619ec68eadaf48b",
+      "size_bytes": 7690322
+    }
+  ],
+  "n_urls": 408,
+  "created_at": "2026-07-30T20:05:34"
+}

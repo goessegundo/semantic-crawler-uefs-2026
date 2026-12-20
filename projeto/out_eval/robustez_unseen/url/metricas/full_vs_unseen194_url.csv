@@ -1,0 +1,14 @@
+﻿approach_id,familia,N_full,N_unseen,Precision_full,Precision_unseen,Precision_delta_unseen_menos_full,Recall_full,Recall_unseen,Recall_delta_unseen_menos_full,F1_full,F1_unseen,F1_delta_unseen_menos_full
+onto,Ontologia,309,165,0.4247,0.2716,-0.1531,0.9612,0.9565,-0.0047,0.5891,0.4231,-0.166
+llm_gemini_representativo_google_scholar,Gemini,309,165,0.557,0.4299,-0.1271,0.9845,1.0,0.0155,0.7115,0.6013,-0.1102
+llm_gemini_representativo_google_geral,Gemini,309,165,0.5546,0.4182,-0.1364,0.9845,1.0,0.0155,0.7095,0.5897,-0.1198
+llm_gemini_representativo_ontologia,Gemini,309,165,0.5619,0.4259,-0.136,0.9845,1.0,0.0155,0.7155,0.5974,-0.1181
+llm_deepseek_representativo_google_scholar,DeepSeek,309,165,0.6648,0.5455,-0.1193,0.907,0.913,0.0061,0.7672,0.6829,-0.0843
+llm_deepseek_representativo_google_geral,DeepSeek,309,165,0.6629,0.5443,-0.1186,0.9147,0.9348,0.0201,0.7687,0.688,-0.0807
+llm_deepseek_representativo_ontologia,DeepSeek,309,165,0.6575,0.5443,-0.1132,0.9225,0.9348,0.0123,0.7677,0.688,-0.0797
+llm_ollama_gemma2_representativo_google_scholar,Gemma,309,165,0.6446,0.5,-0.1446,0.8295,0.7391,-0.0903,0.7254,0.5965,-0.1289
+llm_ollama_gemma2_representativo_google_geral,Gemma,309,165,0.5798,0.4321,-0.1477,0.845,0.7609,-0.0841,0.6877,0.5512,-0.1365
+llm_ollama_gemma2_representativo_ontologia,Gemma,309,165,0.6429,0.4783,-0.1646,0.8372,0.7174,-0.1198,0.7273,0.5739,-0.1534
+emb_representativo_google_scholar,Embedding,309,165,0.4409,0.2953,-0.1456,0.9535,0.9565,0.003,0.6029,0.4513,-0.1517
+emb_representativo_google_geral,Embedding,309,165,0.4508,0.3143,-0.1365,0.9225,0.9565,0.034,0.6056,0.4731,-0.1325
+emb_representativo_ontologia,Embedding,309,165,0.4484,0.3061,-0.1423,0.9767,0.9783,0.0015,0.6146,0.4663,-0.1483

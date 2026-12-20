@@ -1,0 +1,57 @@
+{
+  "ledger_total_lines": 13526,
+  "ledger_unique_call_id": 13526,
+  "ledger_dup_call_id": 0,
+  "stage_counts": {
+    "pre": 10173,
+    "post": 3353
+  },
+  "status_counts": {
+    "COMPLETED": 13526
+  },
+  "by_stage": {
+    "pre": {
+      "n": 10173,
+      "input_tokens": 27506882,
+      "cache_hit_tokens": 23537792,
+      "cache_miss_tokens": 3969090,
+      "output_tokens": 61038,
+      "estimated_cost": 7.49399994000005,
+      "estimated_cost_actual": 1.078269449999985,
+      "estimated_cost_budget": 2.15653794999997,
+      "cache_hit_none": 0,
+      "cache_miss_none": 0
+    },
+    "post": {
+      "n": 3353,
+      "input_tokens": 23953645,
+      "cache_hit_tokens": 6372352,
+      "cache_miss_tokens": 17581293,
+      "output_tokens": 20118,
+      "estimated_cost": 6.489613950000022,
+      "estimated_cost_actual": 3.9257558300000004,
+      "estimated_cost_budget": 7.851544020000004,
+      "cache_hit_none": 0,
+      "cache_miss_none": 0
+    }
+  },
+  "total": {
+    "input_tokens": 51460527,
+    "cache_hit_tokens": 29910144,
+    "cache_miss_tokens": 21550383,
+    "output_tokens": 81156,
+    "estimated_cost": 13.983613889999905,
+    "estimated_cost_actual": 5.004025279999959,
+    "estimated_cost_budget": 10.0080819699999
+  },
+  "n_processed_urls": 10173,
+  "cost_budget_per_url": 0.0009837886532979357,
+  "cost_actual_per_url": 0.000491892782856577,
+  "cost_budget_per_call": 0.0007399143848883557,
+  "cost_actual_per_call": 0.0003699560313470323,
+  "cost_budget_per_url_call": 0.00021198642976506143,
+  "cost_actual_per_url_call": 0.00010599326157475524,
+  "cost_budget_per_page_call": 0.002341647485833583,
+  "cost_actual_per_page_call": 0.0011708189173874144,
+  "page_over_url_call_ratio": 0.3295979553720633
+}

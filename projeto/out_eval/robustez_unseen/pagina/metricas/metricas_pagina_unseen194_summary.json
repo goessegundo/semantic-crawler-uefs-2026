@@ -1,0 +1,16 @@
+{
+  "regras_metodologicas": "Replica exata de compute_confusion/thematic_metrics de out_eval/metricas_conteudo_408/run_metrics_conteudo.py, restrita ao universo UNSEEN_194 (219 URLs). Nenhum threshold/regra alterado. Nenhum modelo/API reexecutado.",
+  "unseen194_processable_false_36": {
+    "n": 36,
+    "gold_ACCEPT": 3,
+    "gold_REJECT": 5,
+    "gold_PENDENTE": 28
+  },
+  "N_gold_tematico_unseen194": 165,
+  "advertencia": "N_metricas efetivo por abordagem NAO e necessariamente 165 — depende de quantas dessas 165 URLs tiveram decisao vazia (PENDENTE-classificador). Ver metricas_pagina_unseen194.csv, coluna N_metricas_efetivo.",
+  "arquivos_gerados": {
+    "decomposicao": "<PROJECT_ROOT>\\out_eval\\robustez_unseen\\pagina\\metricas\\decomposicao_universos_unseen194.csv",
+    "metricas": "<PROJECT_ROOT>\\out_eval\\robustez_unseen\\pagina\\metricas\\metricas_pagina_unseen194.csv",
+    "full_vs_unseen": "<PROJECT_ROOT>\\out_eval\\robustez_unseen\\pagina\\metricas\\full_vs_unseen194.csv"
+  }
+}

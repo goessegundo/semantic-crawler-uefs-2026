@@ -1,0 +1,5 @@
+﻿gold,categoria,n
+ACCEPT,DeepSeek_correto_Gemini_incorreto,0
+ACCEPT,DeepSeek_incorreto_Gemini_correto,4
+REJECT,DeepSeek_correto_Gemini_incorreto,8
+REJECT,DeepSeek_incorreto_Gemini_correto,1

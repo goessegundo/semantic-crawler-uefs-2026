@@ -1,0 +1,10 @@
+﻿familia,variante,Precision,Recall,Specificity,F1,BalancedAccuracy
+DeepSeek,llm_deepseek_representativo_google_scholar,0.9417,0.9238,0.9645,0.9327,0.9442
+DeepSeek,llm_deepseek_representativo_google_geral,0.9327,0.9238,0.9586,0.9282,0.9412
+DeepSeek,llm_deepseek_representativo_ontologia,0.932,0.9143,0.9586,0.9231,0.9364
+Gemini,llm_gemini_representativo_google_scholar,0.886,0.9619,0.9231,0.9224,0.9425
+Gemini,llm_gemini_representativo_google_geral,0.8783,0.9619,0.9172,0.9182,0.9395
+Gemini,llm_gemini_representativo_ontologia,0.885,0.9524,0.9231,0.9174,0.9377
+Embedding,emb_representativo_google_scholar,0.8462,0.7333,0.9172,0.7857,0.8252
+Embedding,emb_representativo_google_geral,0.8929,0.4762,0.9645,0.6211,0.7203
+Embedding,emb_representativo_ontologia,0.8667,0.7429,0.929,0.8,0.8359

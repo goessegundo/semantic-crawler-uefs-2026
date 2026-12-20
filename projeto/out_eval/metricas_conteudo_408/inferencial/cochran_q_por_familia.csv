@@ -1,0 +1,4 @@
+﻿familia,variantes,n_subjects,Q,df,p_value,n_totalmente_concordantes,n_discordantes_entre_variantes,significativo_5pct
+DeepSeek,llm_deepseek_representativo_google_scholar x llm_deepseek_representativo_google_geral x llm_deepseek_representativo_ontologia,274,1.2,2,0.5488116360940265,269,5,False
+Gemini,llm_gemini_representativo_google_scholar x llm_gemini_representativo_google_geral x llm_gemini_representativo_ontologia,274,0.3333,2,0.8464817248906141,268,6,False
+Embedding,emb_representativo_google_scholar x emb_representativo_google_geral x emb_representativo_ontologia,274,22.4737,2,1.317957724022989e-05,236,38,True

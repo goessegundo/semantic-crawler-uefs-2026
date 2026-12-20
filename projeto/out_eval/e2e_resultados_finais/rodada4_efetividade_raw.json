@@ -1,0 +1,209 @@
+{
+  "global": {
+    "n_valid": 3353,
+    "accept": 2356,
+    "reject": 997,
+    "HR": 0.7026543393975544,
+    "IR": 0.29734566060244555,
+    "HR_plus_IR": 1.0,
+    "wilson_HR_95": [
+      0.6869580245108902,
+      0.7178868323795022
+    ],
+    "wilson_IR_95": [
+      0.2821131676204978,
+      0.3130419754891098
+    ],
+    "clopper_pearson_HR_95": [
+      0.6868617424098801,
+      0.7180927747253331
+    ],
+    "clopper_pearson_IR_95": [
+      0.28190722527466694,
+      0.31313825759011993
+    ]
+  },
+  "by_depth": {
+    "0": {
+      "processed_at_depth": 44,
+      "pre_reject_at_depth": 3,
+      "robots_skip_at_depth": 0,
+      "download_failed_at_depth": 10,
+      "post_failed_at_depth": 3,
+      "n_valid": 28,
+      "accept": 27,
+      "reject": 1,
+      "HR": 0.9642857142857143,
+      "IR": 0.03571428571428571,
+      "wilson_HR_95": [
+        0.8228780225664668,
+        0.9936674801509623
+      ],
+      "clopper_pearson_HR_95": [
+        0.8165224024553763,
+        0.999096201244342
+      ]
+    },
+    "1": {
+      "processed_at_depth": 510,
+      "pre_reject_at_depth": 294,
+      "robots_skip_at_depth": 24,
+      "download_failed_at_depth": 26,
+      "post_failed_at_depth": 20,
+      "n_valid": 146,
+      "accept": 81,
+      "reject": 65,
+      "HR": 0.5547945205479452,
+      "IR": 0.4452054794520548,
+      "wilson_HR_95": [
+        0.4738020388836526,
+        0.6329774874632326
+      ],
+      "clopper_pearson_HR_95": [
+        0.4703475967283975,
+        0.6369724648659225
+      ]
+    },
+    "2": {
+      "processed_at_depth": 2876,
+      "pre_reject_at_depth": 1144,
+      "robots_skip_at_depth": 369,
+      "download_failed_at_depth": 167,
+      "post_failed_at_depth": 134,
+      "n_valid": 1062,
+      "accept": 586,
+      "reject": 476,
+      "HR": 0.551789077212806,
+      "IR": 0.448210922787194,
+      "wilson_HR_95": [
+        0.5217459800027132,
+        0.5814588626027809
+      ],
+      "clopper_pearson_HR_95": [
+        0.5212997383470981,
+        0.5819906769885945
+      ]
+    },
+    "3": {
+      "processed_at_depth": 6743,
+      "pre_reject_at_depth": 1210,
+      "robots_skip_at_depth": 1954,
+      "download_failed_at_depth": 749,
+      "post_failed_at_depth": 713,
+      "n_valid": 2117,
+      "accept": 1662,
+      "reject": 455,
+      "HR": 0.7850732168162494,
+      "IR": 0.21492678318375058,
+      "wilson_HR_95": [
+        0.7670671130596961,
+        0.8020466200673236
+      ],
+      "clopper_pearson_HR_95": [
+        0.766950389068717,
+        0.8024032378669661
+      ]
+    }
+  },
+  "pre_download_effectiveness": {
+    "url_accept_total": 7522,
+    "valid_page_decision_from_url_accept": 3353,
+    "page_accept_from_url_accept": 2356,
+    "page_reject_from_url_accept": 997,
+    "robots_skip_from_url_accept": 2347,
+    "download_failed_from_url_accept": 952,
+    "post_failed_from_url_accept": 870,
+    "unavailable_total_from_url_accept": 4169,
+    "proportion_page_accept_among_valid": 0.7026543393975544,
+    "proportion_unavailable_after_url_accept": 0.5542408933794204,
+    "proportion_robots_after_url_accept": 0.31201808029779315
+  },
+  "by_domain_top10": [
+    {
+      "domain": "autismoerealidade.org.br",
+      "n_valid": 642,
+      "accept": 574,
+      "reject": 68,
+      "HR": 0.8940809968847352
+    },
+    {
+      "domain": "doi.org",
+      "n_valid": 415,
+      "accept": 153,
+      "reject": 262,
+      "HR": 0.3686746987951807
+    },
+    {
+      "domain": "www.canalautismo.com.br",
+      "n_valid": 336,
+      "accept": 323,
+      "reject": 13,
+      "HR": 0.9613095238095238
+    },
+    {
+      "domain": "www.autism.org.uk",
+      "n_valid": 221,
+      "accept": 189,
+      "reject": 32,
+      "HR": 0.8552036199095022
+    },
+    {
+      "domain": "www1.folha.uol.com.br",
+      "n_valid": 205,
+      "accept": 164,
+      "reject": 41,
+      "HR": 0.8
+    },
+    {
+      "domain": "drauziovarella.uol.com.br",
+      "n_valid": 167,
+      "accept": 82,
+      "reject": 85,
+      "HR": 0.49101796407185627
+    },
+    {
+      "domain": "www.psitto.com.br",
+      "n_valid": 125,
+      "accept": 15,
+      "reject": 110,
+      "HR": 0.12
+    },
+    {
+      "domain": "www.booktoy.com.br",
+      "n_valid": 110,
+      "accept": 107,
+      "reject": 3,
+      "HR": 0.9727272727272728
+    },
+    {
+      "domain": "www.nature.com",
+      "n_valid": 85,
+      "accept": 50,
+      "reject": 35,
+      "HR": 0.5882352941176471
+    },
+    {
+      "domain": "www.cdc.gov",
+      "n_valid": 83,
+      "accept": 62,
+      "reject": 21,
+      "HR": 0.7469879518072289
+    }
+  ],
+  "state_table": {
+    "processed_total": 10173,
+    "valid_thematic_decisions": 3353,
+    "valid_page_accept": 2356,
+    "valid_page_reject": 997,
+    "pre_reject": 2651,
+    "robots_skip": 2347,
+    "download_failed": 952,
+    "post_failed_unavailable": 870,
+    "sum_check": 10173
+  },
+  "complementary_operational": {
+    "page_accept_over_downloads_completed": 0.5578972294577315,
+    "page_accept_over_processed": 0.23159343359874177,
+    "page_accept_over_url_accept": 0.3132145705929274
+  }
+}

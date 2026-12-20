@@ -1,0 +1,14 @@
+﻿abordagem,n_eligible_tematico,BalancedAccuracy,coverage_processable,tempo_medio_todas_tentativas_ms,api_monetary_cost_observed,dominado,dominado_por,status
+llm_deepseek_representativo_google_scholar,274,0.9442,1.0,1442.0,0.473189,False,,NAO-DOMINADA (fronteira de Pareto)
+llm_gemini_representativo_google_geral,274,0.9395,1.0,804.4,0.53528,False,,NAO-DOMINADA (fronteira de Pareto)
+llm_gemini_representativo_ontologia,274,0.9377,1.0,768.8,0.470494,False,,NAO-DOMINADA (fronteira de Pareto)
+llm_deepseek_representativo_ontologia,274,0.9364,1.0,1311.1,0.45054,False,,NAO-DOMINADA (fronteira de Pareto)
+emb_representativo_ontologia,274,0.8359,1.0,65.3,0.0,False,,NAO-DOMINADA (fronteira de Pareto)
+llm_gemini_representativo_google_scholar,274,0.9425,1.0,1594.4,0.493591,True,llm_deepseek_representativo_google_scholar,DOMINADA
+llm_deepseek_representativo_google_geral,274,0.9412,1.0,1546.7,0.51612,True,llm_deepseek_representativo_google_scholar,DOMINADA
+emb_representativo_google_scholar,274,0.8252,1.0,72.9,0.0,True,emb_representativo_ontologia,DOMINADA
+onto,274,0.7817,1.0,157.2,0.0,True,emb_representativo_google_scholar; emb_representativo_ontologia,DOMINADA
+emb_representativo_google_geral,274,0.7203,1.0,69.3,0.0,True,emb_representativo_ontologia,DOMINADA
+llm_ollama_gemma2_representativo_ontologia,231,0.6846,0.8626,217226.3,0.0,True,onto; emb_representativo_google_scholar; emb_representativo_google_geral; emb_representativo_ontologia,DOMINADA
+llm_ollama_gemma2_representativo_google_scholar,227,0.6536,0.8498,224718.1,0.0,True,onto; emb_representativo_google_scholar; emb_representativo_google_geral; llm_ollama_gemma2_representativo_ontologia; emb_representativo_ontologia,DOMINADA
+llm_ollama_gemma2_representativo_google_geral,226,0.6389,0.8466,237077.8,0.0,True,onto; llm_ollama_gemma2_representativo_google_scholar; emb_representativo_google_scholar; emb_representativo_google_geral; llm_ollama_gemma2_representativo_ontologia; emb_representativo_ontologia,DOMINADA

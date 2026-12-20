@@ -1,0 +1,14 @@
+﻿abordagem,n_eligible,TP,TN,FP,FN,Precision,Recall,Specificity,F1,Accuracy,BalancedAccuracy,MCC,gold_pendente_excluidos,pred_pendente_excluidos_gold_valido,ambos_pendente_excluidos
+onto,274,84,129,40,21,0.6774,0.8,0.7633,0.7336,0.7774,0.7817,0.5502,39,35,60
+llm_gemini_representativo_google_scholar,274,101,156,13,4,0.886,0.9619,0.9231,0.9224,0.938,0.9425,0.8729,39,35,60
+llm_deepseek_representativo_google_scholar,274,97,163,6,8,0.9417,0.9238,0.9645,0.9327,0.9489,0.9442,0.8916,39,35,60
+llm_ollama_gemma2_representativo_google_scholar,227,79,47,100,1,0.4413,0.9875,0.3197,0.61,0.5551,0.6536,0.3594,39,82,60
+emb_representativo_google_scholar,274,77,155,14,28,0.8462,0.7333,0.9172,0.7857,0.8467,0.8252,0.6715,39,35,60
+llm_gemini_representativo_google_geral,274,101,155,14,4,0.8783,0.9619,0.9172,0.9182,0.9343,0.9395,0.866,39,35,60
+llm_deepseek_representativo_google_geral,274,97,162,7,8,0.9327,0.9238,0.9586,0.9282,0.9453,0.9412,0.884,39,35,60
+llm_ollama_gemma2_representativo_google_geral,226,77,43,105,1,0.4231,0.9872,0.2905,0.5923,0.531,0.6389,0.3334,39,83,60
+emb_representativo_google_geral,274,50,163,6,55,0.8929,0.4762,0.9645,0.6211,0.7774,0.7203,0.5313,39,35,60
+llm_gemini_representativo_ontologia,274,100,156,13,5,0.885,0.9524,0.9231,0.9174,0.9343,0.9377,0.8646,39,35,60
+llm_deepseek_representativo_ontologia,274,96,162,7,9,0.932,0.9143,0.9586,0.9231,0.9416,0.9364,0.8761,39,35,60
+llm_ollama_gemma2_representativo_ontologia,231,82,55,94,0,0.4659,1.0,0.3691,0.6357,0.5931,0.6846,0.4147,39,78,60
+emb_representativo_ontologia,274,78,157,12,27,0.8667,0.7429,0.929,0.8,0.8577,0.8359,0.6955,39,35,60

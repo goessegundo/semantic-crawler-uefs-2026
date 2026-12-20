@@ -1,0 +1,68 @@
+{
+  "decisions_total_lines": 10173,
+  "decisions_unique_visit_id": 10173,
+  "decisions_dup_visit_id": 0,
+  "decisions_unique_url": 10173,
+  "pre_decision_counts": {
+    "ACCEPT": 7522,
+    "REJECT": 2651
+  },
+  "pre_status_counts": {
+    "COMPLETED": 10173
+  },
+  "post_decision_counts": {
+    "ACCEPT": 2356,
+    "": 6820,
+    "REJECT": 997
+  },
+  "post_status_counts": {
+    "COMPLETED": 3353,
+    "NOT_RUN": 5950,
+    "FAILED": 870
+  },
+  "download_status_counts": {
+    "COMPLETED": 4223,
+    "FAILED": 952,
+    "NOT_RUN": 2651,
+    "SKIPPED_ROBOTS": 2347
+  },
+  "download_failed_reason_counts": {
+    "download_timeout": 12,
+    "HTTP500": 8,
+    "HTTP403": 779,
+    "SSLError": 13,
+    "HTTP404": 63,
+    "ConnectionError": 61,
+    "HTTP429": 13,
+    "HTTP503": 2,
+    "TooManyRedirects": 1
+  },
+  "depth_counts": {
+    "0": 44,
+    "1": 510,
+    "2": 2876,
+    "3": 6743
+  },
+  "stored_true_count": 2356,
+  "expanded_true_count": 2356,
+  "html_path_nonempty_count": 4018,
+  "html_path_unique_count": 4018,
+  "post_run_count_(post_status_not_NOT_RUN)": 4223,
+  "pages_dir_file_count": 4018,
+  "downloads_jsonl_total_lines": 5175,
+  "downloads_jsonl_status_counts": {
+    "COMPLETED": 4223,
+    "FAILED": 952
+  },
+  "discoveries_jsonl_total_lines": 193718,
+  "discoveries_unique_url": 0,
+  "discoveries_unique_canonical_url": 0,
+  "structured_jsonl_total_lines": 2356,
+  "ledger_total_lines": 13526,
+  "ledger_unique_call_id": 13526,
+  "ledger_dup_call_id": 0,
+  "ledger_stage_counts": {
+    "pre": 10173,
+    "post": 3353
+  }
+}

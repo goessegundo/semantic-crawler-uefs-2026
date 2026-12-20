@@ -1,0 +1,215 @@
+{
+  "metodo": "Bootstrap pareado estratificado por gold (ACCEPT n=129, REJECT n=180); B=10000 replicas; em cada replica, resample com reposicao dentro de cada estrato preservando o tamanho original do estrato; o mesmo indice reamostrado e usado para recuperar a predicao de ambos os classificadores e o gold da URL, preservando o pareamento; diferenca = metrica(A) - metrica(B); IC95% = percentil 2.5/97.5 da distribuicao bootstrap das diferencas.",
+  "seed_base": 20260807,
+  "seed_scheme": "np.random.SeedSequence(20260807).spawn(2) -> streams independentes por comparacao",
+  "B": 10000,
+  "n_tematico": 309,
+  "n_accept": 129,
+  "n_reject": 180,
+  "comparisons": {
+    "deepseek_geral_x_gemini_ontologia": {
+      "A": "llm_deepseek_representativo_google_geral",
+      "B": "llm_gemini_representativo_ontologia",
+      "seed_entropy": 20260807,
+      "seed_spawn_key": [
+        0
+      ],
+      "n_boot": 10000,
+      "observado_A": {
+        "tp": 118,
+        "fp": 60,
+        "fn": 11,
+        "tn": 120,
+        "precision": 0.6629213483146067,
+        "recall": 0.9147286821705426,
+        "f1": 0.7687296416938111,
+        "accuracy": 0.7702265372168284,
+        "specificity": 0.6666666666666666,
+        "ba": 0.7906976744186046,
+        "mcc": 0.5801723293836185
+      },
+      "observado_B": {
+        "tp": 127,
+        "fp": 99,
+        "fn": 2,
+        "tn": 81,
+        "precision": 0.5619469026548672,
+        "recall": 0.9844961240310077,
+        "f1": 0.7154929577464789,
+        "accuracy": 0.6731391585760518,
+        "specificity": 0.45,
+        "ba": 0.7172480620155038,
+        "mcc": 0.48341903664785557
+      },
+      "diffs_summary": {
+        "precision": {
+          "observado": 0.100974,
+          "bootstrap_media": 0.101064,
+          "bootstrap_mediana": 0.100384,
+          "ic95_lo": 0.063213,
+          "ic95_hi": 0.140877,
+          "prop_diff_maior_0": 1.0,
+          "prop_diff_menor_0": 0.0,
+          "prop_diff_igual_0": 0.0,
+          "n_replicas_validas": 10000,
+          "n_replicas_nan": 0,
+          "ic95_inclui_zero": false
+        },
+        "recall": {
+          "observado": -0.069767,
+          "bootstrap_media": -0.069628,
+          "bootstrap_mediana": -0.069767,
+          "ic95_lo": -0.116279,
+          "ic95_hi": -0.031008,
+          "prop_diff_maior_0": 0.0,
+          "prop_diff_menor_0": 0.9997,
+          "prop_diff_igual_0": 0.0003,
+          "n_replicas_validas": 10000,
+          "n_replicas_nan": 0,
+          "ic95_inclui_zero": false
+        },
+        "f1": {
+          "observado": 0.053237,
+          "bootstrap_media": 0.053117,
+          "bootstrap_mediana": 0.05322,
+          "ic95_lo": 0.018288,
+          "ic95_hi": 0.087522,
+          "prop_diff_maior_0": 0.9983,
+          "prop_diff_menor_0": 0.0017,
+          "prop_diff_igual_0": 0.0,
+          "n_replicas_validas": 10000,
+          "n_replicas_nan": 0,
+          "ic95_inclui_zero": false
+        },
+        "ba": {
+          "observado": 0.07345,
+          "bootstrap_media": 0.073292,
+          "bootstrap_mediana": 0.073385,
+          "ic95_lo": 0.034044,
+          "ic95_hi": 0.111757,
+          "prop_diff_maior_0": 1.0,
+          "prop_diff_menor_0": 0.0,
+          "prop_diff_igual_0": 0.0,
+          "n_replicas_validas": 10000,
+          "n_replicas_nan": 0,
+          "ic95_inclui_zero": false
+        },
+        "mcc": {
+          "observado": 0.096753,
+          "bootstrap_media": 0.096915,
+          "bootstrap_mediana": 0.096901,
+          "ic95_lo": 0.024396,
+          "ic95_hi": 0.167324,
+          "prop_diff_maior_0": 0.9954,
+          "prop_diff_menor_0": 0.0046,
+          "prop_diff_igual_0": 0.0,
+          "n_replicas_validas": 10000,
+          "n_replicas_nan": 0,
+          "ic95_inclui_zero": false
+        }
+      }
+    },
+    "deepseek_geral_x_ollama_ontologia": {
+      "A": "llm_deepseek_representativo_google_geral",
+      "B": "llm_ollama_gemma2_representativo_ontologia",
+      "seed_entropy": 20260807,
+      "seed_spawn_key": [
+        1
+      ],
+      "n_boot": 10000,
+      "observado_A": {
+        "tp": 118,
+        "fp": 60,
+        "fn": 11,
+        "tn": 120,
+        "precision": 0.6629213483146067,
+        "recall": 0.9147286821705426,
+        "f1": 0.7687296416938111,
+        "accuracy": 0.7702265372168284,
+        "specificity": 0.6666666666666666,
+        "ba": 0.7906976744186046,
+        "mcc": 0.5801723293836185
+      },
+      "observado_B": {
+        "tp": 108,
+        "fp": 60,
+        "fn": 21,
+        "tn": 120,
+        "precision": 0.6428571428571429,
+        "recall": 0.8372093023255814,
+        "f1": 0.7272727272727273,
+        "accuracy": 0.7378640776699029,
+        "specificity": 0.6666666666666666,
+        "ba": 0.751937984496124,
+        "mcc": 0.49887364000995194
+      },
+      "diffs_summary": {
+        "precision": {
+          "observado": 0.020064,
+          "bootstrap_media": 0.020148,
+          "bootstrap_mediana": 0.019915,
+          "ic95_lo": -0.03088,
+          "ic95_hi": 0.071415,
+          "prop_diff_maior_0": 0.7779,
+          "prop_diff_menor_0": 0.2204,
+          "prop_diff_igual_0": 0.0017,
+          "n_replicas_validas": 10000,
+          "n_replicas_nan": 0,
+          "ic95_inclui_zero": true
+        },
+        "recall": {
+          "observado": 0.077519,
+          "bootstrap_media": 0.076925,
+          "bootstrap_mediana": 0.077519,
+          "ic95_lo": 0.007752,
+          "ic95_hi": 0.147287,
+          "prop_diff_maior_0": 0.9792,
+          "prop_diff_menor_0": 0.0123,
+          "prop_diff_igual_0": 0.0085,
+          "n_replicas_validas": 10000,
+          "n_replicas_nan": 0,
+          "ic95_inclui_zero": false
+        },
+        "f1": {
+          "observado": 0.041457,
+          "bootstrap_media": 0.04138,
+          "bootstrap_mediana": 0.041033,
+          "ic95_lo": -0.006753,
+          "ic95_hi": 0.08974,
+          "prop_diff_maior_0": 0.9533,
+          "prop_diff_menor_0": 0.0462,
+          "prop_diff_igual_0": 0.0005,
+          "n_replicas_validas": 10000,
+          "n_replicas_nan": 0,
+          "ic95_inclui_zero": true
+        },
+        "ba": {
+          "observado": 0.03876,
+          "bootstrap_media": 0.038584,
+          "bootstrap_mediana": 0.038178,
+          "ic95_lo": -0.010013,
+          "ic95_hi": 0.086953,
+          "prop_diff_maior_0": 0.9377,
+          "prop_diff_menor_0": 0.0618,
+          "prop_diff_igual_0": 0.0005,
+          "n_replicas_validas": 10000,
+          "n_replicas_nan": 0,
+          "ic95_inclui_zero": true
+        },
+        "mcc": {
+          "observado": 0.081299,
+          "bootstrap_media": 0.08085,
+          "bootstrap_mediana": 0.080321,
+          "ic95_lo": -0.014225,
+          "ic95_hi": 0.17644,
+          "prop_diff_maior_0": 0.9517,
+          "prop_diff_menor_0": 0.0478,
+          "prop_diff_igual_0": 0.0005,
+          "n_replicas_validas": 10000,
+          "n_replicas_nan": 0,
+          "ic95_inclui_zero": true
+        }
+      }
+    }
+  }
+}

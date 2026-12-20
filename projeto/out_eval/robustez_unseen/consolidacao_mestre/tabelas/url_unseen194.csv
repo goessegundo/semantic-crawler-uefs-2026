@@ -1,0 +1,14 @@
+﻿abordagem,familia,N,TP,FP,FN,TN,Precision,Recall,F1,Accuracy,Specificity,BalancedAccuracy,MCC
+onto,Ontologia,165,44,118,2,1,0.2716,0.9565,0.4231,0.2727,0.0084,0.4825,-0.1177
+llm_gemini_representativo_google_scholar,Gemini,165,46,61,0,58,0.4299,1.0,0.6013,0.6303,0.4874,0.7437,0.4577
+llm_gemini_representativo_google_geral,Gemini,165,46,64,0,55,0.4182,1.0,0.5897,0.6121,0.4622,0.7311,0.4396
+llm_gemini_representativo_ontologia,Gemini,165,46,62,0,57,0.4259,1.0,0.5974,0.6242,0.479,0.7395,0.4517
+llm_deepseek_representativo_google_scholar,DeepSeek,165,42,35,4,84,0.5455,0.913,0.6829,0.7636,0.7059,0.8095,0.5563
+llm_deepseek_representativo_google_geral,DeepSeek,165,43,36,3,83,0.5443,0.9348,0.688,0.7636,0.6975,0.8161,0.5675
+llm_deepseek_representativo_ontologia,DeepSeek,165,43,36,3,83,0.5443,0.9348,0.688,0.7636,0.6975,0.8161,0.5675
+llm_ollama_gemma2_representativo_google_scholar,Gemma,165,34,34,12,85,0.5,0.7391,0.5965,0.7212,0.7143,0.7267,0.4131
+llm_ollama_gemma2_representativo_google_geral,Gemma,165,35,46,11,73,0.4321,0.7609,0.5512,0.6545,0.6134,0.6872,0.3357
+llm_ollama_gemma2_representativo_ontologia,Gemma,165,33,36,13,83,0.4783,0.7174,0.5739,0.703,0.6975,0.7074,0.3771
+emb_representativo_google_scholar,Embedding,165,44,105,2,14,0.2953,0.9565,0.4513,0.3515,0.1176,0.5371,0.1124
+emb_representativo_google_geral,Embedding,165,44,96,2,23,0.3143,0.9565,0.4731,0.4061,0.1933,0.5749,0.1873
+emb_representativo_ontologia,Embedding,165,45,102,1,17,0.3061,0.9783,0.4663,0.3758,0.1429,0.5606,0.1742

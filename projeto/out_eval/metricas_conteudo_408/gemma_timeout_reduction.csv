@@ -1,0 +1,4 @@
+﻿abordagem,n_potencialmente_elegivel_274,timeouts_dentro_dos_274,timeouts_gold_ACCEPT,timeouts_gold_REJECT,n_eligible_final,timeouts_totais_todas_categorias_gold,timeouts_totais_gold_PENDENTE,obs
+llm_ollama_gemma2_representativo_google_scholar,274,47,25,22,227,47,0,nenhum timeout recaiu sobre gold PENDENTE
+llm_ollama_gemma2_representativo_google_geral,274,48,27,21,226,48,0,nenhum timeout recaiu sobre gold PENDENTE
+llm_ollama_gemma2_representativo_ontologia,274,43,23,20,231,43,0,nenhum timeout recaiu sobre gold PENDENTE

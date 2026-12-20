@@ -1,0 +1,7 @@
+﻿dominio,par,cenario,n,b,c,n_discordante,p_mcnemar_exato,discordancia_ACCEPT_b,discordancia_ACCEPT_c,discordancia_REJECT_b,discordancia_REJECT_c,delta_Precision,delta_Precision_ic95_lo,delta_Precision_ic95_hi,delta_Recall,delta_Recall_ic95_lo,delta_Recall_ic95_hi,delta_F1,delta_F1_ic95_lo,delta_F1_ic95_hi
+PAGINA,DeepSeek_Scholar_x_Gemini_Scholar,FULL,274,8,5,13,0.5810546875,0,4,8,1,0.0558,0.0112,0.1028,-0.0381,-0.0762,-0.0095,0.0103,-0.0223,0.041
+PAGINA,DeepSeek_Scholar_x_Gemini_Scholar,UNSEEN194,157,5,2,7,0.453125,0,1,5,1,0.0689,-0.0143,0.1522,-0.0233,-0.0698,0.0,0.0274,-0.0247,0.0783
+URL,DeepSeek_Geral_x_Gemini_Ontologia,FULL,309,41,11,52,3.5887916129517805e-05,nao persistido no FULL oficial,,,,0.100974,0.063213,0.140877,-0.069767,-0.116279,-0.031008,0.053237,0.018288,0.087522
+URL,DeepSeek_Geral_x_Gemini_Ontologia,UNSEEN194,165,26,3,29,1.524e-05,0,3,26,0,0.1184,0.066,0.1804,-0.0652,-0.1522,0.0,0.0906,0.0353,0.1465
+URL,DeepSeek_Geral_x_Gemma_Ontologia,FULL,309,37,27,64,0.26043547657665356,nao persistido no FULL oficial,,,,0.020064,-0.03088,0.071415,0.077519,0.007752,0.147287,0.041457,-0.006753,0.08974
+URL,DeepSeek_Geral_x_Gemma_Ontologia,UNSEEN194,165,24,14,38,0.14330665,10,0,14,14,0.066,-0.0171,0.1508,0.2174,0.1087,0.3478,0.1141,0.0297,0.2049

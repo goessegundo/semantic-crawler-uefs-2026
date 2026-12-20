@@ -1,0 +1,80 @@
+
+======================================================================
+1) IRIs (URIRef) usadas no grafo
+======================================================================
+IRIs originais: 3313 | IRIs traduzidas: 3313
+Conjuntos idênticos: True
+Só no original: []
+Só na traduzida: []
+
+======================================================================
+2) Classes
+======================================================================
+Classes nomeadas: original=791 traduzida=791 identicas=True
+Classes anonimas (expressoes owl:Class via blank node): original=161 traduzida=161
+
+======================================================================
+3) Propriedades (Object/Data/Annotation)
+======================================================================
+ObjectProperty: original=48 traduzida=48 identicas=True
+DatatypeProperty: original=1400 traduzida=1400 identicas=True
+AnnotationProperty: original=28 traduzida=28 identicas=True
+
+======================================================================
+4) Indivíduos nomeados
+======================================================================
+NamedIndividual: original=646 traduzida=646 identicos=True
+
+======================================================================
+5) Hierarquia subClassOf (classes nomeadas)
+======================================================================
+pares subClassOf (nomeada->nomeada): original=793 traduzida=793 identicos=True
+subClassOf apontando p/ restrição anônima: original=0 traduzida=0
+
+======================================================================
+6) Restrições OWL (assinatura onProperty+tipo+alvo)
+======================================================================
+total restrições c/ assinatura: original=415 traduzida=415
+multiset de assinaturas identico: True
+
+======================================================================
+7) equivalentClass / disjointWith (classes nomeadas)
+======================================================================
+equivalentClass (nomeada->nomeada): original=2 traduzida=2 identicos=True
+disjointWith (nomeada->nomeada): original=80 traduzida=80 identicos=True
+
+======================================================================
+8) rdfs:domain / rdfs:range
+======================================================================
+domain: original=1351 traduzida=1351 identicos=False
+range: original=1345 traduzida=1345 identicos=False
+
+======================================================================
+9) subPropertyOf / inverseOf
+======================================================================
+subPropertyOf: original=1381 traduzida=1381 identicos=True
+inverseOf: original=1 traduzida=1 identicos=True
+
+======================================================================
+10) Regras SWRL
+======================================================================
+numero de regras swrl:Imp: original=642 traduzida=642
+assinaturas de regras (corpo+cabeca canonizados) identicas: True
+
+======================================================================
+11) Literais NAO traduziveis - devem ser byte-identicos
+======================================================================
+total literais nao-traduziveis: original=2789 traduzida=2789
+multiset identico (mesmo valor, mesma contagem): True
+
+======================================================================
+12) Literais traduziveis - predicados usados identicos, apenas conteudo muda
+======================================================================
+predicados traduziveis usados: original=8 traduzida=8 identicos=True
+ocorrencias de literais traduziveis: original=4782 traduzida=4782
+
+======================================================================
+13) Fechamento de contas
+======================================================================
+triplas literais: original=7571 traduzida=7571
+triplas nao-literais (estrutura pura): original=54347 traduzida=54347 identicas_em_qtde=True

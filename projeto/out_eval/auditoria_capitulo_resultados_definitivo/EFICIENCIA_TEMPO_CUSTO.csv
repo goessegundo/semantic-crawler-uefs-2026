@@ -1,0 +1,27 @@
+estagio,cenario,n_universo_tempo,tempo_total_ms,tempo_medio_ms,tempo_mediana_ms,tempo_p95_ms,tempo_min_ms,tempo_max_ms,custo_total_usd,custo_medio_usd,natureza_custo,falhas_timeouts,arquivo_fonte
+URL,Ontologia,408,7009,17.2,15.5,36.0,0,47,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada nesta reexecucao de URL,0,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+URL,MiniLM + Geral,408,27499,67.4,63.0,94.0,25,410,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada,0,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+URL,MiniLM + Scholar,408,28458,69.8,66.5,98.0,25,707,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada,0,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+URL,MiniLM + Ontologia,408,28101,68.9,65.0,100.6,18,327,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada,0,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+URL,Gemini + Geral,408,259152,635.2,616.0,745.6,482,2823,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada,0,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+URL,Gemini + Scholar,408,255126,625.3,599.0,744.2,290,5015,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada,1 (HTTP500 tecnica; nao afeta N=309),out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+URL,Gemini + Ontologia,408,253614,621.6,613.0,743.6,492,1121,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada,0,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+URL,DeepSeek + Geral,408,450212,1103.5,1066.5,1309.0,851,1953,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada,0,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+URL,DeepSeek + Scholar,408,464704,1139.0,1135.0,1356.3,827,2212,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada,0,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+URL,DeepSeek + Ontologia,408,436692,1070.3,1031.0,1307.2,850,1906,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada,0,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+URL,Gemma + Geral,408,12426468,30457.0,29039.0,38073.0,23596,140032,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada,0,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+URL,Gemma + Scholar,408,11383236,27900.1,26601.5,35400.0,21479,100621,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada,0,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+URL,Gemma + Ontologia,408,10200160,25000.4,23716.0,31915.5,19376,87584,NAO_LOCALIZADO,NAO_LOCALIZADO,telemetria de custo nao acionada,0,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+Pagina,Ontologia,313 (processavel),49212,157.2,,,,,NAO_APLICAVEL,NAO_APLICAVEL,sem chamada de API,0,out_eval/metricas_conteudo_408/time_cost.csv
+Pagina,MiniLM + Geral,313 (processavel),21682,69.3,,,,,NAO_APLICAVEL,NAO_APLICAVEL,sem chamada de API,0,out_eval/metricas_conteudo_408/time_cost.csv
+Pagina,MiniLM + Scholar,313 (processavel),22827,72.9,,,,,NAO_APLICAVEL,NAO_APLICAVEL,sem chamada de API,0,out_eval/metricas_conteudo_408/time_cost.csv
+Pagina,MiniLM + Ontologia,313 (processavel),20436,65.3,,,,,NAO_APLICAVEL,NAO_APLICAVEL,sem chamada de API,0,out_eval/metricas_conteudo_408/time_cost.csv
+Pagina,Gemini + Geral,313 (processavel),251769,804.4,,,,,0.53528,0.00171,tarifa de fallback por provedor (nao a tarifa exata gemini-3.1-flash-lite),0,out_eval/metricas_conteudo_408/time_cost.csv
+Pagina,Gemini + Scholar,313 (processavel),499060,1594.4,,,,,0.493591,0.001577,tarifa de fallback por provedor (nao a tarifa exata gemini-3.1-flash-lite),0,out_eval/metricas_conteudo_408/time_cost.csv
+Pagina,Gemini + Ontologia,313 (processavel),240621,768.8,,,,,0.470494,0.001503,tarifa de fallback por provedor (nao a tarifa exata gemini-3.1-flash-lite),0,out_eval/metricas_conteudo_408/time_cost.csv
+Pagina,DeepSeek + Geral,313 (processavel),484120,1546.7,,,,,0.51612,0.001649,tarifa de fallback generica deepseek-chat (nao a tarifa oficial deepseek-v4-flash congelada),0,out_eval/metricas_conteudo_408/time_cost.csv
+Pagina,DeepSeek + Scholar,313 (processavel),451340,1442.0,,,,,0.473189,0.001512,tarifa de fallback generica deepseek-chat (nao a tarifa oficial deepseek-v4-flash congelada),0,out_eval/metricas_conteudo_408/time_cost.csv
+Pagina,DeepSeek + Ontologia,313 (processavel),410362,1311.1,,,,,0.45054,0.001439,tarifa de fallback generica deepseek-chat (nao a tarifa oficial deepseek-v4-flash congelada),0,out_eval/metricas_conteudo_408/time_cost.csv
+Pagina,Gemma + Geral,313 (processavel; 265 completadas),74205337,170969.0 (completadas) / 237077.8 (todas),,,,,0.0,0.0,custo de API=0 por definicao de codigo (PROVIDER_FALLBACK ollama); NAO equivale a custo computacional/hardware zero,48,out_eval/metricas_conteudo_408/time_cost.csv
+Pagina,Gemma + Scholar,313 (processavel; 266 completadas),70336770,158045.7 (completadas) / 224718.1 (todas),,,,,0.0,0.0,custo de API=0 por definicao de codigo (PROVIDER_FALLBACK ollama); NAO equivale a custo computacional/hardware zero,47,out_eval/metricas_conteudo_408/time_cost.csv
+Pagina,Gemma + Ontologia,313 (processavel; 270 completadas),67991840,155938.5 (completadas) / 217226.3 (todas),,,,,0.0,0.0,custo de API=0 por definicao de codigo (PROVIDER_FALLBACK ollama); NAO equivale a custo computacional/hardware zero,43,out_eval/metricas_conteudo_408/time_cost.csv

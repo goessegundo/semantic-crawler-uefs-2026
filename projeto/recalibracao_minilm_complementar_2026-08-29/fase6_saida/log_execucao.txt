@@ -1,0 +1,72 @@
+=== 1. GOLD E UNIVERSOS ===
+Gold 408: ACCEPT=129 REJECT=180 PENDENTE=99
+Tematico FULL (ACCEPT+REJECT) = 309 (esperado 309)
+UNSEEN_194.csv: 219 linhas / 219 URLs unicas (esperado 219)
+Tematico UNSEEN (interseccao com thematic_full) = 165 (esperado 165)
+UNSEEN tematico: ACCEPT=46 REJECT=119 (esperado 46/119)
+FULL tematico: ACCEPT=129 REJECT=180 (esperado 129/180)
+
+=== 2. FULL URL (309 tematicas) ===
+onto                                               N=309 TP=124 FP=168 FN=  5 TN= 12 P=0.4247 R=0.9612 F1=0.5891 excl_pred_invalido=0
+llm_gemini_representativo_google_scholar           N=309 TP=127 FP=101 FN=  2 TN= 79 P=0.5570 R=0.9845 F1=0.7115 excl_pred_invalido=0
+llm_gemini_representativo_google_geral             N=309 TP=127 FP=102 FN=  2 TN= 78 P=0.5546 R=0.9845 F1=0.7095 excl_pred_invalido=0
+llm_gemini_representativo_ontologia                N=309 TP=127 FP= 99 FN=  2 TN= 81 P=0.5619 R=0.9845 F1=0.7155 excl_pred_invalido=0
+llm_deepseek_representativo_google_scholar         N=309 TP=117 FP= 59 FN= 12 TN=121 P=0.6648 R=0.9070 F1=0.7672 excl_pred_invalido=0
+llm_deepseek_representativo_google_geral           N=309 TP=118 FP= 60 FN= 11 TN=120 P=0.6629 R=0.9147 F1=0.7687 excl_pred_invalido=0
+llm_deepseek_representativo_ontologia              N=309 TP=119 FP= 62 FN= 10 TN=118 P=0.6575 R=0.9225 F1=0.7677 excl_pred_invalido=0
+llm_ollama_gemma2_representativo_google_scholar    N=309 TP=107 FP= 59 FN= 22 TN=121 P=0.6446 R=0.8295 F1=0.7254 excl_pred_invalido=0
+llm_ollama_gemma2_representativo_google_geral      N=309 TP=109 FP= 79 FN= 20 TN=101 P=0.5798 R=0.8450 F1=0.6877 excl_pred_invalido=0
+llm_ollama_gemma2_representativo_ontologia         N=309 TP=108 FP= 60 FN= 21 TN=120 P=0.6429 R=0.8372 F1=0.7273 excl_pred_invalido=0
+emb_representativo_google_scholar                  N=309 TP=123 FP=156 FN=  6 TN= 24 P=0.4409 R=0.9535 F1=0.6029 excl_pred_invalido=0
+emb_representativo_google_geral                    N=309 TP=119 FP=145 FN= 10 TN= 35 P=0.4508 R=0.9225 F1=0.6056 excl_pred_invalido=0
+emb_representativo_ontologia                       N=309 TP=126 FP=155 FN=  3 TN= 25 P=0.4484 R=0.9767 F1=0.6146 excl_pred_invalido=0
+
+=== 3. FULL PAGINA (ate 274 tematicas, menos p/ Gemma) ===
+onto                                               N=274 TP= 84 FP= 40 FN= 21 TN=129 P=0.6774 R=0.8000 F1=0.7336 excl_pred_invalido=35
+llm_gemini_representativo_google_scholar           N=274 TP=101 FP= 13 FN=  4 TN=156 P=0.8860 R=0.9619 F1=0.9224 excl_pred_invalido=35
+llm_gemini_representativo_google_geral             N=274 TP=101 FP= 14 FN=  4 TN=155 P=0.8783 R=0.9619 F1=0.9182 excl_pred_invalido=35
+llm_gemini_representativo_ontologia                N=274 TP=100 FP= 13 FN=  5 TN=156 P=0.8850 R=0.9524 F1=0.9174 excl_pred_invalido=35
+llm_deepseek_representativo_google_scholar         N=274 TP= 97 FP=  6 FN=  8 TN=163 P=0.9417 R=0.9238 F1=0.9327 excl_pred_invalido=35
+llm_deepseek_representativo_google_geral           N=274 TP= 97 FP=  7 FN=  8 TN=162 P=0.9327 R=0.9238 F1=0.9282 excl_pred_invalido=35
+llm_deepseek_representativo_ontologia              N=274 TP= 96 FP=  7 FN=  9 TN=162 P=0.9320 R=0.9143 F1=0.9231 excl_pred_invalido=35
+llm_ollama_gemma2_representativo_google_scholar    N=227 TP= 79 FP=100 FN=  1 TN= 47 P=0.4413 R=0.9875 F1=0.6100 excl_pred_invalido=82
+llm_ollama_gemma2_representativo_google_geral      N=226 TP= 77 FP=105 FN=  1 TN= 43 P=0.4231 R=0.9872 F1=0.5923 excl_pred_invalido=83
+llm_ollama_gemma2_representativo_ontologia         N=231 TP= 82 FP= 94 FN=  0 TN= 55 P=0.4659 R=1.0000 F1=0.6357 excl_pred_invalido=78
+emb_representativo_google_scholar                  N=274 TP= 77 FP= 14 FN= 28 TN=155 P=0.8462 R=0.7333 F1=0.7857 excl_pred_invalido=35
+emb_representativo_google_geral                    N=274 TP= 50 FP=  6 FN= 55 TN=163 P=0.8929 R=0.4762 F1=0.6211 excl_pred_invalido=35
+emb_representativo_ontologia                       N=274 TP= 78 FP= 12 FN= 27 TN=157 P=0.8667 R=0.7429 F1=0.8000 excl_pred_invalido=35
+
+=== 4. UNSEEN URL (165 tematicas) ===
+onto                                               N=165 TP= 44 FP=118 FN=  2 TN=  1 P=0.2716 R=0.9565 F1=0.4231
+llm_gemini_representativo_google_scholar           N=165 TP= 46 FP= 61 FN=  0 TN= 58 P=0.4299 R=1.0000 F1=0.6013
+llm_gemini_representativo_google_geral             N=165 TP= 46 FP= 64 FN=  0 TN= 55 P=0.4182 R=1.0000 F1=0.5897
+llm_gemini_representativo_ontologia                N=165 TP= 46 FP= 62 FN=  0 TN= 57 P=0.4259 R=1.0000 F1=0.5974
+llm_deepseek_representativo_google_scholar         N=165 TP= 42 FP= 35 FN=  4 TN= 84 P=0.5455 R=0.9130 F1=0.6829
+llm_deepseek_representativo_google_geral           N=165 TP= 43 FP= 36 FN=  3 TN= 83 P=0.5443 R=0.9348 F1=0.6880
+llm_deepseek_representativo_ontologia              N=165 TP= 43 FP= 36 FN=  3 TN= 83 P=0.5443 R=0.9348 F1=0.6880
+llm_ollama_gemma2_representativo_google_scholar    N=165 TP= 34 FP= 34 FN= 12 TN= 85 P=0.5000 R=0.7391 F1=0.5965
+llm_ollama_gemma2_representativo_google_geral      N=165 TP= 35 FP= 46 FN= 11 TN= 73 P=0.4321 R=0.7609 F1=0.5512
+llm_ollama_gemma2_representativo_ontologia         N=165 TP= 33 FP= 36 FN= 13 TN= 83 P=0.4783 R=0.7174 F1=0.5739
+emb_representativo_google_scholar                  N=165 TP= 44 FP=105 FN=  2 TN= 14 P=0.2953 R=0.9565 F1=0.4513
+emb_representativo_google_geral                    N=165 TP= 44 FP= 96 FN=  2 TN= 23 P=0.3143 R=0.9565 F1=0.4731
+emb_representativo_ontologia                       N=165 TP= 45 FP=102 FN=  1 TN= 17 P=0.3061 R=0.9783 F1=0.4663
+
+=== 5. UNSEEN PAGINA (ate 165 tematicas, menos p/ falhas tecnicas) ===
+onto                                               N=157 TP= 29 FP= 28 FN= 14 TN= 86 P=0.5088 R=0.6744 F1=0.5800
+llm_gemini_representativo_google_scholar           N=157 TP= 41 FP=  9 FN=  2 TN=105 P=0.8200 R=0.9535 F1=0.8817
+llm_gemini_representativo_google_geral             N=157 TP= 41 FP= 11 FN=  2 TN=103 P=0.7885 R=0.9535 F1=0.8632
+llm_gemini_representativo_ontologia                N=157 TP= 41 FP= 10 FN=  2 TN=104 P=0.8039 R=0.9535 F1=0.8723
+llm_deepseek_representativo_google_scholar         N=157 TP= 40 FP=  5 FN=  3 TN=109 P=0.8889 R=0.9302 F1=0.9091
+llm_deepseek_representativo_google_geral           N=157 TP= 40 FP=  5 FN=  3 TN=109 P=0.8889 R=0.9302 F1=0.9091
+llm_deepseek_representativo_ontologia              N=157 TP= 40 FP=  5 FN=  3 TN=109 P=0.8889 R=0.9302 F1=0.9091
+llm_ollama_gemma2_representativo_google_scholar    N=129 TP= 29 FP= 67 FN=  1 TN= 32 P=0.3021 R=0.9667 F1=0.4603
+llm_ollama_gemma2_representativo_google_geral      N=129 TP= 28 FP= 77 FN=  1 TN= 23 P=0.2667 R=0.9655 F1=0.4179
+llm_ollama_gemma2_representativo_ontologia         N=131 TP= 31 FP= 66 FN=  0 TN= 34 P=0.3196 R=1.0000 F1=0.4844
+emb_representativo_google_scholar                  N=157 TP= 31 FP=  7 FN= 12 TN=107 P=0.8158 R=0.7209 F1=0.7654
+emb_representativo_google_geral                    N=157 TP= 19 FP=  3 FN= 24 TN=111 P=0.8636 R=0.4419 F1=0.5846
+emb_representativo_ontologia                       N=157 TP= 30 FP=  7 FN= 13 TN=107 P=0.8108 R=0.6977 F1=0.7500
+
+salvo: <PROJECT_ROOT>\recalibracao_minilm_complementar_2026-08-29\fase6_saida\full_url_recalculo.csv
+salvo: <PROJECT_ROOT>\recalibracao_minilm_complementar_2026-08-29\fase6_saida\full_pagina_recalculo.csv
+salvo: <PROJECT_ROOT>\recalibracao_minilm_complementar_2026-08-29\fase6_saida\unseen_url_recalculo.csv
+salvo: <PROJECT_ROOT>\recalibracao_minilm_complementar_2026-08-29\fase6_saida\unseen_pagina_recalculo.csv

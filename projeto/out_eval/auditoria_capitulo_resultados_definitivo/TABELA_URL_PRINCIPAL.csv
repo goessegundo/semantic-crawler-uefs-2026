@@ -1,0 +1,14 @@
+cenario,approach_id,N,TP,FP,FN,TN,Precision,Recall,F1,Accuracy,Specificity,BalancedAccuracy,MCC,rank_F1,arquivo_fonte
+Ontologia,onto,309,124,168,5,12,0.424658,0.96124,0.589074,0.440129,0.066667,0.513953,0.060357,13,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+Gemini + Scholar,llm_gemini_representativo_google_scholar,309,127,101,2,79,0.557018,0.984496,0.711485,0.666667,0.438889,0.711693,0.474741,7,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+Gemini + Geral,llm_gemini_representativo_google_geral,309,127,102,2,78,0.554585,0.984496,0.709497,0.66343,0.433333,0.708915,0.4704,8,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+Gemini + Ontologia,llm_gemini_representativo_ontologia,309,127,99,2,81,0.561947,0.984496,0.715493,0.673139,0.45,0.717248,0.483419,6,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+DeepSeek + Scholar,llm_deepseek_representativo_google_scholar,309,117,59,12,121,0.664773,0.906977,0.767213,0.770227,0.672222,0.789599,0.576868,3,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+DeepSeek + Geral,llm_deepseek_representativo_google_geral,309,118,60,11,120,0.662921,0.914729,0.76873,0.770227,0.666667,0.790698,0.580172,1,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+DeepSeek + Ontologia,llm_deepseek_representativo_ontologia,309,119,62,10,118,0.657459,0.922481,0.767742,0.76699,0.655556,0.789018,0.578685,2,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+Gemma + Scholar,llm_ollama_gemma2_representativo_google_scholar,309,107,59,22,121,0.644578,0.829457,0.725424,0.737864,0.672222,0.75084,0.496176,5,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+Gemma + Geral,llm_ollama_gemma2_representativo_google_geral,309,109,79,20,101,0.579787,0.844961,0.687697,0.679612,0.561111,0.703036,0.410264,9,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+Gemma + Ontologia,llm_ollama_gemma2_representativo_ontologia,309,108,60,21,120,0.642857,0.837209,0.727273,0.737864,0.666667,0.751938,0.498874,4,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+MiniLM + Scholar,emb_representativo_google_scholar,309,123,156,6,24,0.44086,0.953488,0.602941,0.475728,0.133333,0.543411,0.144609,12,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+MiniLM + Geral,emb_representativo_google_geral,309,119,145,10,35,0.450758,0.922481,0.605598,0.498382,0.194444,0.558463,0.163467,11,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
+MiniLM + Ontologia,emb_representativo_ontologia,309,126,155,3,25,0.448399,0.976744,0.614634,0.488673,0.138889,0.557817,0.198647,10,out_eval/pool_url_metrics_r1/metrics_r1_full.csv
